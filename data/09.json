@@ -1,0 +1,419 @@
+{
+  "deck_id": "09",
+  "title": "Dýchací soustava",
+  "exam_alerts": [
+    {
+      "topic": "Rozdíl epitelů: dýchací cesty × plicní sklípky",
+      "detail": "Dýchací cesty vystýlá cylindrický řasinkový epitel s hlenem, který zajišťuje čištění a ochranu (mukociliární transport). Respirační epitel je až v alveolech – tvoří jej extrémně tenké ploché pneumocyty I. typu určené k výměně plynů (O₂, CO₂)."
+    },
+    {
+      "topic": "pH krve a regulace acidobazické rovnováhy dýcháním",
+      "detail": "Fyziologické pH krve je ~7,4 (7,36–7,44) a dýchání jej rychle řídí odvětráváním CO₂. Hyperventilace (zrychlené dýchání) odvede více CO₂ → pH stoupá (alkalóza); hypoventilace (zpomalené dýchání) CO₂ hromadí → pH klesá (acidóza)."
+    },
+    {
+      "topic": "Hranice horních a dolních dýchacích cest",
+      "detail": "Horní cesty dýchací tvoří nosní dutina, vedlejší dutiny nosní a nosohltan. Hrtan (larynx) už patří do dolních cest dýchacích spolu s průdušnicí a průduškami."
+    },
+    {
+      "topic": "Malý (plicní) oběh – obrácený obsah cév",
+      "detail": "Plicní tepny (aa. pulmonales) vstupují do hilů a přivádějí odkysličenou krev z pravé srdeční komory. Plicní žíly (vv. pulmonales) probíhají v přepážkách mezi segmenty a odvádějí okysličenou krev z plic do levé srdeční síně."
+    }
+  ],
+  "core_facts": [
+    {
+      "concept": "Nosní dutina a nosohltan (úprava vzduchu)",
+      "what_to_know": "Nosní dutina (dělená přepážkou a 3 skořepami, krytá mukoperiostem) vdechovaný vzduch předehřívá, čistí, zvlhčuje, umožňuje čich (čichové pole ve stropu) a tvoří imunitní bariéru (lymfatická tkáň, imunoglobuliny). Choanami přechází do nosohltanu, kde ústí Eustachovy trubice (vyrovnávají tlak ve středním uchu) a který při polykání uzavírá měkké patro s čípkem.",
+      "cs_hook_or_mnemonic": "Nos funguje jako pre-processing pipeline: ohřát + odfiltrovat šum + zvlhčit + zkontrolovat senzory (čich/imunita) ještě před vstupem do plic."
+    },
+    {
+      "concept": "Hrtan (larynx) a tvorba hlasu",
+      "what_to_know": "Hrtan je zavěšen na samostatné jazylce (není součástí lebeční báze) a jeho pohyblivý skelet tvoří kloubně spojené chrupavky: největší štítná, pod ní prstenčitá, párové hlasivkové (arytenoidní) a listovitá elastická příklopka (epiglottis) chránící vchod při polykání. Dva hlasové vazy jsou při dýchání otevřené a při mluvě uzavřené a rozechvívané proudem vzduchu; bohaté podslizniční vazivo při zánětu snadno otéká.",
+      "cs_hook_or_mnemonic": "Otok podslizničního vaziva v hrtanu je kritický bottleneck – zúží jedinou vstupní sběrnici až do úplného uzávěru."
+    },
+    {
+      "concept": "Bronchiální strom a hladká svalovina",
+      "what_to_know": "Průdušnice (leží před jícnem) se dělí na průdušky, které se v plicích větví asi do 23 generací (hlavní → lalokové → segmentální → terminální bronchioly → respirační bronchioly → alveolární chodbičky a váčky → alveoly). Směrem k periferii ubývá chrupavky a přibývá hladké svaloviny, která mění průsvit a odpor (nejde o peristaltiku); v bronchiolech (< 1 mm) bez chrupavky může bronchokonstrikce výrazně omezit průtok (např. u astmatu).",
+      "cs_hook_or_mnemonic": "Průdušky s chrupavkou = pevné potrubí proti kolapsu; bronchioly bez chrupavky = dynamický škrticí ventil."
+    },
+    {
+      "concept": "Alveolární buňky, surfaktant a Kohnovy póry",
+      "what_to_know": "Sousední alveoly propojují Kohnovy póry (vyrovnávání tlaků, kolaterální ventilace). Kubické pneumocyty II. typu jsou hlavním zdrojem surfaktantu, podílejí se na imunitě a po poškození regenerují pneumocyty I. typu (~96 % plochy); obranu v alveolech zajišťují alveolární makrofágy (prašné buňky), v bronchiolech tvoří ochranné sekrety a část složek surfaktantu Club (dříve Clarovy) buňky.",
+      "cs_hook_or_mnemonic": "Pneumocyt I = tenké I/O rozhraní, pneumocyt II = výrobce surfaktantu + záloha pro obnovu (failover), makrofág = garbage collector."
+    },
+    {
+      "concept": "Pleura, pleurální podtlak a pneumotorax",
+      "what_to_know": "Plíce kryje poplicnice (pleura visceralis) a hrudní stěnu vystýlá pohrudnice (pleura parietalis). V uzavřené pleurální dutině mezi nimi panuje negativní pleurální tlak (podtlak oproti atmosféře), který drží plíce rozepnuté; vniknutí vzduchu (pneumotorax) podtlak ruší a vede k částečnému nebo úplnému kolapsu plíce.",
+      "cs_hook_or_mnemonic": "PoPLICnice = na PLÍCích (viscerální), poHRUDnice = na HRUDníku (parietální); podtlak drží oba listy u sebe jako vakuová přísavka."
+    },
+    {
+      "concept": "Difuze, perfuze a buněčné dýchání",
+      "what_to_know": "Difuze plynů přes alveolokapilární membránu je pasivní fyzikální děj po gradientu parciálních tlaků (O₂ z alveolu do krve, CO₂ opačně) a rychlost difuze CO₂ je 20,6× větší než u O₂. Perfuze (průtok krve plicními kapilárami) udržuje tento tlakový spád; při buněčném dýchání uvnitř buněk se energie živin převádí do ATP a O₂ slouží jako konečný akceptor elektronů.",
+      "cs_hook_or_mnemonic": "Perfuze průběžně odčerpává výstupní buffer, aby se tlakový gradient pro difuzi nezastavil na nule."
+    },
+    {
+      "concept": "Přenos O₂ a CO₂ v krvi",
+      "what_to_know": "Kyslík existuje ve 2 formách: většina je chemicky vázána na hemoglobin (197 ml/l arteriální krve; 1 Hb se 4 hemy s Fe váže až 4 molekuly O₂) a zbytek je fyzikálně rozpuštěn v plazmě (3 ml/l – vytváří parciální tlak umožňující difuzi). CO₂ má 3 formy: 70–80 % jako hydrogenuhličitan (HCO₃⁻), 10–23 % v karbaminových sloučeninách (hlavně na Hb) a 7–10 % rozpuštěný; vazba obou plynů na Hb se ovlivňuje (Bohrův a Haldaneův efekt).",
+      "cs_hook_or_mnemonic": "Hemoglobin je nákladní kontejner na O₂, ale směrování difuze řídí jen malý rozpuštěný tlak; CO₂ ze 3/4 cestuje přetransformovaný na HCO₃⁻."
+    },
+    {
+      "concept": "Řízení dýchání a hypoxie",
+      "what_to_know": "Dýchání řídí neuronální sítě v prodloužené míše a mostu; centrální a periferní chemoreceptory sledují hlavně CO₂ a pH, zatímco O₂ až při výraznějším poklesu. Hypoxie (nedostatek O₂ ve tkáních) vzniká při nedostatku erytrocytů/Hb, otravě CO (snižuje přenos i uvolňování O₂; závažnost nekoreluje jen s hodnotou COHb) nebo poruše cirkulace; nejcitlivější orgány jsou mozek a myokard.",
+      "cs_hook_or_mnemonic": "Mozkový kmen je zpětnovazební regulátor ventilace, jehož primární řídicí proměnnou není pokles O₂, ale nárůst CO₂ a pokles pH."
+    }
+  ],
+  "vs_pairs": [
+    {
+      "left_term": "Pravá plíce a pravá průduška",
+      "left_desc": "3 laloky (horní, střední, dolní), větší objem; pravá průduška (bronchus dexter) je kratší a pokračuje téměř v přímé ose průdušnice.",
+      "right_term": "Levá plíce a levá průduška",
+      "right_desc": "2 laloky (horní s lingulou a dolní), menší (místo pro srdce); levá průduška (bronchus sinister) je delší a odstupuje pod ostřejším úhlem.",
+      "key_difference": "Pravá plíce má 3 laloky (levá 2) a vdechnuté předměty či zvratky snáze zapadají do kratší, přímější pravé průdušky."
+    },
+    {
+      "left_term": "Inspirium (vdech)",
+      "left_desc": "Vždy aktivní děj: stah bránice (klesá asi o 1 cm) a vnějších mezižeberních svalů (zvedají žebra) + pleurální podtlak nasávají vzduch.",
+      "right_term": "Exspirium (výdech)",
+      "right_desc": "V klidu pasivní děj: elastický návrat plic a hrudní stěny (+ její hmotnost) zvýší alveolární tlak a vypudí vzduch (při námaze se zapojují pomocné dýchací svaly).",
+      "key_difference": "V klidu je vdech aktivní svalová práce, kdežto výdech je pasivní díky pružnosti plic a hrudníku."
+    },
+    {
+      "left_term": "Vodivá zóna",
+      "left_desc": "Úsek od nosní dutiny až po terminální bronchioly; vzduch vede, čistí, zvlhčuje a ohřívá, ale výměna plynů zde neprobíhá.",
+      "right_term": "Respirační zóna",
+      "right_desc": "Začíná respiračními bronchioly a pokračuje přes alveolární chodbičky a váčky do plicních sklípků (alveolů).",
+      "key_difference": "Terminální bronchioly jsou poslední částí vodivé zóny; vlastní výměna plynů začíná až v respiračních bronchiolech."
+    },
+    {
+      "left_term": "Anatomický mrtvý prostor",
+      "left_desc": "Objem vodivé zóny (od nosu po terminální bronchioly, ~150 ml neboli ~2 ml/kg), kde ze stavby stěny neprobíhá výměna plynů.",
+      "right_term": "Alveolární mrtvý prostor",
+      "right_desc": "Plicní sklípky (alveoly), do kterých sice proudí vzduch (jsou ventilované), ale jsou nedostatečně prokrvené (perfundované).",
+      "key_difference": "Anatomický je dán fyziologickou stavbou vodivých cest, alveolární vzniká nesouladem mezi ventilací a perfuzí v alveolech."
+    },
+    {
+      "left_term": "Zevní dýchání",
+      "left_desc": "Výměna O₂ a CO₂ v plicích mezi alveolárním vzduchem a krví (zahrnuje ventilaci, distribuci, difuzi a perfuzi).",
+      "right_term": "Vnitřní (tkáňové) dýchání",
+      "right_desc": "Výměna plynů mezi krví v tkáňových kapilárách a buňkami následovaná nitrobuněčnou oxidací (tvorba ATP).",
+      "key_difference": "Zevní probíhá v plicích na alveolokapilární bariéře, vnitřní na rozhraní krev–tkáně a uvnitř buněk."
+    },
+    {
+      "left_term": "Plicní oběh (malý oběh)",
+      "left_desc": "Funkční oběh procházející alveolárními kapilárami (poddajné cévy, v žilách až 200 ml krve); okysličuje krev a odvádí CO₂.",
+      "right_term": "Bronchiální oběh",
+      "right_desc": "Nutritivní oběh, který zásobuje kyslíkem a živinami vlastní plicní tkáň (s plicním oběhem se částečně propojuje).",
+      "key_difference": "Plicní oběh slouží k výměně plynů pro celý organismus, bronchiální vyživuje samotnou tkáň plic."
+    }
+  ],
+  "must_know_numbers": [
+    {
+      "metric": "Fyziologické pH krve",
+      "value": "7,36–7,44 (střed ~7,4)",
+      "context": "Dýchání jej rychle reguluje odvětráváním CO₂ (hyperventilace ↑pH, hypoventilace ↓pH)."
+    },
+    {
+      "metric": "Klidový dechový objem",
+      "value": "~500 ml",
+      "context": "Objem jednoho klidového nádechu/výdechu; při námaze stoupá až na 1–2 litry."
+    },
+    {
+      "metric": "Anatomický mrtvý prostor",
+      "value": "~150 ml (~2 ml/kg)",
+      "context": "Objem vodivé zóny (nos až terminální bronchioly), odchází na začátku výdechu."
+    },
+    {
+      "metric": "Složení vdechovaného vs. alveolárního vzduchu",
+      "value": "Vdech: ~21 % O₂, 0,04 % CO₂; Alveoly: ~15–16 % O₂, 5–6 % CO₂",
+      "context": "Dusík a vzácné plyny tvoří ~79 % vdechovaného vzduchu; smíšený vydechovaný vzduch má méně CO₂ než alveolární."
+    },
+    {
+      "metric": "Přenos O₂ a CO₂ v krvi",
+      "value": "O₂: 197 ml/l na Hb + 3 ml/l rozpuštěn; CO₂: 70–80 % jako HCO₃⁻",
+      "context": "Zbytek CO₂ tvoří karbaminové sloučeniny (10–23 %) a rozpuštěný CO₂ (7–10 %); 1 Hb váže až 4 molekuly O₂."
+    },
+    {
+      "metric": "Poměr rychlosti difuze CO₂ oproti O₂",
+      "value": "20,6× rychlejší u CO₂",
+      "context": "Platí pro pasivní difuzi přes alveolokapilární membránu (tloušťka ~0,3–0,5 µm)."
+    },
+    {
+      "metric": "Počet alveolů a výměnná plocha",
+      "value": "~480 milionů alveolů; plocha ~70–140 m²",
+      "context": "V obou plicích dohromady (často uváděno 70–100 m²); ~96 % plochy tvoří pneumocyty I. typu."
+    },
+    {
+      "metric": "Doba kontaktu krve v alveolární kapiláře",
+      "value": "~0,75 s v klidu (stačí ~0,3 s)",
+      "context": "Velká rezerva pro kompletní výměnu plynů i při zrychlení krevního oběhu."
+    }
+  ],
+  "traps": [
+    "Záměna epitelů: respirační epitel NENÍ v průdušnici ani nose (tam je cylindrický řasinkový epitel dýchacích cest) – respirační epitel tvoří až extrémně ploché pneumocyty I. typu v alveolech.",
+    "Obrácený směr pH při ventilaci: hyperventilace krev NEOKYSELUJE – odvětráváním CO₂ pH STOUPÁ (alkalóza), kdežto hypoventilace CO₂ hromadí a pH KLESÁ (acidóza).",
+    "Hranice oddílů: hrtan (larynx) nepatří do horních, ale už do dolních cest dýchacích; terminální bronchioly ještě neprovádějí výměnu plynů (končí jimi vodivá zóna, výměna začíná až v respiračních bronchiolech).",
+    "Hladká svalovina bez peristaltiky: hladká svalovina v dýchacích cestách NEPROVÁDÍ peristaltické pohyby – pouze mění jejich průsvit a proudový odpor.",
+    "Zdroj surfaktantu a průběh žil: hlavním zdrojem alveolárního surfaktantu jsou pneumocyty II. typu (nikoli I. typu ani primárně Club buňky); plicní žíly nejdou uvnitř segmentů s bronchem, ale v přepážkách MEZI segmenty."
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "question": "Čím se liší epitel dýchacích cest od respiračního epitelu v plicních sklípcích?",
+      "options": {
+        "A": "Epitel dýchacích cest tvoří ploché pneumocyty pro difuzi, zatímco v alveolech je řasinkový epitel.",
+        "B": "Oba oddíly vystýlá stejný cylindrický řasinkový epitel, liší se pouze počtem hlenových žláz.",
+        "C": "Dýchací cesty vystýlá cylindrický řasinkový epitel k čištění, kdežto alveoly tenké ploché pneumocyty k výměně plynů.",
+        "D": "V dýchacích cestách převažuje kubický epitel tvořící surfaktant, zatímco alveoly kryje vícevrstevný epitel."
+      },
+      "correct": "C",
+      "explanation": "Dýchací cesty jsou vystlány cylindrickým řasinkovým epitelem s hlenem (mukociliární transport), zatímco v alveolech je extrémně tenký respirační epitel tvořený plochými pneumocyty I. typu pro difuzi plynů. Chyták v A oba epitely prohazuje.",
+      "is_warning_topic": true
+    },
+    {
+      "id": 2,
+      "question": "Jaký je fyziologický rozsah pH krve a jak jej ovlivní zrychlené dýchání (hyperventilace)?",
+      "options": {
+        "A": "Norma je 7,36–7,44; hyperventilace hromadí CO₂ a pH krve klesá směrem k acidóze.",
+        "B": "Norma je 7,36–7,44; hyperventilace odvětrává více CO₂ a pH krve stoupá směrem k alkalóze.",
+        "C": "Norma je 6,80–7,00; hyperventilace zvyšuje podíl CO₂ a pH krve stoupá směrem k alkalóze.",
+        "D": "Norma je 7,80–8,00; hyperventilace snižuje hladinu CO₂ a pH krve klesá směrem k acidóze."
+      },
+      "correct": "B",
+      "explanation": "Fyziologické pH krve se pohybuje v rozmezí 7,36–7,44 (střed ~7,4) a hyperventilace odvedením většího množství CO₂ pH zvyšuje (alkalóza). Nejčastější chyták je varianta A, která zaměňuje účinek hyperventilace a hypoventilace.",
+      "is_warning_topic": true
+    },
+    {
+      "id": 3,
+      "question": "K jakému posunu acidobazické rovnováhy dochází při zpomaleném dýchání (hypoventilaci)?",
+      "options": {
+        "A": "V krvi ubývá CO₂, což vede ke vzestupu pH krve a vzniku alkalózy.",
+        "B": "V krvi stoupá tlak O₂, což vede ke vzestupu pH krve a vzniku alkalózy.",
+        "C": "V krvi klesá podíl HCO₃⁻, což pH krve stabilizuje bez změny na hodnotě 7,4.",
+        "D": "V krvi se hromadí CO₂, což vede k poklesu pH krve a vzniku acidózy."
+      },
+      "correct": "D",
+      "explanation": "Při hypoventilaci se v organismu nedostatečně odvětrává CO₂, jeho hromadění snižuje pH krve a vyvolává acidózu. Možnost A popisuje přesně opačný děj (hyperventilaci).",
+      "is_warning_topic": true
+    },
+    {
+      "id": 4,
+      "question": "Jakou hlavní funkci plní řasinky a vrstva hlenu na povrchu sliznice dýchacích cest?",
+      "options": {
+        "A": "Zajišťují mukociliární transport, který zachycuje a odstraňuje nečistoty i mikroorganismy.",
+        "B": "Snižují povrchové napětí v plicních sklípcích a brání jejich kolapsu při výdechu.",
+        "C": "Urychlují pasivní difuzi kyslíku přes alveolokapilární bariéru do plicních kapilár.",
+        "D": "Provádějí peristaltické vlny, které aktivně posouvají vzduch do průdušinek."
+      },
+      "correct": "A",
+      "explanation": "Řasinky a hlen cylindrického epitelu dýchacích cest tvoří mukociliární transport zachycující a odstraňující nečistoty a mikroorganismy. Surfaktant (B) patří do alveolů a peristaltika (D) v dýchacích cestách neprobíhá.",
+      "is_warning_topic": true
+    },
+    {
+      "id": 5,
+      "question": "Který z následujících orgánů NEPATŘÍ mezi horní cesty dýchací?",
+      "options": {
+        "A": "Nosní dutina (cavum nasi)",
+        "B": "Vedlejší dutiny nosní (sinus paranasales)",
+        "C": "Hrtan (larynx)",
+        "D": "Nosohltan (nasopharynx)"
+      },
+      "correct": "C",
+      "explanation": "Hrtan (larynx) již spadá do dolních cest dýchacích spolu s průdušnicí a průduškami. Horní cesty dýchací zahrnují nosní dutinu, vedlejší dutiny nosní a nosohltan.",
+      "is_warning_topic": false
+    },
+    {
+      "id": 6,
+      "question": "Jaká struktura ústí na bočních stěnách nosohltanu a jakou má funkci?",
+      "options": {
+        "A": "Choany, které při polykání uzavírají vchod do hrtanu před vniknutím potravy.",
+        "B": "Eustachovy trubice, které spojují střední ucho s nosohltanem a vyrovnávají tlak.",
+        "C": "Vedlejší dutiny nosní, které zvlhčují vzduch přicházející přímo z dutiny ústní.",
+        "D": "Nosní skořepy, které oddělují měkké patro od hrtanové části hltanu."
+      },
+      "correct": "B",
+      "explanation": "Na bočních stěnách nosohltanu ústí Eustachovy (sluchové) trubice spojující střední ucho s nosohltanem za účelem vyrovnávání tlaku. Choany (A) spojují nosní dutinu s nosohltanem a vchod do hrtanu chrání epiglottis.",
+      "is_warning_topic": false
+    },
+    {
+      "id": 7,
+      "question": "Které tvrzení o stavbě a funkci hrtanu (laryngu) je správné?",
+      "options": {
+        "A": "Největší je štítná chrupavka, pod ní leží prstenčitá chrupavka a vchod chrání elastická epiglottis.",
+        "B": "Největší je prstenčitá chrupavka, na kterou se shora připojuje jazylka jako součást lebeční báze.",
+        "C": "Hlasové vazy vedou od hrtanové příklopky k průdušnici a při klidném dýchání zůstávají uzavřené.",
+        "D": "Skelet hrtanu tvoří nepohyblivě srostlé kostěné prstence, které brání změnám hlasivkové štěrbiny."
+      },
+      "correct": "A",
+      "explanation": "Největší hrtanovou chrupavkou je štítná, pod ní leží prstenčitá (s níž jsou kloubně spojené párové hlasivkové chrupavky) a při polykání vchod chrání elastická epiglottis. Jazylka (B) není součástí lebeční báze a hlasivky (C) jsou při dýchání otevřené.",
+      "is_warning_topic": false
+    },
+    {
+      "id": 8,
+      "question": "Proč vdechnuté cizí předměty nebo zvratky zapadají snáze do pravé průdušky než do levé?",
+      "options": {
+        "A": "Pravá průduška je delší, užší a odstupuje z průdušnice pod výrazně ostřejším úhlem.",
+        "B": "Pravá průduška nemá chrupavčitou výztuhu, a proto se při nádechu snadno pasivně rozšiřuje.",
+        "C": "Pravá průduška navazuje přímo na hrtan, zatímco levá odstupuje až z dolního laloku plíce.",
+        "D": "Pravá průduška je kratší a probíhá téměř v přímém pokračování průdušnice."
+      },
+      "correct": "D",
+      "explanation": "Pravá průduška (bronchus dexter) je kratší a pokračuje téměř přímo v ose trachey, takže do ní aspirované předměty zapadají častěji. Popis v možnosti A naopak odpovídá levé průdušce (delší, ostřejší úhel).",
+      "is_warning_topic": false
+    },
+    {
+      "id": 9,
+      "question": "Proč může při bronchiálním astmatu výrazně vzrůst odpor dýchacích cest v bronchiolech?",
+      "options": {
+        "A": "Bronchioly mají silnou prstenčitou chrupavku, která při zánětu ztrácí pružnost a ztuhne.",
+        "B": "Hladká svalovina bronchiolů spustí zpětné peristaltické vlny proti proudu vdechovaného vzduchu.",
+        "C": "Bronchioly již nemají chrupavčitou výztuhu, takže stah hladké svaloviny může jejich průsvit silně zúžit.",
+        "D": "Podslizniční žlázy bronchiolů produkují nadbytek surfaktantu, který ucpává Kohnovy póry."
+      },
+      "correct": "C",
+      "explanation": "Bronchioly (průsvit pod 1 mm) již postrádají chrupavčitou výztuhu (i podslizniční žlázy), proto výrazná bronchokonstrikce hladké svaloviny může zásadně omezit proudění vzduchu. Hladká svalovina dýchacích cest přitom neprovádí peristaltiku (B).",
+      "is_warning_topic": false
+    },
+    {
+      "id": 10,
+      "question": "Které z následujících tvrzení o makroskopické stavbě plic NEPLATÍ?",
+      "options": {
+        "A": "Pravá plíce má horní, střední a dolní lalok; v levé plíci je lingula součástí horního laloku.",
+        "B": "Plicní žíly probíhají uvnitř bronchopulmonálních segmentů těsně podél segmentálních bronchů.",
+        "C": "Bronchy, krevní cévy a nervy vstupují do plic v místě zvaném plicní branka (hilus).",
+        "D": "Vrcholky plic (apexy) přesahují nad klíční kosti a plicní báze naléhají na bránici."
+      },
+      "correct": "B",
+      "explanation": "Tvrzení B neplatí: vlastní segmentální bronchus doprovází v segmentu větev plicní tepny, zatímco plicní žíly probíhají ve vazivových přepážkách mezi jednotlivými segmenty. Ostatní možnosti přesně odpovídají stavbě plic.",
+      "is_warning_topic": false
+    },
+    {
+      "id": 11,
+      "question": "Kde v bronchiálním stromu končí vodivá zóna (anatomický mrtvý prostor) a kde začíná výměna plynů?",
+      "options": {
+        "A": "Vodivá zóna končí terminálními bronchioly a respirační zóna začíná respiračními bronchioly.",
+        "B": "Vodivá zóna končí segmentálními průduškami a respirační zóna začíná terminálními bronchioly.",
+        "C": "Vodivá zóna končí v průdušnici a respirační zóna začíná již v hlavních průduškách.",
+        "D": "Vodivá zóna končí alveolárními chodbičkami a respirační zóna zahrnuje výhradně alveoly."
+      },
+      "correct": "A",
+      "explanation": "Poslední částí vodivé zóny (bez výměny plynů) jsou terminální bronchioly, zatímco respirační zónu zahajují respirační bronchioly a pokračují do alveolárních chodbiček, váčků a alveolů. Častým chytákem je přiřazení terminálních bronchiolů k výměně plynů (B).",
+      "is_warning_topic": false
+    },
+    {
+      "id": 12,
+      "question": "Jaká je hlavní úloha kubických pneumocytů II. typu v plicních sklípcích?",
+      "options": {
+        "A": "Pokrývají přibližně 96 % povrchu alveolů a tvoří nejtenčí bariéru pro difuzi plynů.",
+        "B": "Zajišťují fagocytózu prachových částic a jsou proto označovány jako prašné buňky.",
+        "C": "Vytvářejí mezibuněčné Kohnovy póry pro přímý přenos kyslíku z kapilár do žil.",
+        "D": "Jsou hlavním zdrojem alveolárního surfaktantu a po poškození se diferencují v pneumocyty I. typu."
+      },
+      "correct": "D",
+      "explanation": "Kubické pneumocyty II. typu produkují hlavní podíl alveolárního surfaktantu, zapojují se do imunitní odpovědi a při poškození proliferují a diferencují se v ploché pneumocyty I. typu. Možnost A popisuje pneumocyty I. typu a B makrofágy.",
+      "is_warning_topic": false
+    },
+    {
+      "id": 13,
+      "question": "Co je příčinou a bezprostředním důsledkem pneumotoraxu?",
+      "options": {
+        "A": "Nahromadění hlenu v pohrudnici, které zvýší negativní pleurální tlak a nadměrně rozepne plíci.",
+        "B": "Vniknutí vzduchu do pleurální dutiny se ztrátou podtlaku, což vede k částečnému či úplnému kolapsu plíce.",
+        "C": "Zánět poplicnice se ztrátou surfaktantu, který brání pasivnímu elastickému návratu plíce při výdechu.",
+        "D": "Uzávěr plicní tepny krevní sraženinou, který zastaví výměnu plynů v obou plicních křídlech současně."
+      },
+      "correct": "B",
+      "explanation": "Podmínkou rozepnutí plic je negativní tlak (podtlak) v uzavřené pleurální dutině; při vniknutí vzduchu (pneumotoraxu) podtlak mizí a postižená plíce podle rozsahu částečně či úplně kolabuje.",
+      "is_warning_topic": false
+    },
+    {
+      "id": 14,
+      "question": "Jakou krev vedou cévy malého (plicního) oběhu a jakou roli má bronchiální oběh?",
+      "options": {
+        "A": "Plicní tepny přivádějí okysličenou krev z levé komory a plicní žíly odkysličenou; bronchiální oběh provádí výměnu plynů.",
+        "B": "Plicní tepny vedou odkysličenou krev do levé síně a plicní žíly do pravé komory; bronchiální oběh reguluje podtlak.",
+        "C": "Plicní tepny vedou odkysličenou krev z pravé komory a plicní žíly okysličenou do levé síně; bronchiální oběh vyživuje plíce.",
+        "D": "Plicní tepny odvádějí okysličenou krev z plic a plicní žíly ji vracejí do aorty; bronchiální oběh tvoří surfaktant."
+      },
+      "correct": "C",
+      "explanation": "V malém (plicním) oběhu vedou plicní tepny odkysličenou krev z pravé komory k alveolům a plicní žíly okysličenou krev do levé síně; vlastní plicní tkáň zásobuje funkčně odlišný bronchiální oběh. Možnost A je klasický chyták z velkého oběhu.",
+      "is_warning_topic": true
+    },
+    {
+      "id": 15,
+      "question": "Které tvrzení o mechanice klidného dýchání NEPLATÍ?",
+      "options": {
+        "A": "Klidný výdech (exspirium) je vždy aktivní svalový děj vyžadující stah pomocných dýchacích svalů.",
+        "B": "Vdech (inspirium) je vždy aktivní děj zajištěný činností bránice a vnějších mezižeberních svalů.",
+        "C": "Při nádechu klesá bránice přibližně o 1 cm a vzduch je do plic nasáván po tlakovém spádu.",
+        "D": "Při klidném výdechu se uplatňuje pasivní elastický návrat plic a hrudní stěny včetně její hmotnosti."
+      },
+      "correct": "A",
+      "explanation": "Tvrzení A neplatí: fyziologický klidný výdech je pasivní děj založený na elastickém návratu plic a hrudní stěny. Pomocné dýchací svaly (zádové, krční, pažního pletence) se zapojují až při prohloubeném dýchání za námahy.",
+      "is_warning_topic": false
+    },
+    {
+      "id": 16,
+      "question": "Co platí pro difuzi dýchacích plynů přes alveolokapilární membránu?",
+      "options": {
+        "A": "Jde o aktivní přenos vyžadující ATP a kyslík difunduje přibližně 20,6× rychleji než CO₂.",
+        "B": "O₂ přechází z kapilár do alveolů, protože má v odkysličené krvi vyšší parciální tlak než v alveolu.",
+        "C": "Rychlost difuze O₂ a CO₂ je totožná a doba kontaktu krve v klidu (0,75 s) je pro výměnu sotva dostačující.",
+        "D": "Jde o pasivní fyzikální děj po spádu parciálních tlaků a CO₂ difunduje asi 20,6× rychleji než O₂."
+      },
+      "correct": "D",
+      "explanation": "Difuze plynů v plicích je pasivní fyzikální děj řízený rozdílem parciálních tlaků, přičemž CO₂ difunduje 20,6× rychleji než O₂. Možnost A prohazuje oba plyny i charakter děje a C chybně hodnotí dobu kontaktu (k výměně stačí ~0,3 s).",
+      "is_warning_topic": false
+    },
+    {
+      "id": 17,
+      "question": "Jak je kyslík (O₂) přenášen v arteriální krvi a jaký význam má jeho fyzikálně rozpuštěný podíl?",
+      "options": {
+        "A": "Téměř všechen O₂ je rozpuštěn v plazmě (197 ml/l) a hemoglobin váže jen rezervní zlomek (3 ml/l).",
+        "B": "Většina O₂ je navázána na hemoglobin (197 ml/l), ale rozpuštěný podíl (3 ml/l) vytváří parciální tlak pro difuzi.",
+        "C": "Polovina O₂ cestuje ve formě hydrogenuhličitanu a druhá polovina se váže v poměru jedné molekuly na jeden hemoglobin.",
+        "D": "Veškerý O₂ je vázán výhradně na železo hemoglobinu a v krevní plazmě se fyzikálně vůbec nerozpouští."
+      },
+      "correct": "B",
+      "explanation": "V arteriální krvi je většina O₂ chemicky vázána na hemoglobin (197 ml/l; 1 Hb váže až 4 O₂), zatímco malý fyzikálně rozpuštěný podíl v plazmě (3 ml/l) je klíčový pro vytváření parciálního tlaku a difuzi. Chyták v A čísla obrací.",
+      "is_warning_topic": false
+    },
+    {
+      "id": 18,
+      "question": "V jaké formě je v krvi transportována největší část oxidu uhličitého (CO₂)?",
+      "options": {
+        "A": "Přibližně 70–80 % je fyzikálně rozpuštěno v krevní plazmě a zbytek tvoří hydrogenuhličitan.",
+        "B": "Přibližně 70–80 % je pevně navázáno na atom železa v hemové skupině hemoglobinu.",
+        "C": "Přibližně 70–80 % je přenášeno ve formě hydrogenuhličitanového iontu (HCO₃⁻).",
+        "D": "Přibližně 70–80 % se váže v karbaminových sloučeninách a jen méně než 10 % tvoří HCO₃⁻."
+      },
+      "correct": "C",
+      "explanation": "CO₂ se v krvi přenáší ze 70–80 % jako hydrogenuhličitan (HCO₃⁻), 10–23 % tvoří karbaminové sloučeniny (zejména na hemoglobinu) a 7–10 % je fyzikálně rozpuštěno. Možnosti A a D zaměňují podíly jednotlivých forem.",
+      "is_warning_topic": false
+    },
+    {
+      "id": 19,
+      "question": "Které z následujících tvrzení o řízení dýchání a hypoxii NEPLATÍ?",
+      "options": {
+        "A": "Dýchání řídí neuronální sítě v prodloužené míše a mostu za účasti centrálních i periferních chemoreceptorů.",
+        "B": "Chemoreceptory sledují především hladinu CO₂ a pH, zatímco na O₂ reagují až při jeho výraznějším poklesu.",
+        "C": "Na nedostatek kyslíku jsou zvláště citlivé orgány s vysokým metabolismem, zejména mozek a myokard.",
+        "D": "Závažnost otravy oxidem uhelnatým (CO) lze vždy spolehlivě určit výhradně podle naměřené hodnoty COHb."
+      },
+      "correct": "D",
+      "explanation": "Tvrzení D neplatí: ačkoliv se CO váže na hemoglobin a brání přenosu i uvolňování O₂, závažnost otravy se neposuzuje pouze podle hodnoty COHb, protože s klinickým stavem koreluje jen omezeně.",
+      "is_warning_topic": false
+    },
+    {
+      "id": 20,
+      "question": "Která kombinace hodnot a pojmů z fyziologie dýchání je správná?",
+      "options": {
+        "A": "Klidový dechový objem je asi 500 ml, anatomický mrtvý prostor asi 150 ml a vdechovaný vzduch má asi 21 % O₂.",
+        "B": "Klidový dechový objem je asi 150 ml, anatomický mrtvý prostor asi 500 ml a alveolární vzduch má asi 21 % O₂.",
+        "C": "Klidový dechový objem je asi 1–2 litry, vitální kapacita 500 ml a vdechovaný vzduch obsahuje 5–6 % CO₂.",
+        "D": "Anatomický mrtvý prostor tvoří neprokrvené alveoly (asi 500 ml) a alveolární vzduch má 0,04 % CO₂."
+      },
+      "correct": "A",
+      "explanation": "Klidový dechový objem činí ~500 ml (1–2 l až při námaze), anatomický mrtvý prostor ~150 ml (~2 ml/kg) a vdechovaný vzduch obsahuje ~21 % O₂ a 0,04 % CO₂ (v alveolech je ~15–16 % O₂ a 5–6 % CO₂). Neprokrvené alveoly (D) tvoří alveolární mrtvý prostor.",
+      "is_warning_topic": false
+    }
+  ]
+}

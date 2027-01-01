@@ -1,0 +1,445 @@
+{
+  "deck_id": "04",
+  "title": "Kosti, chrupavky, klouby a kostra",
+  "exam_alerts": [
+    {
+      "topic": "Osifikace (kostnatění): desmogenní × chondrogenní",
+      "detail": "Desmogenní (intramembranózní) osifikace probíhá přímo z vaziva/mezenchymu bez chrupavčitého modelu (ploché kosti lebeční klenby, část obličejových kostí, klíční kost). Chondrogenní (endochondrální) osifikace nahrazuje model z hyalinní chrupavky a vzniká tak většina kostry včetně dlouhých kostí a spodiny lební."
+    },
+    {
+      "topic": "Buňky kostní tkáně: osteoblasty, osteocyty, osteoklasty",
+      "detail": "Osteoblasty (z osteoprogenitorních buněk mezenchymu) produkují nemineralizovanou matrix (osteoid) a následně se podílejí i na finálním rozkladu kolagenu; po uzavření v lakuně se stávají zralými osteocyty (udržují matrix a regulují Ca²⁺). Osteoklasty jsou velké mnohojaderné buňky původem z monocytů (makrofágů), které kost odbourávají (resorbují)."
+    },
+    {
+      "topic": "Růst kosti: do délky × do šířky",
+      "detail": "Dlouhé kosti rostou do délky v růstových (epifyzárních) chrupavkách mezi diafýzou a epifýzou (řídí somatotropin z hypofýzy, uzavírají se v 18.–23. roce). Do šířky (a u plochých kostí) probíhá růst z okostice (periostu) a endostu mechanismem aposice (přikládání nových lamel)."
+    },
+    {
+      "topic": "Kost je orgán; okostice (periosteum) nekryje kloubní plochy",
+      "detail": "Kostní tkáň je jen základ — celá kost (os, ossis) je složitý orgán obsahující i vazivo, chrupavku, cévy, nervy a dřeň. Tuhá vazivová okostice (periosteum) zajišťuje výživu, inervaci (bolest při zlomenině) a hojení (vazivový svalek), ale chybí na kloubních koncích, kde ji nahrazuje hyalinní chrupavka."
+    }
+  ],
+  "core_facts": [
+    {
+      "concept": "Chemické složení kostní tkáně (matrix)",
+      "what_to_know": "Anorganická složka (~60 %) jsou submikroskopické jehlicovité krystalky hydroxyapatitu (Ca, P + Mg, Na, K) zajišťující pevnost; organická složka – ossein (~30 %) je z 90 % kolagen typu I + proteiny zajišťující pružnost; zbytek je voda (10 %).",
+      "cs_hook_or_mnemonic": "Kompozitní materiál typu železobeton: kolagenní vlákna (30 %) nesou tah a pružnost jako ocelová výztuž, krystalky hydroxyapatitu (60 %) nesou tlak a tvrdost jako beton."
+    },
+    {
+      "concept": "Vláknitá kost, hojení zlomenin a osteoporóza",
+      "what_to_know": "Vláknitá (nezralá) kost má nepravidelná kolagenní vlákna; vzniká při osifikaci a hojení zlomenin (1. týden hematom/zánět → 2.–3. týden měkký svalek → 4.–16. týden tvrdý svalek z vláknité kosti → od 17. týdne remodelace na lamelózní kost bez jizvy). Nerovnováha mezi odbouráváním a novotvorbou způsobuje osteoporózu (úbytek kostní hmoty a narušení architektury).",
+      "cs_hook_or_mnemonic": "Hojení zlomeniny = „hotfix → refaktoring“: nejprve se defekt rychle zalepí neuspořádanou vláknitou kostí (svalek), pak se přepíše na čistou lamelózní architekturu beze stopy (bez jizvy)."
+    },
+    {
+      "concept": "Chrupavka: bezcévná tkáň a 3 základní typy",
+      "what_to_know": "Tvořena chondroblasty a zralými chondrocyty v lakunách; nemá krevní ani lymfatické cévy ani nervy — vyživuje se difuzí přes perichondrium (výjimky bez perichondria: kloubní a vazivová chrupavka). Typy: hyalinní (nejběžnější — kloubní plochy, růstové chrupavky, průdušky), elastická (ušní boltec, Eustachova trubice, epiglottis), vazivová (mechanicky nejodolnější — meziobratlové ploténky, symfýza).",
+      "cs_hook_or_mnemonic": "Bezcévná tkáň funguje bez přímé datové sběrnice — spoléhá čistě na pasivní difuzi z okolní cache (perichondrium, u kloubů synoviální tekutina)."
+    },
+    {
+      "concept": "Kloub (articulatio): stavba, typy a pohyby",
+      "what_to_know": "Vypouklá hlavice + dutá jamka (hyalinní chrupavka), kloubní pouzdro (vnitřní synoviální vrstva tvoří synovii pro snížení tření, výživu chrupavky a přilnutí ploch; vnější zesílena ligamenty), doplňkově disky/menisky a tíhové váčky (burzy). Jednoduchý = 2 kosti; složený = více než 2 kosti nebo s diskem/meniskem (koleno, loket, čelist). Tvary: kulovitý (rameno, kyčel), kladkový (pažní–loketní), válcový (články prstů), elipsoidní (zápěstí), sedlový (palec – opozice), čepový (atlas–axis). Pohyby: flexe/extenze, abdukce/addukce, pronace/supinace, rotace, cirkumdukce.",
+      "cs_hook_or_mnemonic": "ABdukce = „ABduct“ (únos/odtažení od těla) × ADdukce = „ADD“ (přidat/přitáhnout k tělu)."
+    },
+    {
+      "concept": "Kostra trupu: páteř a hrudní koš",
+      "what_to_know": "Páteř (33–34 obratlů) chrání míchu: 7 krčních (otvory v příčných výběžcích pro vertebrální tepnu C6–C1), 12 hrudních (kloubní plošky pro žebra, Th11–Th12 bez plošek na příčných výběžcích), 5 bederních (nejmohutnější těla), 5 srostlých křížových (os sacrum, srůst v 20.–25. roce), 3–5 kostrčních. Meziobratlové ploténky (nucleus pulposus + anulus fibrosus) tvoří ¼ délky. Hrudník tvoří hrudní obratle, 12 párů žeber (7 pravých, 3 nepravá, 2 volná) a sternum (rukojeť, tělo, mečovitý výběžek).",
+      "cs_hook_or_mnemonic": "Časy jídel pro počty volných obratlů: snídaně v 7 (C), oběd ve 12 (Th), večeře v 5 (L); žebra 7 + 3 + 2 = 12 párů."
+    },
+    {
+      "concept": "Lebka (cranium): oddíly, švy, fontanely a klíčové útvary",
+      "what_to_know": "Mozkovna (klenba desmogenně se spongiózou diploe × spodina chondrogenně) + obličejová část (všechny kosti spojeny švy, jen dolní čelist – mandibula – je připojena složeným kloubem ke spánkové kosti). Švy: věncový (coronalis: čelní–temenní), šípový (sagittalis: obě temenní), lambdový (lambdoidea: temenní–týlní), šupinový (squamosa: temenní–spánková). Klíčové útvary: turecké sedlo v klínové kosti (hypofýza), skalní kost ve spánkové (nejtvrdší, bez spongiózy – vnitřní ucho), dírkovaná ploténka v čichové (čichový nerv), velký týlní otvor v týlní kosti (prodloužená mícha). Novorozenec má vazivové fontanely pro porod a růst mozku.",
+      "cs_hook_or_mnemonic": "Švy zepředu dozadu: Věncový (koruna na čele) → Šípový (šíp středem temene) → Lambdový (řecké Λ nad týlem); Šupinový na boku u spánku."
+    },
+    {
+      "concept": "Kostra končetin a pánev",
+      "what_to_know": "4 oddíly: cingulum (pletenec), stylopodium (1 kost: humerus/femur), zeugopodium (2 kosti), autopodium (ruka/noha). HK: pletenec (klíční kost z vaziva, lopatka), pažní kost, vřetenní (radius – k palci), loketní (ulna – k malíčku), ruka = 27 kůstek (8 zápěstních + 5 záprstních + 14 článků prstů). DK: pánevní kost srůstá ze 3 kostí (kyčelní, sedací, stydká), stehenní (femur – nejdelší a nejsilnější), holenní (tibia – vnitřní kotník), lýtková (fibula – vnější kotník), noha = 7 zánártních + 5 nártních + 14 článků prstů (podélná a příčná klenba).",
+      "cs_hook_or_mnemonic": "Radius = „Rádius palce“ (směřuje k palci); Tibia = „Tlustší“ holenní tvoří vnitřní kotník, Fibula = „Fajn tenká“ lýtková tvoří vnější kotník."
+    },
+    {
+      "concept": "Zvláštní tvary kostí: vzdušné a sesamské",
+      "what_to_know": "Kromě dlouhých, krátkých, plochých a nepravidelných kostí rozlišujeme vzdušné kosti (ossa pneumatica) v lebce obsahující sliznicí vystlané dutiny – sinusy (kost čelní, čichová, klínová, horní čelist) a sesamské kůstky (ossa sesamoidea) zabudované do úponových šlach — největší je čéška (patella) ve šlaše čtyřhlavého stehenního svalu.",
+      "cs_hook_or_mnemonic": "Pneumatika je plná vzduchu → ossa pneumatica jsou duté kosti se vzdušnými sinusy."
+    }
+  ],
+  "vs_pairs": [
+    {
+      "left_term": "Kompakta (hutná / kortikální kost)",
+      "left_desc": "Povrch kostí a stěna diafýz; po zubní sklovině nejtvrdší tkáň v těle. Lamely tvoří válcovité osteony (Haversův systém kolem Haversova kanálku, propojeny příčnými Volkmannovými kanálky).",
+      "right_term": "Spongióza (trámčitá / trabekulární kost)",
+      "right_desc": "Vnitřek plochých a krátkých kostí a hlavic (epifýz) dlouhých kostí. Prostorová síť křížících se trámců orientovaných proti směru tlaku a tahu; celoživotně se přestavuje podle zátěže.",
+      "key_difference": "Kompakta = hustý povrch s válcovitými osteony (Haversův systém); spongióza = vnitřní prostorová síť kostních trámců (kryta endostem)."
+    },
+    {
+      "left_term": "Červená kostní dřeň",
+      "left_desc": "Aktivní krvetvorná (hematogenní) tkáň tvořící miliardy krvinek denně. V mládí ve všech kostech, v dospělosti jen v plochých a nepravidelných kostech (obratle, pánev, lebka, žebra, sternum) a proximálních koncích humeru a femuru.",
+      "right_term": "Žlutá kostní dřeň (kostní morek)",
+      "right_desc": "Vzniká v dospělosti ukládáním tuku v dřeňových dutinách (diafýzách) dlouhých kostí; ztrácí krvetvornou schopnost.",
+      "key_difference": "V dospělosti tvoří krvinky výhradně červená dřeň (axiální skelet + proximální konce humeru/femuru), nikoli žlutá dřeň v diafýzách."
+    },
+    {
+      "left_term": "Parathormon (PTH)",
+      "left_desc": "Uvolňuje se při poklesu Ca²⁺ v krvi; aktivuje osteoklasty (uvolnění Ca²⁺ a fosfátů z kostí), zvyšuje zpětnou resorpci Ca²⁺ v ledvinách a aktivuje vitamin D (vstřebávání Ca²⁺ ve střevě).",
+      "right_term": "Kalcitonin",
+      "right_desc": "Uvolňuje se při vzestupu Ca²⁺ v krvi; inhibuje osteoklasty (podporuje ukládání Ca²⁺ do kostí) a zvyšuje vylučování Ca²⁺ ledvinami.",
+      "key_difference": "Protichůdná zpětnovazební smyčka kalcémie: PTH hladinu Ca²⁺ v krvi zvyšuje (odbourává kost), kalcitonin ji snižuje (chrání kost)."
+    },
+    {
+      "left_term": "Nosič (atlas, C1)",
+      "left_desc": "První krční obratel bez těla tvořený dvěma oblouky; na jeho horní jamky nasedají kondyly týlní kosti → umožňuje kývavé pohyby hlavy.",
+      "right_term": "Čepovec (axis, C2)",
+      "right_desc": "Druhý krční obratel, z jehož těla vybíhá zub čepovce (dens axis) držený příčným vazem atlasu → umožňuje otáčení hlavy (poškození vazu/zubu = ohrožení prodloužené míchy).",
+      "key_difference": "Atlas (C1) nemá tělo a zajišťuje kývání („ano“); axis (C2) má zub (dens axis) a zajišťuje otáčení („ne“)."
+    },
+    {
+      "left_term": "Lordóza",
+      "left_desc": "Fyziologické prohnutí páteře dopředu — nachází se v krčním a bederním úseku.",
+      "right_term": "Kyfóza",
+      "right_desc": "Fyziologické prohnutí páteře dozadu — nachází se v hrudním a křížovém úseku.",
+      "key_difference": "Lordóza (dopředu: krk, bedra) a kyfóza (dozadu: hrudník, kříž) jsou fyziologické 2× esovité křivky; vybočení do boku je vždy patologická skolióza."
+    },
+    {
+      "left_term": "Synchondróza",
+      "left_desc": "Chrupavčité spojení tvořené hyalinní chrupavkou (např. spojení 1. žebra s hrudní kostí).",
+      "right_term": "Symfýza",
+      "right_desc": "Chrupavčité spojení tvořené vazivovou chrupavkou (např. stydká spona a meziobratlové ploténky).",
+      "key_difference": "Synchondróza = hyalinní chrupavka, symfýza = vazivová chrupavka (druhotný kostní srůst jako křížová či pánevní kost je synostóza)."
+    }
+  ],
+  "must_know_numbers": [
+    {
+      "metric": "Chemické složení kostní matrix",
+      "value": "60 % anorganická, 30 % organická, 10 % voda",
+      "context": "Anorganická = převážně hydroxyapatit; organická (ossein) = z 90 % kolagen typu I"
+    },
+    {
+      "metric": "Celkový počet kostí člověka",
+      "value": "206–210 kostí",
+      "context": "Variabilní kvůli sesamským kůstkám a obratlům; osový skelet cca 80 kostí, ruka 27 kůstek"
+    },
+    {
+      "metric": "Počet obratlů páteře",
+      "value": "33–34 obratlů (7 C + 12 Th + 5 L + 5 S + 3–5 Co)",
+      "context": "Meziobratlové ploténky tvoří ¼ délky páteře; křížové obratle srůstají ve 20.–25. roce"
+    },
+    {
+      "metric": "Žebra (costae)",
+      "value": "12 párů (7 pravých + 3 nepravá + 2 volná)",
+      "context": "1.–10. se vzadu pojí s tělem i příčným výběžkem obratle, 11.–12. jen s tělem"
+    },
+    {
+      "metric": "Ukončení růstu kostí do délky",
+      "value": "cca 18.–23. rok",
+      "context": "Uzavření růstových (epifyzárních) chrupavek = ukazatel biologické dospělosti"
+    },
+    {
+      "metric": "Hmotnost kostní dřeně",
+      "value": "1–1,5 kg",
+      "context": "V červené dřeni vznikají miliardy krvinek denně"
+    },
+    {
+      "metric": "Homeostáza vápníku v krvi",
+      "value": "2,25–2,75 mmol/l",
+      "context": "Regulována parathormonem (PTH), kalcitoninem a vitaminem D"
+    },
+    {
+      "metric": "Uzavírání fontanel novorozence",
+      "value": "Velká (čelní) do 18. měsíce; malá (týlní) ve 2.–4. měsíci",
+      "context": "Vazivová spojení klenby lební umožňující průchod porodními cestami a růst mozku"
+    }
+  ],
+  "traps": [
+    "Celá lebka neosifikuje stejně: klenba lební (a klíční kost) vzniká desmogenně z vaziva, kdežto spodina lební (a dlouhé kosti) vzniká chondrogenně z hyalinní chrupavky.",
+    "Okostice (periosteum) nepokrývá kloubní konce kostí (tam je hyalinní chrupavka); samotná kloubní chrupavka (stejně jako vazivová) nemá perichondrium a synoviální membrána ji nepokrývá — vyživuje se difuzí ze synovie.",
+    "Osteoklasty nevznikají z osteoprogenitorních buněk mezenchymu, ale splýváním monocytů (makrofágů); navíc na finálním rozkladu kolagenu kolagenázami se po osteoklastech podílejí i osteoblasty.",
+    "V dospělosti neprobíhá krvetvorba v diafýzách dlouhých kostí (tam je tuková žlutá dřeň), ale jen v červené dřeni plochých/nepravidelných kostí a proximálních konců humeru a femuru.",
+    "Záměna podobných párů: atlas (C1, bez těla) × axis (C2, zub); radius (k palci) × ulna (k malíčku); tibia (vnitřní kotník) × fibula (vnější kotník); ruka má 8 zápěstních kůstek, zatímco noha jen 7 zánártních."
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "question": "Které z následujících kostí vznikají převážně desmogenní (intramembranózní) osifikací přímo z mezenchymové tkáně bez chrupavčitého modelu?",
+      "options": {
+        "A": "Kost stehenní (femur) a kost pažní (humerus)",
+        "B": "Kost holenní (tibia) a kosti zánártní",
+        "C": "Většina plochých kostí klenby lební a převážná část klíční kosti",
+        "D": "Hrudní obratle a kosti spodiny lební"
+      },
+      "correct": "C",
+      "explanation": "Desmogenní osifikací vznikají bez chrupavčitého modelu především ploché kosti klenby lební, část obličejových kostí a klíční kost. Chytákem v D je spodina lební, která na rozdíl od klenby vzniká chondrogenně z chrupavky (stejně jako dlouhé kosti a obratle).",
+      "is_warning_topic": true
+    },
+    {
+      "id": 2,
+      "question": "Jak probíhá chondrogenní (endochondrální) osifikace, kterou vzniká většina kostí lidské kostry?",
+      "options": {
+        "A": "Postupnou náhradou modelu z hyalinní chrupavky, kdy chrupavka kalcifikuje, pronikají cévy a osteoblasty ukládají osteoid",
+        "B": "Přímou diferenciací mezenchymových buněk ve vazivu bez předchozího chrupavčitého základu",
+        "C": "Přeměnou elastické chrupavky na kostní trámce výhradně působením osteoklastů",
+        "D": "Ukládáním krystalků hydroxyapatitu přímo do žluté kostní dřeně v diafýzách"
+      },
+      "correct": "A",
+      "explanation": "Chondrogenní osifikace nahrazuje hyalinní chrupavčitý model za přísunu cév s osteoprogenitorními buňkami a osteoblasty. Možnost B popisuje desmogenní osifikaci a C chybně zaměňuje hyalinní chrupavku za elastickou a osteoblasty za osteoklasty.",
+      "is_warning_topic": true
+    },
+    {
+      "id": 3,
+      "question": "Která z následujících charakteristik přesně popisuje osteoklasty?",
+      "options": {
+        "A": "Zralé buňky uzavřené v lakunách, které pomocí výběžků udržují kostní matrix",
+        "B": "Vřetenovité kmenové buňky vnitřní vrstvy periostu se schopností mitotického dělení",
+        "C": "Kubické buňky na povrchu kosti produkující nemineralizovaný osteoid a kolagen typu I",
+        "D": "Velké mnohojaderné pohyblivé buňky původem z monocytů (makrofágů), které odbourávají kostní tkáň"
+      },
+      "correct": "D",
+      "explanation": "Osteoklasty vznikají splýváním monocytů (makrofágů), mají mnoho jader (až 50 a více) a resorbují kostní tkáň v Howshipových lakunách. Možnosti A, B a C popisují osteocyty, osteoprogenitorní buňky a osteoblasty.",
+      "is_warning_topic": true
+    },
+    {
+      "id": 4,
+      "question": "Jaký je vztah mezi osteoblastem a osteocytem?",
+      "options": {
+        "A": "Osteocyt je nediferencovaná kmenová buňka, ze které vznikají osteoblasty i osteoklasty",
+        "B": "Osteoblast tvoří mezibuněčnou hmotu (osteoid), a jakmile se jí obklopí a uzavře v lakuně, stává se zralým osteocytem",
+        "C": "Osteoblast odbourává kostní trámce, zatímco osteocyt syntetizuje kolagen typu I",
+        "D": "Osteoblasty tvoří výhradně chrupavku, kdežto osteocyty tvoří hutnou kostní tkáň"
+      },
+      "correct": "B",
+      "explanation": "Osteocyt je zralá klidová forma osteoblastu poté, co se osteoblast obklopí vyprodukovanou matrix a zůstane s okolím spojen jen výběžky v canaliculi ossium. Možnost C prohazuje role buněk a D zaměňuje osteoblasty za chondroblasty.",
+      "is_warning_topic": true
+    },
+    {
+      "id": 5,
+      "question": "Jakým způsobem probíhá růst dlouhých kostí do délky a jak do šířky?",
+      "options": {
+        "A": "Do délky z okostice (periostu) mechanismem aposice, do šířky v růstových (epifyzárních) chrupavkách",
+        "B": "Do délky v růstových (epifyzárních) chrupavkách mezi diafýzou a epifýzou, do šířky z okostice (periostu) a endostu aposicí",
+        "C": "Do délky ze synoviální vrstvy kloubního pouzdra, do šířky přeměnou kostní dřeně na kompaktní kost",
+        "D": "Do délky i do šířky výhradně z kloubní hyalinní chrupavky pokrývající hlavice kostí"
+      },
+      "correct": "B",
+      "explanation": "Délkový růst dlouhých kostí zajišťují růstové (epifyzární) chrupavky, zatímco růst do šířky zajišťují osteoblasty periostu a endostu mechanismem aposice. Nejčastějším chytákem je prohození obou směrů jako v možnosti A.",
+      "is_warning_topic": true
+    },
+    {
+      "id": 6,
+      "question": "Které z následujících tvrzení o osifikaci a růstu kostí NEPLATÍ?",
+      "options": {
+        "A": "Činnost buněk růstových chrupavek řídí růstový hormon (somatotropin) z hypofýzy",
+        "B": "Uzavření růstových chrupavek kolem 18.–23. roku je ukazatelem biologické dospělosti",
+        "C": "Růst dlouhých kostí do délky pokračuje ze zachovaných epifyzárních chrupavek po celý život",
+        "D": "Při osifikaci vzniká nejprve nezralá vláknitá kost, která se postupně přestavuje na kost lamelózní"
+      },
+      "correct": "C",
+      "explanation": "Růstové chrupavky mezi 18. a 23. rokem zcela zkostnatí a růst do délky končí (po celý život probíhá pouze přestavba/remodelace kostní tkáně). Ostatní tvrzení přesně odpovídají fyziologii osifikace.",
+      "is_warning_topic": true
+    },
+    {
+      "id": 7,
+      "question": "Jaké je přibližné chemické složení kostní tkáně a co tvoří hlavní součást její minerální složky?",
+      "options": {
+        "A": "Cca 60 % anorganická složka (převážně krystalky hydroxyapatitu), 30 % organický ossein (hlavně kolagen typu I) a 10 % voda",
+        "B": "Cca 60 % organický ossein (kolagen typu I), 30 % anorganická složka (uhličitan sodný) a 10 % voda",
+        "C": "Cca 50 % voda, 30 % hydroxyapatit a 20 % elastická vlákna",
+        "D": "Cca 70 % fosforečnan hořečnatý, 20 % bílkovina keratin a 10 % organický ossein"
+      },
+      "correct": "A",
+      "explanation": "Pevnost kosti dodává ~60 % minerální složky (jehlicovité krystalky hydroxyapatitu vázané na kolagenní vlákna) a pružnost ~30 % organického osseinu (z 90 % kolagen I), zbylých 10 % tvoří voda. Možnost B záměrně prohazuje podíly organické a anorganické složky.",
+      "is_warning_topic": false
+    },
+    {
+      "id": 8,
+      "question": "Které z následujících tvrzení o okostici (periosteum) NEPLATÍ?",
+      "options": {
+        "A": "Je bohatě prokrvená a inervovaná, zajišťuje výživu kosti a zprostředkovává vnímání kostní bolesti",
+        "B": "Ke kosti je pevně připojena perforujícími kolagenními vlákny",
+        "C": "Umožňuje růst kosti do šířky a při hojení zlomeniny tvoří vazivový svalek",
+        "D": "Souvisle pokrývá celý povrch kosti včetně kloubních konců"
+      },
+      "correct": "D",
+      "explanation": "Okostice pokrývá celou kost s důležitou výjimkou kloubních konců, které jsou kryty hyalinní kloubní chrupavkou. Všechny ostatní funkce periostu (výživa, bolest, růst do šířky, hojení) platí.",
+      "is_warning_topic": true
+    },
+    {
+      "id": 9,
+      "question": "Kde se nacházejí válcovité osteony (Haversův systém) tvořené až 20 soustřednými lamelami kolem centrálního kanálku?",
+      "options": {
+        "A": "V trámčité kostní tkáni (substantia spongiosa) uvnitř plochých kostí",
+        "B": "V hutné kostní tkáni (substantia compacta) na povrchu a ve středních částech dlouhých kostí",
+        "C": "Ve vláknité (fibrilární) kosti zubního cementu",
+        "D": "V hyalinní chrupavce pokrývající kloubní plochy"
+      },
+      "correct": "B",
+      "explanation": "Osteony (Haversovy systémy propojené příčnými Volkmannovými kanálky) jsou typickou stavební jednotkou hutné kompaktní kosti. Spongióza je naproti tomu tvořena prostorovou sítí křížících se kostních trámců.",
+      "is_warning_topic": false
+    },
+    {
+      "id": 10,
+      "question": "Kde probíhá krvetvorba v červené kostní dřeni u dospělého člověka?",
+      "options": {
+        "A": "Výhradně v dřeňových dutinách středních částí (diafýz) dlouhých kostí končetin",
+        "B": "Pouze v krátkých kostech zápěstí a zánártí",
+        "C": "Především v plochých a nepravidelných kostech (obratle, pánevní kost, lebka, žebra, sternum) a v proximálních částech humeru a femuru",
+        "D": "Rovnoměrně ve všech kostech kostry, protože žlutá dřeň si zachovává stejnou krvetvornou schopnost"
+      },
+      "correct": "C",
+      "explanation": "V dospělosti červená dřeň v diafýzách dlouhých kostí tukovatí na žlutou (kostní morek) a ztrácí krvetvornou schopnost. Aktivní krvetvorba přetrvává v červené dřeni plochých a nepravidelných kostí axiálního skeletu a v proximálních koncích pažní a stehenní kosti.",
+      "is_warning_topic": false
+    },
+    {
+      "id": 11,
+      "question": "Jak zasahuje hormonální regulace při poklesu hladiny vápníku v krvi (pod normu 2,25–2,75 mmol/l)?",
+      "options": {
+        "A": "Zvýší se sekrece kalcitoninu, který aktivuje osteoklasty a uvolňuje vápník z kostí do krve",
+        "B": "Zvýší se sekrece parathormonu (PTH), který aktivuje osteoklasty, zvyšuje zpětnou resorpci Ca²⁺ v ledvinách a aktivuje vitamin D",
+        "C": "Zvýší se sekrece parathormonu (PTH), který inhibuje osteoklasty a zvyšuje vylučování Ca²⁺ močí",
+        "D": "Zvýší se sekrece kalcitoninu, který blokuje vstřebávání vápníku ve střevě"
+      },
+      "correct": "B",
+      "explanation": "Parathormon (PTH) zvyšuje nízkou kalcémii uvolněním Ca²⁺ z kostí (aktivace osteoklastů), zadržením Ca²⁺ v ledvinách a aktivací vitaminu D pro vstřebávání ve střevě. Kalcitonin působí přesně opačně při vzestupu Ca²⁺ v krvi (inhibuje osteoklasty).",
+      "is_warning_topic": false
+    },
+    {
+      "id": 12,
+      "question": "Které z následujících tvrzení o chrupavce NEPLATÍ?",
+      "options": {
+        "A": "Chrupavka neobsahuje krevní ani lymfatické cévy a není inervována",
+        "B": "Živiny a odpadní látky se v ní přenášejí difuzí přes mezibuněčnou hmotu",
+        "C": "Kloubní chrupavka a vazivová chrupavka nemají vazivový obal (perichondrium)",
+        "D": "Meziobratlové ploténky a stydká spona jsou tvořeny elastickou chrupavkou"
+      },
+      "correct": "D",
+      "explanation": "Meziobratlové ploténky a stydká spona jsou tvořeny mechanicky vysoce odolnou vazivovou chrupavkou, nikoli elastickou (ta tvoří ušní boltec, Eustachovu trubici a epiglottis). Všechna ostatní tvrzení o bezcévnosti a výjimkách bez perichondria platí.",
+      "is_warning_topic": false
+    },
+    {
+      "id": 13,
+      "question": "Které přiřazení typu pevného spojení kostí a konkrétního příkladu je správné?",
+      "options": {
+        "A": "Synchondróza (spojení hyalinní chrupavkou) – např. spojení 1. žebra s hrudní kostí",
+        "B": "Symfýza (spojení hyalinní chrupavkou) – např. švy mezi kostmi lebeční klenby",
+        "C": "Synostóza (spojení vazivovou chrupavkou) – např. stydká spona a meziobratlové ploténky",
+        "D": "Syndesmóza (druhotný kostní srůst) – např. srůst křížových obratlů v kost křížovou"
+      },
+      "correct": "A",
+      "explanation": "Synchondróza je spojení hyalinní chrupavkou (typicky 1. žebro se sternem). Ostatní možnosti prohazují pojmy: symfýza = vazivová chrupavka (stydká spona, ploténky), synostóza = kostní srůst (křížová a pánevní kost), syndesmóza = spojení vazem/membránou.",
+      "is_warning_topic": false
+    },
+    {
+      "id": 14,
+      "question": "Který z následujících kloubů patří mezi klouby složené a z jakého důvodu?",
+      "options": {
+        "A": "Ramenní kloub, protože umožňuje pohyb všemi směry",
+        "B": "Kolenní kloub, protože spojuje více než dvě kosti (femur, tibii a čéšku) a navíc obsahuje vložené menisky",
+        "C": "Kyčelní kloub, protože vnitřní vrstva jeho pouzdra produkuje synoviální tekutinu",
+        "D": "Mezičlánkové klouby prstů, protože jejich vnější pouzdro je zesíleno kloubními vazy (ligamenty)"
+      },
+      "correct": "B",
+      "explanation": "Složený kloub spojuje více než 2 kosti nebo má vložené chrupavčité destičky (disky/menisky) vyrovnávající zakřivení ploch — koleno splňuje obě podmínky. Ramenní, kyčelní i mezičlánkové klouby spojují jen dvě kosti (jednoduché klouby).",
+      "is_warning_topic": false
+    },
+    {
+      "id": 15,
+      "question": "Jaký typ kloubu podle tvaru kloubních ploch se nachází na bázi palce ruky a umožňuje jeho opozici (protistojnost)?",
+      "options": {
+        "A": "Čepový kloub",
+        "B": "Válcový kloub",
+        "C": "Sedlový kloub",
+        "D": "Kladkový kloub"
+      },
+      "correct": "C",
+      "explanation": "Sedlový kloub (každá kloubní plocha má dutou i vypouklou část) spojuje kost trapézovou a 1. metakarp, což umožňuje opozici palce. Čepový kloub je mezi atlasem a axisem, kladkový v lokti a válcový u článků prstů.",
+      "is_warning_topic": false
+    },
+    {
+      "id": 16,
+      "question": "Jaké je správné fyziologické (2× esovité) zakřivení lidské páteře?",
+      "options": {
+        "A": "Krční a bederní kyfóza (prohnutí dopředu); hrudní a křížová lordóza (prohnutí dozadu)",
+        "B": "Krční a hrudní lordóza (prohnutí dozadu); bederní a křížová kyfóza (prohnutí dopředu)",
+        "C": "Krční a bederní skolióza (prohnutí dopředu); hrudní a křížová kyfóza (prohnutí dozadu)",
+        "D": "Krční a bederní lordóza (prohnutí dopředu); hrudní a křížová kyfóza (prohnutí dozadu)"
+      },
+      "correct": "D",
+      "explanation": "Lordóza je prohnutí dopředu (krční a bederní úsek), kyfóza je prohnutí dozadu (hrudní a křížový úsek). Možnost A oba pojmy prohazuje a C chybně řadí do fyziologie skoliózu (patologické vybočení do boku).",
+      "is_warning_topic": false
+    },
+    {
+      "id": 17,
+      "question": "Čím se od ostatních obratlů výrazně liší první krční obratel – nosič (atlas, C1)?",
+      "options": {
+        "A": "Nemá obratlové tělo, je tvořen dvěma oblouky a ve spojení s týlními kondyly umožňuje kývavé pohyby hlavy",
+        "B": "Z jeho těla vystupuje zub (dens axis), kolem něhož se otáčí hlava",
+        "C": "Má nejmohutnější tělo ze všech obratlů a čtyřhranný trnový výběžek",
+        "D": "Srůstá druhotně synostózou s týlní kostí, čímž chrání prodlouženou míchu"
+      },
+      "correct": "A",
+      "explanation": "Nosič (atlas, C1) postrádá tělo, skládá se ze dvou oblouků a nese lebku na horních kloubních jamkách pro kývání. Chyták v B popisuje 2. krční obratel (čepovec/axis) a C popisuje bederní obratle.",
+      "is_warning_topic": false
+    },
+    {
+      "id": 18,
+      "question": "Jak se dělí 12 párů žeber (costae) podle jejich předního připojení?",
+      "options": {
+        "A": "5 párů pravých, 5 párů nepravých a 2 páry volných žeber",
+        "B": "6 párů pravých, 4 páry nepravých a 2 páry volných žeber",
+        "C": "7 párů pravých (přímo na sternum), 3 páry nepravých (na chrupavku předchozího žebra) a 2 páry volných žeber",
+        "D": "8 párů pravých, 2 páry nepravých a 2 páry volných žeber"
+      },
+      "correct": "C",
+      "explanation": "Prvních 7 párů jsou pravá žebra připojená vlastní chrupavkou přímo k hrudní kosti, 8.–10. pár jsou nepravá žebra (připojená k chrupavce předchozího žebra) a 11.–12. pár jsou volná žebra končící v břišní stěně.",
+      "is_warning_topic": false
+    },
+    {
+      "id": 19,
+      "question": "Která dvojice „lebeční kost – významná anatomická struktura“ je přiřazena SPRÁVNĚ?",
+      "options": {
+        "A": "Kost spánková (kost skalní) – uložení vnitřního ucha (labyrinthus osseus)",
+        "B": "Kost čelní – turecké sedlo s uloženým podvěskem mozkovým (hypofýzou)",
+        "C": "Kost týlní – dírkovaná ploténka pro průchod vláken čichového nervu",
+        "D": "Kost klínová – velký týlní otvor pro přechod prodloužené míchy"
+      },
+      "correct": "A",
+      "explanation": "Kost skalní (pars petrosa) je nejtvrdší částí spánkové kosti (nemá spongiózu) a ukrývá vnitřní ucho. Ostatní možnosti prohazují klíčové útvary: turecké sedlo patří ke klínové kosti, dírkovaná ploténka k čichové a velký týlní otvor k týlní kosti.",
+      "is_warning_topic": false
+    },
+    {
+      "id": 20,
+      "question": "Který lebeční šev spojuje kost čelní s oběma kostmi temenními?",
+      "options": {
+        "A": "Šev šípový (sutura sagittalis)",
+        "B": "Šev lambdový (sutura lambdoidea)",
+        "C": "Šev šupinový (sutura squamosa)",
+        "D": "Šev věncový / korunový (sutura coronalis)"
+      },
+      "correct": "D",
+      "explanation": "Věncový (korunový) šev odděluje kost čelní od obou temenních kostí. Šípový šev spojuje obě temenní kosti navzájem, lambdový temenní s týlní a šupinový temenní se spánkovou.",
+      "is_warning_topic": false
+    },
+    {
+      "id": 21,
+      "question": "Které z následujících tvrzení o kostře horní a dolní končetiny NEPLATÍ?",
+      "options": {
+        "A": "Kost vřetenní (radius) směřuje na předloktí k palci, kost loketní (ulna) k malíčku",
+        "B": "Dolní epifýza holenní kosti (tibie) tvoří vnitřní kotník, kost lýtková (fibula) tvoří vnější kotník",
+        "C": "Každá pánevní kost vzniká srůstem tří kostí – kyčelní, sedací a stydké",
+        "D": "Kostra ruky se skládá ze 7 zápěstních, 5 záprstních kostí a 15 článků prstů"
+      },
+      "correct": "D",
+      "explanation": "Kostra ruky má 27 kůstek: 8 zápěstních (ve 2 řadách), 5 záprstních a 14 článků prstů (palec má jen 2, ostatní prsty po 3). Číslo 7 je chyták převzatý z kostry nohy (7 kostí zánártních).",
+      "is_warning_topic": false
+    },
+    {
+      "id": 22,
+      "question": "Jak se odborně nazývají kůstky zabudované do úponových šlach (největší je čéška – patella) a kosti lebky obsahující vzdušné dutiny (sinusy)?",
+      "options": {
+        "A": "Kosti krátké (ossa brevia) a kosti ploché (ossa plana)",
+        "B": "Kůstky sesamské (ossa sesamoidea) a kosti vzdušné (ossa pneumatica)",
+        "C": "Kosti nepravidelné (ossa irregularia) a kosti lamelózní",
+        "D": "Kůstky ševní a kosti kortikální"
+      },
+      "correct": "B",
+      "explanation": "Čéška (patella) je největší sesamská kůstka (ve šlaše čtyřhlavého stehenního svalu) a lebeční kosti s vedlejšími nosními dutinami (čelní, čichová, klínová, horní čelist) jsou kosti vzdušné (ossa pneumatica). Ostatní kategorie označují jiné tvary či typy kostní tkáně.",
+      "is_warning_topic": false
+    }
+  ]
+}

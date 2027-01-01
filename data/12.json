@@ -1,0 +1,431 @@
+{
+  "deck_id": "12",
+  "title": "Žlázy s vnitřní sekrecí",
+  "exam_alerts": [
+    {
+      "topic": "Endokrinní pankreas a regulace glykémie (z 00_Pozor)",
+      "detail": "Langerhansovy ostrůvky (~1 milion) tvoří v A-buňkách glukagon (↑ glykémie: glykogenolýza v játrech, glukoneogeneze), v B-buňkách (~60 %) inzulin (↓ glykémie přes přenašeč GLUT4 ve svalech a tuku) + amylin, v D-buňkách somatostatin (parakrinně tlumí inzulin i glukagon) a v F-buňkách pankreatický polypeptid."
+    },
+    {
+      "topic": "Neurohypofýza hormony NEPRODUKUJE",
+      "detail": "Zadní lalok hypofýzy pouze skladuje a uvolňuje do krve oxytocin a ADH (vazopresin), které se syntetizují v hypotalamu. Nedostatek ADH vede k centrálnímu diabetes insipidus (tvorba velkého množství zředěné moči; léčba syntetickým analogem desmopresinem)."
+    },
+    {
+      "topic": "Štítná žláza: jódové hormony vs. C-buňky",
+      "detail": "Folikuly vyplněné koloidem (thyreoglobulin) tvoří za nezbytné účasti jódu tyroxin (T₄) a trijodtyronin (T₃) pod kontrolou osy TRH → TSH (vývoj CNS, ↑ bazální metabolismus, termogeneze, + chronotropní a inotropní účinek). Parafolikulární C-buňky tvoří kalcitonin, který tlumí osteoklasty, ale u dospělých má na kalcémii jen malý vliv."
+    },
+    {
+      "topic": "Glukokortikoidy (kortizol): metabolismus, imunita a rizika léčby",
+      "detail": "Kortizol zvyšuje glykémii (glukoneogeneze z bílkovin, katabolismus proteinů, redistribuce tuků do trupu a tváře) a působí protizánětlivě (bez odstranění příčiny!), protialergicky a imunosupresivně. Dlouhodobá léčba tlumí osu hypotalamus–hypofýza–nadledviny (riziko adrenální insuficience po vysazení), způsobuje iatrogenní Cushingův syndrom, osteoporózu a těžké infekce."
+    },
+    {
+      "topic": "Dřeň nadledvin: poplachová reakce (boj/útěk)",
+      "detail": "A-buňky secernují po aktivaci sympatických pregangliových vláken adrenalin (80 % katecholaminů: + ino-, chrono-, dromo- i batmotropní účinek na srdce, bronchodilatace, mydriáza, ↓ inzulinu, glykogenolýza), N-buňky noradrenalin (hlavně vazokonstrikce a ↑ TK). Oba se degradují na kyselinu vanilmandlovou (dopamin na homovanilovou)."
+    }
+  ],
+  "core_facts": [
+    {
+      "concept": "Princip látkového řízení a zpětné vazby",
+      "what_to_know": "Hormony (peptidy/proteiny, steroidy, deriváty aminokyselin, eikosanoidy) se přenášejí krví nebo lymfou, jsou vysoce účinné i v minimálním množství a působí specificky jen na buňky s receptory (změnou prostupnosti membrány, aktivací enzymů nebo syntézou bílkovin v jádře). Hierarchické řízení (CNS → hypotalamus → adenohypofýza → žláza → cílová tkáň) funguje hlavně na principu negativní zpětné vazby (servomechanismus).",
+      "cs_hook_or_mnemonic": "Uzavřená regulační smyčka (negative feedback loop) s broadcast přenosem: hormon koluje po celém systému, ale zprávu dekóduje jen cílový uzel s odpovídajícím rozhraním (receptorem)."
+    },
+    {
+      "concept": "Hypotalamus a regulační hormony (RH / IH)",
+      "what_to_know": "Malá oblast mezimozku (~4 cm³) s desítkami jader; řídící centrum autonomního nervového systému a propojovací článek mezi nervovým a endokrinním systémem. Pro adenohypofýzu tvoří liberiny (RH: CRH, GnRH, GHRH, TRH) a statiny (IH: somatostatin tlumí STH/GH; prolaktostatin = dopamin tlumí prolaktin).",
+      "cs_hook_or_mnemonic": "Hardwarový bridge mezi elektrickou sběrnicí (CNS) a chemickou sběrnicí (endokrinní osy): liberiny = řídicí bit ENABLE, statiny = DISABLE."
+    },
+    {
+      "concept": "Adenohypofýza (pars distalis): acidofilní a bazofilní buňky",
+      "what_to_know": "Hypofýza sedí v tureckém sedle (sella turcica) kosti klínové. Acidofilní buňky (převažují, jednoduché proteiny) tvoří růstový hormon (GH/STH – působí přímo i přes IGF-1) a prolaktin (PRL). Bazofilní buňky tvoří glykoproteiny TSH (štítná žláza), FSH a LH (gonadotropiny) a peptid ACTH (kůra nadledvin – glukokortikoidy). Pars intermedia je u dospělých rudimentární (MSH vzniká štěpením POMC).",
+      "cs_hook_or_mnemonic": "Mnemo B-FLAT pro bazofilní buňky: FSH, LH, ACTH, TSH; zbylé dva jednoduché proteiny (GH a Prolaktin) patří k acidofilním."
+    },
+    {
+      "concept": "Tři vrstvy kůry nadledvin a korové androgeny",
+      "what_to_know": "Buňky kůry tvoří pod vazivovým pouzdrem 3 koncentrické vrstvy: zona glomerulosa (mineralokortikoidy – aldosteron), zona fasciculata (65 % kůry, glukokortikoidy – kortizol) a zona reticularis (androgeny – DHEA, DHEAS, androstenedion jako prekurzory pohlavních steroidů). Nadbytek korových androgenů způsobuje u žen virilizaci a u dětí předčasnou pubertu (pubertas praecox).",
+      "cs_hook_or_mnemonic": "Od pouzdra dovnitř GFR = Sůl, Cukr, Sex (Glomerulosa = Na⁺/aldosteron, Fasciculata = glukóza/kortizol, Reticularis = androgeny)."
+    },
+    {
+      "concept": "Aldosteron a systém renin–angiotenzin–aldosteron (RAAS)",
+      "what_to_know": "Pokles prokrvení ledvin aktivuje v juxtaglomerulárním aparátu sekreci reninu, který štěpí jaterní angiotenzinogen na angiotenzin I; enzym ACE (plicní a renální endotel) tvoří angiotenzin II (vazokonstrikce arteriol, ↑ sympatiku, výdej ADH a aldosteronu). Aldosteron v P-buňkách sběrných kanálků ledvin zvyšuje reabsorpci Na⁺ (expanze objemu ECT) a sekreci K⁺, v α-interkalárních buňkách zvyšuje sekreci H⁺ (acidifikace moči).",
+      "cs_hook_or_mnemonic": "Kaskádová pipeline pro obnovu tlaku: senzor nízkého průtoku (ledvina) → aktivace prekurzoru (játra) → konverze middlewarem (ACE v endotelu) → paralelní zvýšení odporu cév i objemu tekutin."
+    },
+    {
+      "concept": "Příštítná tělíska a parathormon (PTH)",
+      "what_to_know": "Čtyři čočkovité útvary na zadní straně laloků štítné žlázy (hlavní buňky tvoří PTH; oxyfilní buňky nemají plně známou funkci). PTH udržuje hladinu ionizovaného Ca²⁺ v krvi (uvolňuje Ca²⁺ z kostí, zvyšuje jeho zpětnou resorpci v ledvinách a nepřímo vstřebávání ve střevě aktivací kalcitriolu) a současně snižuje hladinu fosfátů v plazmě zvýšením jejich vylučování ledvinami.",
+      "cs_hook_or_mnemonic": "PTH = Pevně Táhne Honem vápník do krve (z kostí, ledvin i střev přes vitamin D), ale fosfáty posílá pryč do moči."
+    },
+    {
+      "concept": "Šišinka (epifýza) a hormon melatonin",
+      "what_to_know": "Nepárový kuželovitý útvar v epithalamu mezimozku tvořený pinealocyty; s věkem se v něm ukládá mozkový písek (acervulus cerebri z hydroxyapatitu a uhličitanu vápenatého). Melatonin řídí cirkadiánní a cirkanuální biorytmy, spánek a činnost pohlavních žláz (lokálně vzniká i v sítnici a GIT): tma jeho sekreci podporuje, světlo (hlavně modré 460–480 nm přes sítnici a hypotalamus) ji tlumí.",
+      "cs_hook_or_mnemonic": "Biologické systémové hodiny (RTC) kalibrované optickým senzorem sítnice — modré světlo (~470 nm) posílá signál STOP pro noční sekreci melatoninu."
+    },
+    {
+      "concept": "Brzlík (thymus) a difuzní neuroendokrinní systém (APUD)",
+      "what_to_know": "Brzlík v předním mediastinu zajišťuje zrání a selekci T-lymfocytů a centrální imunologickou toleranci; od puberty involuuje (náhrada tukem), ale tvorba T-lymfocytů v menší míře pokračuje i v dospělosti. Difuzní neuroendokrinní systém (dříve APUD) produkuje tkáňové hormony: srdce (ANP, BNP), ledviny (erytropoetin, kalcitriol, renin), cévní endotel (ACE, endotelin, NO/EDRF), GIT (gastrin, sekretin, CCK, ghrelin), játra (somatomediny/IGF, hepcidin), tuková tkáň (leptin, adiponektin).",
+      "cs_hook_or_mnemonic": "Zatímco endokrinní žlázy jsou centralizované servery, APUD buňky fungují jako distribuované mikroslužby nasazené přímo uvnitř jednotlivých orgánů."
+    }
+  ],
+  "vs_pairs": [
+    {
+      "left_term": "Látkové (hormonální) řízení",
+      "left_desc": "Chemické signály (hormony) přenášené krví a lymfou.",
+      "right_term": "Nervové řízení",
+      "right_desc": "Elektrické signály šířené po nervových vláknech.",
+      "key_difference": "Hormonální řízení má pomalejší nástup, ale působí dlouhodoběji."
+    },
+    {
+      "left_term": "Spojení hypotalamu s adenohypofýzou",
+      "left_desc": "Cévní portální systém (primární a sekundární kapilární pleteň z a. hypophysialis superior) přenášející liberiny a statiny.",
+      "right_term": "Spojení hypotalamu s neurohypofýzou",
+      "right_desc": "Nervová dráha (tractus hypothalamo-hypophysialis) tvořená nemyelinizovanými axony z nucleus supraopticus et paraventricularis.",
+      "key_difference": "Přední lalok je řízen cévně přes portální oběh, zadní lalok přímo nervově axony ve stopce hypofýzy."
+    },
+    {
+      "left_term": "Prolaktin (PRL)",
+      "left_desc": "Produkt acidofilních mammotropních buněk adenohypofýzy; stimuluje rozvoj mléčné žlázy a produkci mléka.",
+      "right_term": "Oxytocin",
+      "right_desc": "Hormon z hypotalamu uvolňovaný neurohypofýzou; vyvolává děložní kontrakce při porodu a ejekci mléka.",
+      "key_difference": "Prolaktin řídí tvorbu mléka, kdežto oxytocin zajišťuje jeho vypuzování."
+    },
+    {
+      "left_term": "Folikuly stimulující hormon (FSH)",
+      "left_desc": "U žen stimuluje zrání ovariálního folikulu, u mužů podporuje spermatogenezi.",
+      "right_term": "Luteinizační hormon (LH)",
+      "right_desc": "U žen spouští ovulaci a podporuje tvorbu progesteronu, u mužů stimuluje tvorbu testosteronu.",
+      "key_difference": "FSH řídí zrání pohlavních buněk/folikulů, zatímco LH spouští ovulaci a tvorbu progesteronu či testosteronu."
+    },
+    {
+      "left_term": "Hypotyreóza",
+      "left_desc": "↓ bazální metabolismus a tvorba tepla, bradykardie, diastolická hypertenze, suchá kůže, myxedém, přibývání hmotnosti; v raném věku nevratné postižení CNS.",
+      "right_term": "Hypertyreóza (tyreotoxikóza)",
+      "right_desc": "↑ bazální metabolismus a tvorba tepla, tachykardie, ↑ systolický a pulzní tlak, vlhká kůže, třes, nervozita, nespavost (nejčastěji Gravesova-Basedowova choroba).",
+      "key_difference": "Opačný metabolický a srdeční profil; struma i svalová slabost se však mohou objevit u obou, exoftalmus je specifický pro Gravesovu orbitopatii."
+    },
+    {
+      "left_term": "Kůra nadledvin",
+      "left_desc": "Žlutá (bohatá na lipidy), 70 % objemu; produkuje cca 30 steroidních hormonů ve 3 vrstvách (řízena osou CRH–ACTH či RAAS).",
+      "right_term": "Dřeň nadledvin",
+      "right_desc": "Červená (silně prokrvená), 30 % objemu; součást sympatoadrenálního systému, produkuje katecholaminy.",
+      "key_difference": "Kůra tvoří steroidní hormony z cholesterolu, zatímco dřeň funguje jako modifikované sympatické ganglion secernující katecholaminy."
+    }
+  ],
+  "must_know_numbers": [
+    {
+      "metric": "Hmotnost hypofýzy",
+      "value": "cca 0,5 g",
+      "context": "Oválné tělísko velikosti třešně v tureckém sedle (sella turcica)"
+    },
+    {
+      "metric": "Hmotnost štítné žlázy",
+      "value": "15–25 g",
+      "context": "Laloky dlouhé 4–6 cm, istmus před 2.–4. tracheálním prstencem"
+    },
+    {
+      "metric": "Počet a hmotnost příštítných tělísek",
+      "value": "4 útvary (celkem 0,4 g)",
+      "context": "Rozměr cca 3 × 6 mm na horním a dolním pólu zadní strany štítné žlázy"
+    },
+    {
+      "metric": "Podíl kůry a dřeně nadledvin",
+      "value": "kůra 70 %, dřeň 30 %",
+      "context": "Celková hmotnost 8–10 g; kůra tvoří cca 30 steroidů, zona fasciculata = 65 % kůry"
+    },
+    {
+      "metric": "Podíl adrenalinu v dřeni nadledvin",
+      "value": "80 % vylučovaných katecholaminů",
+      "context": "Tvořen A-buňkami dřeně nadledvin při stresové poplachové reakci"
+    },
+    {
+      "metric": "Podíl B-buněk v Langerhansových ostrůvcích",
+      "value": "cca 60 %",
+      "context": "Produkují inzulin a amylin; celkem cca 1 milion ostrůvků v pankreatu"
+    },
+    {
+      "metric": "Vlnová délka světla tlumící melatonin",
+      "value": "460–480 nm (modré světlo)",
+      "context": "Nejúčinněji snižuje sekreci z epifýzy (hmotnost šišinky cca 120 mg)"
+    }
+  ],
+  "traps": [
+    "Neurohypofýza hormony nevyrábí: test rád podsunuje, že zadní lalok „syntetizuje“ oxytocin a ADH — ve skutečnosti je syntetizuje hypotalamus a neurohypofýza je jen skladuje a vydává do krve.",
+    "Prohození prolaktinu a oxytocinu: prolaktin (adenohypofýza) podporuje tvorbu mléka, oxytocin (neurohypofýza) vyvolává jeho vypuzování a kontrakce dělohy.",
+    "Kalcitonin vs. parathormon a fosfáty: kalcitonin nevzniká v příštítných tělískách, ale v C-buňkách štítné žlázy (u dospělého má na kalcémii malý vliv); PTH naopak udržuje Ca²⁺ v krvi, ale hladinu fosfátů v plazmě snižuje.",
+    "Exoftalmus, struma a svalová slabost: exoftalmus není obecným znakem každé hypertyreózy (patří ke Gravesově orbitopatii), kdežto struma i svalová slabost se mohou objevit u hypo- i hypertyreózy.",
+    "Brzlík v dospělosti a diabetes insipidus: involuce brzlíku po pubertě neznamená úplný konec tvorby T-lymfocytů (v menší míře pokračuje i v dospělosti); nedostatek ADH nevyvolává diabetes mellitus, ale centrální diabetes insipidus se zředěnou močí."
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "question": "Která z následujících charakteristik přesně vystihuje látkové (hormonální) řízení ve srovnání s nervovým řízením?",
+      "options": {
+        "A": "Působí rychleji než nervové řízení, ale jeho účinek po vysazení signálu okamžitě mizí.",
+        "B": "Působí nespecificky na všechny buňky těla bez ohledu na přítomnost receptorů.",
+        "C": "Nastupuje pomaleji než nervové řízení, avšak jeho regulační účinek je dlouhodobější.",
+        "D": "Nevyžaduje tekutý transportní systém, protože hormony se šíří výhradně po axonech."
+      },
+      "correct": "C",
+      "explanation": "Látkové řízení pomocí hormonů je ve srovnání s nervovým řízením pomalejší, ale má dlouhodobější efekt. Chytákem v A je prohození rychlosti, v B opomenutí receptorové specifičnosti a v D popření role krve a lymfy jako přenašečů.",
+      "is_warning_topic": false
+    },
+    {
+      "id": 2,
+      "question": "Jakým způsobem je hypotalamus anatomicky a funkčně propojen s předním lalokem hypofýzy (adenohypofýzou)?",
+      "options": {
+        "A": "Cévním portálním systémem přes primární a sekundární kapilární pleteň pro přenos liberinů a statinů.",
+        "B": "Nemyelinizovanými axony dráhy tractus hypothalamo-hypophysialis pro přenos oxytocinu a ADH.",
+        "C": "Myelinizovanými vlákny autonomního sympatiku vedoucími z jader prodloužené míchy do stopky.",
+        "D": "Přímým vývodem žlázy ústícím přes turecké sedlo do dutiny třetí mozkové komory."
+      },
+      "correct": "A",
+      "explanation": "Hypotalamus řídí adenohypofýzu cévně přes hypofyzární portální systém (primární a sekundární kapilární pleteň), do něhož uvolňuje liberiny a statiny. Možnost B je častý chyták — popisuje nervové spojení s neurohypofýzou.",
+      "is_warning_topic": false
+    },
+    {
+      "id": 3,
+      "question": "Které tvrzení o zadním laloku hypofýzy (neurohypofýze) je správné?",
+      "options": {
+        "A": "Sám syntetizuje oxytocin a antidiuretický hormon, které ukládá ve svých acidofilních buňkách.",
+        "B": "Produkuje tropní hormony TSH a ACTH na základě stimulace hypotalamickými liberiny.",
+        "C": "Tvoří prolaktin stimulující tvorbu mléka a melatonin řídící cirkadiánní biorytmy.",
+        "D": "Hormony sám neprodukuje, pouze skladuje a do krve uvolňuje oxytocin a ADH z hypotalamu."
+      },
+      "correct": "D",
+      "explanation": "Neurohypofýza žádné hormony sama nevyrábí — pouze uvolňuje do krve oxytocin a ADH, které vznikají v jádrech hypotalamu. Možnost A je nejčastější zkouškový chyták záměnou místa syntézy a místa uvolnění.",
+      "is_warning_topic": true
+    },
+    {
+      "id": 4,
+      "question": "Jaký je správný vztah mezi účinky prolaktinu a oxytocinu při kojení?",
+      "options": {
+        "A": "Prolaktin vyvolává vypuzování mléka a děložní kontrakce, zatímco oxytocin stimuluje tvorbu mléka.",
+        "B": "Prolaktin stimuluje rozvoj mléčné žlázy a tvorbu mléka, zatímco oxytocin vyvolává jeho vypuzování.",
+        "C": "Oba hormony vznikají v neurohypofýze a společně tlumí laktaci po skončení porodu.",
+        "D": "Oba hormony tvoří bazofilní buňky adenohypofýzy pod přímým vlivem hypotalamického dopaminu."
+      },
+      "correct": "B",
+      "explanation": "Prolaktin (z acidofilních buněk adenohypofýzy) podporuje rozvoj mléčné žlázy a produkci mléka, kdežto oxytocin (uvolňovaný neurohypofýzou) vyvolává vypuzování mléka a děložní kontrakce. Možnost A přesně prohazuje jejich role.",
+      "is_warning_topic": false
+    },
+    {
+      "id": 5,
+      "question": "K jakému onemocnění vede nedostatek antidiuretického hormonu (ADH) a jaký je jeho hlavní projev?",
+      "options": {
+        "A": "Centrální diabetes insipidus s tvorbou velkého množství zředěné moči, léčený desmopresinem.",
+        "B": "Diabetes mellitus s hyperglykémií a vylučováním glukózy do moči, léčený podáváním inzulinu.",
+        "C": "Myxedém s hromaděním glykosaminoglykanů v podkoží a poklesem bazálního metabolismu.",
+        "D": "Cushingův syndrom s retencí sodíku, výraznou obezitou trupu a atrofií kosterního svalstva."
+      },
+      "correct": "A",
+      "explanation": "Bez ADH ledviny nevstřebávají vodu ve sběrných kanálcích a vzniká centrální diabetes insipidus s masivní tvorbou zředěné moči, léčený syntetickým analogem desmopresinem. Hlavním chytákem je záměna za diabetes mellitus (B).",
+      "is_warning_topic": false
+    },
+    {
+      "id": 6,
+      "question": "Který z následujících hormonů NEPATŘÍ mezi produkty předního laloku hypofýzy (adenohypofýzy)?",
+      "options": {
+        "A": "Adrenokortikotropní hormon (ACTH) stimulující kůru nadledvin",
+        "B": "Thyreotropní hormon (TSH) řídící činnost štítné žlázy",
+        "C": "Antidiuretický hormon (ADH) zvyšující vstřebávání vody v ledvinách",
+        "D": "Růstový hormon (GH) působící na růstové ploténky i přes IGF-1"
+      },
+      "correct": "C",
+      "explanation": "ADH je syntetizován v hypotalamu a uvolňován ze zadního laloku (neurohypofýzy), nikoli produkován adenohypofýzou. ACTH, TSH i GH jsou skutečné produkty pars distalis adenohypofýzy.",
+      "is_warning_topic": false
+    },
+    {
+      "id": 7,
+      "question": "Jakou hlavní funkci plní luteinizační hormon (LH) u žen a u mužů?",
+      "options": {
+        "A": "U žen zajišťuje zrání ovariálního folikulu, u mužů podporuje především spermatogenezi.",
+        "B": "U žen spouští ovulaci a tvorbu progesteronu, u mužů stimuluje tvorbu testosteronu.",
+        "C": "U žen vyvolává děložní kontrakce při porodu, u mužů inhibuje sekreci růstového hormonu.",
+        "D": "U žen stimuluje produkci mléka v mléčné žláze, u mužů řídí tvorbu aldosteronu v nadledvinách."
+      },
+      "correct": "B",
+      "explanation": "LH u žen spouští ovulaci a podporuje tvorbu progesteronu, u mužů stimuluje syntézu testosteronu. Chyták v A popisuje druhý gonadotropin — folikuly stimulující hormon (FSH).",
+      "is_warning_topic": false
+    },
+    {
+      "id": 8,
+      "question": "Které dva hypotalamické hormony působí jako statiny (IH) tlumící sekreci v adenohypofýze?",
+      "options": {
+        "A": "Tyroliberin (TRH) tlumící sekreci TSH a kortikoliberin (CRH) tlumící sekreci ACTH.",
+        "B": "Oxytocin tlumící sekreci prolaktinu a vazopresin (ADH) tlumící sekreci gonadotropinů.",
+        "C": "Gonadoliberin (GnRH) tlumící FSH a somatoliberin (GHRH) tlumící uvolňování kortizolu.",
+        "D": "Somatostatin tlumící sekreci růstového hormonu (STH) a dopamin tlumící sekreci prolaktinu."
+      },
+      "correct": "D",
+      "explanation": "Hypotalamické statiny jsou somatostatin (inhibuje STH/GH) a prolaktostatin, tedy dopamin (inhibuje prolaktin). Možnosti A a C uvádějí liberiny (RH), které sekreci naopak stimulují.",
+      "is_warning_topic": false
+    },
+    {
+      "id": 9,
+      "question": "Kde ve štítné žláze vznikají hormony T₃, T₄ a kalcitonin (CT) a co je nezbytným substrátem pro T₃ a T₄?",
+      "options": {
+        "A": "T₃ a T₄ tvoří parafolikulární C-buňky z vápníku, kalcitonin vzniká ve folikulech z jódu.",
+        "B": "Všechny tři hormony vznikají společně v koloidu folikulů z cholesterolu pod vlivem ACTH.",
+        "C": "T₃ a T₄ vznikají ve folikulech za účasti jódu, kalcitonin tvoří parafolikulární C-buňky.",
+        "D": "T₃ a T₄ tvoří štítná žláza z železa, zatímco kalcitonin produkují výhradně příštítná tělíska."
+      },
+      "correct": "C",
+      "explanation": "Folikulární buňky štítné žlázy tvoří s využitím jódu tyroxin (T₄) a trijodtyronin (T₃), zatímco parafolikulární C-buňky syntetizují kalcitonin. Možnosti A a D zaměňují buněčné typy nebo přiřazují kalcitonin příštítným tělískům.",
+      "is_warning_topic": true
+    },
+    {
+      "id": 10,
+      "question": "Které z následujících tvrzení o poruchách funkce štítné žlázy NEPLATÍ?",
+      "options": {
+        "A": "Exoftalmus je obecným a nutným příznakem každé formy hypertyreózy bez ohledu na příčinu.",
+        "B": "Neléčená kongenitální hypotyreóza v raném věku může způsobit nevratné neurovývojové postižení.",
+        "C": "Struma i svalová slabost se mohou vyskytovat jak při hypotyreóze, tak při hypertyreóze.",
+        "D": "U hypotyreózy dospělých dochází ke zpomalení srdeční činnosti, poklesu metabolismu a myxedému."
+      },
+      "correct": "A",
+      "explanation": "Exoftalmus vzniká specificky při autoimunitní Gravesově orbitopatii (zánět a zmnožení tkání v očnici), a není tedy obecným příznakem každé hypertyreózy. Tvrzení B, C i D jsou podle přednášky správná (struma ani svalová slabost nejsou výhradně pro jednu z poruch).",
+      "is_warning_topic": false
+    },
+    {
+      "id": 11,
+      "question": "Jaký je souhrnný účinek parathormonu (PTH) produkovaného hlavními buňkami příštítných tělísek?",
+      "options": {
+        "A": "Snižuje hladinu vápníku v krvi tlumivým účinkem na osteoklasty a zvyšuje hladinu fosfátů.",
+        "B": "Ukládá vápník do kostí, snižuje jeho vstřebávání ve střevě a tlumí tvorbu kalcitriolu.",
+        "C": "Zvyšuje zpětnou resorpci sodíku v ledvinách a současně podporuje vylučování vápníku močí.",
+        "D": "Udržuje hladinu ionizovaného vápníku v krvi (kost, ledviny, střevo) a snižuje fosfáty v plazmě."
+      },
+      "correct": "D",
+      "explanation": "PTH zvyšuje a udržuje hladinu ionizovaného Ca²⁺ v krvi (uvolnění z kostí, reabsorpce v ledvinách, aktivace kalcitriolu pro vstřebávání ve střevě) a zároveň snižuje plazmatické fosfáty jejich zvýšeným vylučováním ledvinami. Možnost A je chyták s účinkem kalcitoninu.",
+      "is_warning_topic": false
+    },
+    {
+      "id": 12,
+      "question": "Jakou hlavní úlohu má brzlík (thymus) v lidském organismu a jak se mění po pubertě?",
+      "options": {
+        "A": "Zajišťuje zrání B-lymfocytů a po pubertě zcela zaniká bez jakékoli zbytkové funkce v dospělosti.",
+        "B": "Zajišťuje zrání a selekci T-lymfocytů; po pubertě involuuje, ale tvorba v menší míře pokračuje.",
+        "C": "Produkuje kalcitonin a parathormon; v dospělosti se zvětšuje a přebírá funkci kostní dřeně.",
+        "D": "Tvoří erytropoetin pro krvetvorbu a od puberty je postupně nahrazován vazivovým pouzdrem štítnice."
+      },
+      "correct": "B",
+      "explanation": "Hlavní funkcí brzlíku je zrání a selekce T-lymfocytů a vytváření centrální imunologické tolerance; od puberty se část tkáně nahrazuje tukem, ale tvorba T-lymfocytů v menší míře pokračuje i v dospělosti. Chyták v A zaměňuje T-lymfocyty za B-lymfocyty a tvrdí úplný zánik.",
+      "is_warning_topic": false
+    },
+    {
+      "id": 13,
+      "question": "Jaké je správné přiřazení tří vrstev kůry nadledvin (od pouzdra směrem k dřeni) k jejich hlavním produktům?",
+      "options": {
+        "A": "Zona glomerulosa – mineralokortikoidy, zona fasciculata – glukokortikoidy, zona reticularis – androgeny.",
+        "B": "Zona glomerulosa – glukokortikoidy, zona fasciculata – katecholaminy, zona reticularis – aldosteron.",
+        "C": "Zona reticularis – mineralokortikoidy, zona fasciculata – androgeny, zona glomerulosa – kortizol.",
+        "D": "Zona fasciculata – aldosteron, zona glomerulosa – adrenalin, zona reticularis – glukokortikoidy."
+      },
+      "correct": "A",
+      "explanation": "Od pouzdra k dřeni následují zona glomerulosa (mineralokortikoidy – aldosteron), zona fasciculata (glukokortikoidy – kortizol) a zona reticularis (androgeny – DHEA/DHEAS, androstenedion). Ostatní možnosti vrstvy přehazují nebo chybně přidávají katecholaminy z dřeně.",
+      "is_warning_topic": false
+    },
+    {
+      "id": 14,
+      "question": "Jak působí aldosteron v ledvinách a který enzym přeměňuje angiotenzin I na účinný angiotenzin II v systému RAAS?",
+      "options": {
+        "A": "Zvyšuje vylučování Na⁺ a zpětnou resorpci K⁺; angiotenzin I přeměňuje renin tvořený v játrech.",
+        "B": "Zvyšuje vstřebávání glukózy v proximálním tubulu; angiotenzin I aktivuje ACTH z adenohypofýzy.",
+        "C": "Snižuje objem extracelulární tekutiny vylučováním vody; angiotenzin I štěpí parathormon.",
+        "D": "Zvyšuje resorpci Na⁺ a sekreci K⁺ (i H⁺) ve sběrných kanálcích; angiotenzin I přeměňuje enzym ACE."
+      },
+      "correct": "D",
+      "explanation": "Aldosteron zvyšuje zpětnou resorpci Na⁺ a sekreci K⁺ v P-buňkách (a sekreci H⁺ v α-interkalárních buňkách) sběrných kanálků; angiotenzin I na angiotenzin II konvertuje enzym ACE v plicním a renálním endotelu. Chyták v A obrací transport iontů a zaměňuje renin (z ledvin) s ACE.",
+      "is_warning_topic": false
+    },
+    {
+      "id": 15,
+      "question": "Které z následujících tvrzení o účincích nebo léčebném podávání glukokortikoidů (zejména kortizolu) NEPLATÍ?",
+      "options": {
+        "A": "Podporují glukoneogenezi z bílkovin, zvyšují glykémii a způsobují katabolismus proteinů.",
+        "B": "Působí protizánětlivě a imunosupresivně tím, že přímo odstraňují infekční příčinu zánětu.",
+        "C": "Dlouhodobá léčba může vyvolat iatrogenní Cushingův syndrom, osteoporózu a svalovou atrofii.",
+        "D": "Po vysazení dlouhodobé terapie hrozí přetrvávající útlum osy HPA a adrenální insuficience."
+      },
+      "correct": "B",
+      "explanation": "Glukokortikoidy potlačují zánětlivé a imunitní projevy bez odstranění příčiny zánětu, a proto naopak zvyšují riziko častých a těžkých infekcí. Možnosti A, C i D popisují jejich skutečné metabolické a nežádoucí účinky.",
+      "is_warning_topic": true
+    },
+    {
+      "id": 16,
+      "question": "Který hormon tvoří přibližně 80 % katecholaminů vylučovaných dření nadledvin a jaký je konečný produkt degradace adrenalinu a noradrenalinu?",
+      "options": {
+        "A": "Noradrenalin z N-buněk; konečným produktem jejich degradace je kyselina homovanilová.",
+        "B": "Dopamin z A-buněk; konečným produktem jejich degradace je kyselina močová a kreatinin.",
+        "C": "Adrenalin z A-buněk; konečným produktem jejich degradace je kyselina vanilmandlová.",
+        "D": "Kortizol z chromafinních buněk; konečným produktem degradace je angiotenzinogen."
+      },
+      "correct": "C",
+      "explanation": "A-buňky dřeně nadledvin tvoří adrenalin (80 % vylučovaných katecholaminů) a konečným produktem degradace adrenalinu i noradrenalinu je kyselina vanilmandlová. Chyták v A podsunuje kyselinu homovanilovou, což je metabolit dopaminu.",
+      "is_warning_topic": true
+    },
+    {
+      "id": 17,
+      "question": "Který z následujících účinků NEVYVOLÁVÁ adrenalin při stresové poplachové reakci (boj/útěk)?",
+      "options": {
+        "A": "Rozšíření průdušek (bronchodilataci) a rozšíření zornic (mydriázu).",
+        "B": "Zvýšení srdeční frekvence, síly stahu, vedení vzruchu i dráždivosti myokardu.",
+        "C": "Stimulaci glykogenolýzy a zvýšení dodávky glukózy a kyslíku do svalů a mozku.",
+        "D": "Zvýšení sekrece inzulinu z pankreatu a výrazný pokles hladiny glukózy v krvi."
+      },
+      "correct": "D",
+      "explanation": "Adrenalin sekreci inzulinu naopak snižuje a stimuluje glykogenolýzu, aby měl organismus ve stresu v krvi dostatek glukózy pro svaly a mozek. Účinky v A, B i C patří mezi typické projevy sympatomimetické aktivity adrenalinu.",
+      "is_warning_topic": false
+    },
+    {
+      "id": 18,
+      "question": "Jak jsou správně přiřazeny typy buněk Langerhansových ostrůvků pankreatu k hormonům, které produkují?",
+      "options": {
+        "A": "A-buňky: glukagon; B-buňky (~60 %): inzulin a amylin; D-buňky: somatostatin; F-buňky: pankreatický polypeptid.",
+        "B": "A-buňky: inzulin a amylin; B-buňky (~60 %): glukagon; D-buňky: pankreatický polypeptid; F-buňky: somatostatin.",
+        "C": "A-buňky: somatostatin; B-buňky (~60 %): glukagon a amylin; D-buňky: inzulin; F-buňky: pankreatický polypeptid.",
+        "D": "A-buňky: pankreatický polypeptid; B-buňky (~60 %): somatostatin; D-buňky: glukagon; F-buňky: inzulin a amylin."
+      },
+      "correct": "A",
+      "explanation": "V Langerhansových ostrůvcích produkují A-buňky (alfa) glukagon, převažující B-buňky (beta, ~60 %) inzulin a amylin, D-buňky (delta) somatostatin a F-buňky pankreatický polypeptid. Ostatní možnosti jsou klasické chytáky s prohozenými písmeny buněk.",
+      "is_warning_topic": true
+    },
+    {
+      "id": 19,
+      "question": "Jakým mechanismem regulují hormony Langerhansových ostrůvků pankreatu metabolismus a hladinu glukózy v krvi?",
+      "options": {
+        "A": "Inzulin zvyšuje glykémii rozpadem jaterního glykogenu, zatímco glukagon otevírá přenašeče GLUT4 ve svalech.",
+        "B": "Inzulin snižuje glykémii vstupem glukózy přes GLUT4 a glykogenezí, glukagon ji zvyšuje, somatostatin oba tlumí.",
+        "C": "Glukagon snižuje glykémii podporou proteosyntézy, zatímco somatostatin stimuluje současně inzulin i glukagon.",
+        "D": "Inzulin podporuje glukoneogenezi z aminokyselin a ketogenezi, zatímco glukagon ukládá tuky v tukové tkáni."
+      },
+      "correct": "B",
+      "explanation": "Inzulin snižuje glykémii usnadněním vstupu glukózy přes GLUT4 do svalů a tukové tkáně a tvorbou glykogenu, glukagon ji zvyšuje (glykogenolýza, glukoneogeneze) a somatostatin oba parakrinně inhibuje. Chytáky A, C a D přesně obracejí role těchto antagonistů.",
+      "is_warning_topic": true
+    },
+    {
+      "id": 20,
+      "question": "Které tvrzení o epifýze (šišince) a jejím hormonu melatoninu je správné?",
+      "options": {
+        "A": "Melatonin se tvoří výhradně v epifýze; modré světlo (460–480 nm) jeho sekreci prudce zvyšuje.",
+        "B": "Epifýza je párová žláza v předním mediastinu a s věkem v ní ubývá mozkový písek (acervulus cerebri).",
+        "C": "Pinealocyty uvolňují melatonin v reakci na tmu; modré světlo (460–480 nm) přes sítnici sekreci tlumí.",
+        "D": "Melatonin řídí výhradně hladinu vápníku v krvi a jeho sekrece nezávisí na střídání světla a tmy."
+      },
+      "correct": "C",
+      "explanation": "Melatonin z pinealocytů epifýzy je výrazně zvýšen v noci (tma podporuje produkci), zatímco světlo (nejúčinněji modré 460–480 nm přes sítnici a hypotalamus) sekreci tlumí. Chyták v A obrací vliv světla (a melatonin vzniká lokálně i v sítnici a GIT), v B zaměňuje polohu s brzlíkem.",
+      "is_warning_topic": false
+    },
+    {
+      "id": 21,
+      "question": "Které párování orgánu a jeho tkáňových hormonů v rámci difuzního neuroendokrinního systému (APUD) je správné?",
+      "options": {
+        "A": "Srdce – erytropoetin a kalcitriol; ledviny – atriový natriuretický peptid (ANP).",
+        "B": "Tuková tkáň – gastrin a sekretin; žaludek a tenké střevo – leptin a adiponektin.",
+        "C": "Játra – adrenalin a noradrenalin; cévní endotel – parathormon a kalcitonin.",
+        "D": "Ledviny – erytropoetin a kalcitriol; srdce – atriový natriuretický peptid (ANP)."
+      },
+      "correct": "D",
+      "explanation": "Ledviny tvoří erytropoetin, kalcitriol (a renin), zatímco srdce uvolňuje ANP a BNP. Možnosti A a B jsou zrcadlově prohozené dvojice (leptin a adiponektin patří tukové tkáni, gastrin a sekretin trávicímu traktu).",
+      "is_warning_topic": false
+    }
+  ]
+}

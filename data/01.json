@@ -44,9 +44,9 @@
       "cs_hook_or_mnemonic": "Systematická = pohled po modulech systému (síť, DB, UI); topografická = 3D řez pamětí/prostorem v jednom bloku. Atavismus = git revert v evoluci."
     },
     {
-      "concept": "Embryologie a věková anatomie (nipiologie)",
+      "concept": "Embryologie a věková anatomie",
       "what_to_know": "Prenatální vývoj (ontogeneze) trvá 10 lunárních měsíců (40 týdnů; 1 lunární měsíc = 28 dní): embryonální (zárodečné) období do konce 3. lunárního měsíce, fetální (plodové) od 4. do konce 10. lunárního měsíce. Věková anatomie bere jako učebnicovou normu kategorii adultus (20–40 let).",
-      "cs_hook_or_mnemonic": "Věkové kategorie IJAMS: Infans (0–14) → Juvenis (14–20) → Adultus (20–40, výchozí model) → Maturus (40–60) → Senilis (60+)."
+      "cs_hook_or_mnemonic": "Věkové kategorie IJAMS: Infans (0–14) → Juvenis (14–20) → Adultus (20–40, výchozí model) → Maturus (40–60) → Senilis (60+). Do prvního měsíce od narození je neonatologie; do doby, než dítě začne mluvit, pak nipiologie."
     },
     {
       "concept": "Metodologie anatomie – živé a mrtvé tělo",
@@ -185,7 +185,7 @@
     {
       "metric": "Výchozí věková norma v učebnicích (adultus)",
       "value": "20–40 let",
-      "context": "Dospělý věk v rámci věkové anatomie (nipiologie)"
+      "context": "Dospělý věk v rámci věkové anatomie."
     }
   ],
   "traps": [

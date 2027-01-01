@@ -1,0 +1,413 @@
+{
+  "deck_id": "14",
+  "title": "Nervová soustava",
+  "exam_alerts": [
+    {
+      "topic": "Mozkomíšní pleny a mozkomíšní mok",
+      "detail": "CNS kryjí zevnitř ven pia mater (cévnatá, vniká do brázd), arachnoidea (nesleduje záhyby, hlavní místo vstřebávání moku) a dura mater (tvrdá plena, v páteři durální vak po S2). Mezi arachnoideou a pia mater leží subarachnoidální prostor vyplněný mokem, který se tvoří v plexus chorioideus všech čtyř komor."
+    },
+    {
+      "topic": "Složení mozkového kmene a retikulární formace (RF)",
+      "detail": "Mozkový kmen tvoří výhradně prodloužená mícha, Varolův most a střední mozek (nikoli mozeček ani mezimozek). Celým kmenem prochází retikulární formace řídící bdění/spánek, svalový tonus, dýchání a oběh; její neurony produkují serotonin, dopamin, noradrenalin a adrenalin."
+    },
+    {
+      "topic": "Zakončení míchy (L1–L2), cauda equina a 31 párů míšních nervů",
+      "detail": "Mícha hřbetní končí u dospělého už v úrovni L1–L2 jako conus medullaris a níže sestupují jen míšní kořeny (cauda equina), proto se lumbální punkce provádí bezpečně v L3/L4 nebo L4/L5. Z míchy vystupuje 31 párů smíšených nervů (8 krčních, 12 hrudních, 5 bederních, 5 křížových, 1 kostrční) s motorickými, senzitivními i autonomními vlákny."
+    },
+    {
+      "topic": "Laloky koncového mozku, chuťová kůra a jazyková dominance",
+      "detail": "Čelní lalok řídí motoriku, myšlení a řeč (Brocovo centrum), temenní somatosenzoriku (kůže, propriocepce), spánkový sluch a čich, týlní zrak. Pozor: primární chuťová kůra leží zejména v inzule (hluboko v sulcus lateralis) a frontálním operkulu, a řeč bývá dominantní v levé hemisféře u většiny praváků i leváků."
+    },
+    {
+      "topic": "Výjimka II. hlavového nervu a klíčové choroby NS",
+      "detail": "Z 12 párů hlavových nervů (I.–XII.) je zrakový nerv (II.) anatomicky součástí CNS a spolu s čichovým (I.) se připojuje k přednímu mozku. Z chorob rozliš: roztroušená skleróza = imunitně zprostředkovaná demyelinizace CNS; epilepsie = trvalá dispozice k záchvatům (dle ILAE za určitých podmínek už po jednom nevyprovokovaném záchvatu)."
+    }
+  ],
+  "core_facts": [
+    {
+      "concept": "Architektura a základní funkce nervové soustavy",
+      "what_to_know": "NS koordinuje kosterní svalstvo, vnitřní orgány i vyšší nervové funkce (učení, paměť, řeč, vědomí). Dělí se na CNS (mozek v dutině lební + mícha v páteřním kanálu) a PNS (mozkové, míšní a autonomní nervy); její činnost tvoří 3 kroky: příjem signálu → vedení vzruchu → zpracování informace a vytvoření odpovědi.",
+      "cs_hook_or_mnemonic": "Klasická I/O pipeline: senzory (receptory) → sběrnice (aferentní dráhy) → CPU (CNS) → aktuátory (efektory)."
+    },
+    {
+      "concept": "Míšní dráhy a Brownův–Séquardův syndrom",
+      "what_to_know": "Bílá hmota míchy tvoří přední (motorika šíje a trupu), postranní (mj. volní hybnost) a zadní provazce (diskriminační dotyk, vibrace, vědomá propriocepce); bolest a teplotu vede hlavně anterolaterální systém. Při postižení jedné poloviny míchy (Brownův–Séquardův syndrom) vypadává pod lézí na postižené straně hybnost, vibrace a polohocit, zatímco na protilehlé straně čití bolesti a teploty.",
+      "cs_hook_or_mnemonic": "Zadní provazce a motorika běží v míše stejnostranně, bolest a teplota se kříží hned dole → při půlení míchy má bolest výpadek naproti."
+    },
+    {
+      "concept": "Reflexní oblouk a míšní šok",
+      "what_to_know": "Mícha je komunikační dálnice, ústředí nepodmíněných reflexů (receptor → aferentní dráha → centrum → eferentní dráha → efektor) a center pro vyprazdňování měchýře, konečníku a pocení. Po akutním poškození míchy nastává míšní šok (dny až týdny): pod lézí mizí reflexy a klesá tonus; postupně se reflexy vracejí (až hyperreflexie a spasticita), ale ztracené spojení s mozkem se samo neobnoví.",
+      "cs_hook_or_mnemonic": "Míšní reflex je lokální hardwarové přerušení (IRQ) vyřízené bez čekání na hlavní CPU v mozkové kůře."
+    },
+    {
+      "concept": "Funkce jednotlivých oddílů mozkového kmene",
+      "what_to_know": "Prodloužená mícha řídí dýchání (vdechové a výdechové centrum), srdce/oběh a obranné reflexy: kašel (aferentace n. vagus), kýchání (n. trigeminus), polykání a zvracení (periferní z trávicí trubice vs. centrální přes chemorecepční spouštěcí oblast). Varolův most propojuje kůru s mozečkem a integruje rohovkový reflex i mimiku (n. facialis); střední mozek (nejmenší oddíl) obsahuje aquaeductus mesencephali a čtverohrbolí (přední pár = zrakové orientační reflexy, zadní = sluchové).",
+      "cs_hook_or_mnemonic": "Mozkový kmen = BIOS/firmware pro přežití: jeho výpadek shodí dýchání a oběh (poruchy prodloužené míchy: decerebrační rigidita, Cheyneovo–Stokesovo dýchání)."
+    },
+    {
+      "concept": "Mozeček, bazální ganglia a limbický systém",
+      "what_to_know": "Mozeček (2 hemisféry spojené červem, kůra s Purkyňovými buňkami, uvnitř bílá hmota jako „strom života“) řídí rovnováhu, postoj a přesnou koordinaci pohybů (ochromuje ho alkohol). Bazální ganglia (striatum = ncl. caudatus + putamen; ncl. lentiformis = putamen + globus pallidus; funkčně subtalamické jádro a substantia nigra) ladí svalový tonus, plánování pohybů a návyky. Limbický systém (hippocampus, amygdala, cingulární kůra) řídí emoce, paměť a sexuální chování.",
+      "cs_hook_or_mnemonic": "Mozeček = PID regulátor plynulosti a rovnováhy v reálném čase; bazální ganglia = motorický plánovač a knihovna naučených maker."
+    },
+    {
+      "concept": "Komorový systém a cévní zásobení CNS",
+      "what_to_know": "Komory vznikají z embryonální neurální trubice a navzájem komunikují: I. a II. postranní komora (v hemisférách) → III. komora (v mezimozku) → aquaeductus mesencephali (střední mozek) → IV. komora (u prodloužené míchy, mostu a mozečku) → centrální kanálek míchy; porucha toku či vstřebávání moku vede k hydrocefalu. Mozek vyživují vnitřní krkavice a vertebrální tepny, míchu přední a zadní míšní tepny.",
+      "cs_hook_or_mnemonic": "Tok komorami shora dolů: I+II (hemisféry) → III (mezimozek) → akvadukt (střední mozek) → IV (kmen) → kanálek (mícha)."
+    },
+    {
+      "concept": "Míšní pleteně a klíčové hlavové nervy",
+      "what_to_know": "Krční pleteň vydává n. phrenicus pro bránici (vdech); pažní (C5–T1) zásobuje horní končetinu (n. axillaris pro m. deltoideus – léze oslabuje abdukci 15°–90°, n. radialis pro extenzory, n. medianus a n. ulnaris pro flexory a ruku); bederní (L1–L4) dává n. femoralis (přední stehno); nejsilnější křížová pleteň (L4–S4) dává nejsilnější nerv těla n. ischiadicus. Z hlavových nervů vynikají V. (trigeminus – 3 větve obličeje), VII. (facialis – mimika), VIII. (vestibulocochlearis – sluch a rovnováha), X. (vagus – orgány krku, hrudníku a břicha) a XII. (hypoglossus – svaly jazyka).",
+      "cs_hook_or_mnemonic": "Pleteně = síťové patch panely; „Frenikus = fuk bránicí (vdech), Ischiadikus = nejsilnější kabel těla“."
+    }
+  ],
+  "vs_pairs": [
+    {
+      "left_term": "Šedá hmota",
+      "left_desc": "Těla neuronů, dendrity, nemyelinizované úseky axonů, synapse a glie (v míše uvnitř jako motýlí křídla, v mozku na povrchu jako kůra a v jádrech).",
+      "right_term": "Bílá hmota",
+      "right_desc": "Převážně myelinizované axony a glie tvořící dráhy a spoje (v míše na povrchu jako 3 provazce, v mozku uvnitř vč. kalózního tělesa).",
+      "key_difference": "Šedá hmota slouží ke zpracování a přepojování signálů, bílá k jejich rychlému vedení; v míše a mozkové kůře mají přesně obrácené prostorové uložení."
+    },
+    {
+      "left_term": "Přední roh a kořen míšní",
+      "left_desc": "Přední roh obsahuje motoneurony; předním kořenem vystupují z míchy odstředivá (motorická) vlákna.",
+      "right_term": "Zadní roh a kořen míšní",
+      "right_desc": "Zadním kořenem vstupují dostředivá (senzitivní) vlákna; leží na něm míšní ganglion s těly pseudounipolárních neuronů bez synapsí.",
+      "key_difference": "Přední dráha je výstupní (motorická), zadní je vstupní (senzitivní); teprve jejich spojením vzniká smíšený míšní nerv."
+    },
+    {
+      "left_term": "Napínací (myotatický) reflex",
+      "left_desc": "Monosynaptický: aferentní vlákno Ia ze svalového vřeténka přímo aktivuje α-motoneuron téhož svalu (př. patelární reflex, zesílitelný Jendrassikovým manévrem).",
+      "right_term": "Kožní (obranný/únikový) reflex",
+      "right_desc": "Polysynaptický (zapojeny interneurony): př. povrchový břišní reflex nebo únikový reflex po bolesti (ohyb končetiny + zkřížený extenzorový reflex pro oporu).",
+      "key_difference": "Napínací reflex má jedinou synapsi a brání náhlému protažení svalu, zatímco kožní reflexy mají více synapsí a koordinují více svalových skupin."
+    },
+    {
+      "left_term": "Thalamus (hrbol mezimozkový)",
+      "left_desc": "Boční stěny mezimozku; „brána vědomí“ převádějící do mozkové kůry většinu smyslových drah s hlavní výjimkou čichové dráhy.",
+      "right_term": "Hypothalamus (podhrbolí)",
+      "right_desc": "Spodní stěna mezimozku; nejvyšší vegetativní centrum (homeostáza, termoregulace, hlad/sytost, TK, cirkadiánní rytmus v suprachiasmatickém jádru) nadřazené prodloužené míše a řídící hypofýzu.",
+      "key_difference": "Thalamus třídí a směruje senzoriku do kůry (kromě čichu), kdežto hypothalamus řídí vnitřní prostředí a propojuje nervovou soustavu s endokrinní."
+    },
+    {
+      "left_term": "Brocovo centrum",
+      "left_desc": "Motorická oblast řeči v čelním laloku – řídí jemné a přesné pohyby mluvidel při řeči.",
+      "right_term": "Wernickeova oblast",
+      "right_desc": "Senzitivní (asociační) centrum řeči – slouží k porozumění mluvené, psané i symbolické řeči.",
+      "key_difference": "Léze Brocova centra působí motorickou afázii (neschopnost vyjádřit myšlenky řečí), léze Wernickeovy oblasti poruchu porozumění."
+    },
+    {
+      "left_term": "Paraplegie",
+      "left_desc": "Ochrnutí dolní poloviny těla vznikající při přerušení hrudní části míchy.",
+      "right_term": "Kvadruplegie",
+      "right_desc": "Ochrnutí všech čtyř končetin vznikající při přerušení krční části míchy.",
+      "key_difference": "Rozsah ochrnutí určuje výška léze – poškození krční míchy nad úrovní pažní pleteně vyřadí i horní končetiny."
+    }
+  ],
+  "must_know_numbers": [
+    {
+      "metric": "Počet párů míšních nervů",
+      "value": "31 párů",
+      "context": "8 krčních (přestože je 7 krčních obratlů), 12 hrudních, 5 bederních, 5 křížových, 1 kostrční"
+    },
+    {
+      "metric": "Počet párů hlavových nervů",
+      "value": "12 párů (I.–XII.)",
+      "context": "Standardní číslování; variabilní n. terminalis (nerv 0) se neřadí jako plnohodnotný 13. pár"
+    },
+    {
+      "metric": "Konec míchy vs. lumbální punkce",
+      "value": "L1–L2 vs. L3/L4 nebo L4/L5",
+      "context": "Mícha dospělého končí v L1–L2 (conus medullaris), durální vak sahá k S2 → bezpečný odběr pod L2"
+    },
+    {
+      "metric": "Mozkomíšní mok – tvorba, náplň, glukóza",
+      "value": "cca 500 ml/den; náplň cca 150 ml; glukóza 60–70 %",
+      "context": "Denní tvorba v plexus chorioideus, stálý objem v CNS, glukóza vztažena k plazmatické hodnotě"
+    },
+    {
+      "metric": "Hmotnost a počet neuronů mozku",
+      "value": "1 300–1 400 g; cca 86 miliard neuronů",
+      "context": "Dospělý mozek tvoří asi 2 % tělesné hmotnosti (u novorozence cca 400 g)"
+    },
+    {
+      "metric": "Klidová spotřeba kyslíku mozkem",
+      "value": "cca 20 % (pětina)",
+      "context": "Podíl z celkové spotřeby O₂ organismu v klidu při nepřetržité potřebě glukózy"
+    },
+    {
+      "metric": "Rozměry míchy hřbetní",
+      "value": "délka 40–45 cm; hmotnost 30–50 g",
+      "context": "Průměr klesá z 13 mm na 6,4 mm se zesílením v krční a bederní oblasti pro končetiny"
+    }
+  ],
+  "traps": [
+    "Čichová dráha obchází thalamus – tvrzení, že všechny smyslové informace jdou do mozkové kůry přes thalamus, je klasický testový chyták.",
+    "Mozeček ani mezimozek nepatří do mozkového kmene – do kmene patří pouze prodloužená mícha, Varolův most a střední mozek.",
+    "Počet krčních obratlů (7) se nerovná počtu krčních párů míšních nervů (8) – nerv C1 vychází nad obratlem C1 a C8 pod obratlem C7.",
+    "Zrakový nerv (II.) není klasický periferní nerv, ale anatomicky součást CNS a spolu s I. nervem se pojí k přednímu mozku, nikoli ke kmeni.",
+    "Leváci nemají řeč automaticky v pravé hemisféře – u většiny praváků i většiny leváků jsou jazykové funkce dominantně v levé hemisféře."
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "question": "Mezi kterými mozkomíšními plenami se nachází subarachnoidální prostor vyplněný mozkomíšním mokem?",
+      "options": {
+        "A": "Mezi kostmi lebky a tvrdou plenou (dura mater)",
+        "B": "Mezi tvrdou plenou (dura mater) a pavučnicí (arachnoidea)",
+        "C": "Mezi pavučnicí (arachnoidea) a omozečnicí (pia mater)",
+        "D": "Mezi omozečnicí (pia mater) a šedou kůrou mozkovou"
+      },
+      "correct": "C",
+      "explanation": "Subarachnoidální prostor leží pod pavučnicí mezi arachnoideou a pia mater a chrání CNS před otřesy a nárazy. Častým chytákem je možnost B, která označuje subdurální prostor, nikoli prostor s mozkomíšním mokem.",
+      "is_warning_topic": true
+    },
+    {
+      "id": 2,
+      "question": "Kde se mozkomíšní mok tvoří a jaký je jeho přibližný denní objem tvorby?",
+      "options": {
+        "A": "Tvoří se v arachnoidei a denně se ho vytvoří přibližně 150 ml",
+        "B": "Tvoří se v plexus chorioideus komor a denně se ho vytvoří přibližně 500 ml",
+        "C": "Tvoří se v pia mater a denně se ho vytvoří přibližně 1 500 ml",
+        "D": "Tvoří se výhradně v postranních komorách a denně se ho vytvoří asi 150 ml"
+      },
+      "correct": "B",
+      "explanation": "Mozkomíšní mok vzniká ve všech čtyřech komorách v cévních pleteních plexus chorioideus v objemu asi 500 ml denně. Chytákem je záměna denní produkce se stálou náplní v CNS (cca 150 ml) a záměna místa tvorby za místo vstřebávání (arachnoidea).",
+      "is_warning_topic": true
+    },
+    {
+      "id": 3,
+      "question": "Které z následujících tvrzení o míše hřbetní a lumbální punkci NEPLATÍ?",
+      "options": {
+        "A": "U dospělého člověka končí mícha hřbetní v úrovni křížového obratle S2 jako conus medullaris",
+        "B": "Pod zakončením míchy sestupují v páteřním kanálu míšní kořeny tvořící cauda equina",
+        "C": "Lumbální punkce se u dospělého nejčastěji provádí v meziobratlovém prostoru L3/L4 nebo L4/L5",
+        "D": "Koncentrace glukózy v mozkomíšním moku dosahuje obvykle asi 60–70 % plazmatické hodnoty"
+      },
+      "correct": "A",
+      "explanation": "Mícha hřbetní dospělého končí v úrovni L1–L2 jako conus medullaris, takže odběr v prostoru L3/L4 či L4/L5 míchu nepoškodí. Úroveň S2 je chyták – tak daleko sahá durální vak tvrdé pleny, nikoli samotná mícha.",
+      "is_warning_topic": true
+    },
+    {
+      "id": 4,
+      "question": "Jaký je celkový počet párů míšních nervů u člověka a jaké typy vláken obsahují?",
+      "options": {
+        "A": "30 párů (7 krčních, 12 hrudních, 5 bederních, 5 křížových, 1 kostrční) – motorická a senzitivní vlákna",
+        "B": "31 párů (7 krčních, 12 hrudních, 6 bederních, 5 křížových, 1 kostrční) – čistě motorická vlákna",
+        "C": "32 párů (8 krčních, 12 hrudních, 5 bederních, 5 křížových, 2 kostrční) – senzitivní a autonomní vlákna",
+        "D": "31 párů (8 krčních, 12 hrudních, 5 bederních, 5 křížových, 1 kostrční) – smíšená (motorická, senzitivní i autonomní)"
+      },
+      "correct": "D",
+      "explanation": "Z míchy vystupuje 31 párů smíšených nervů obsahujících motorická, senzitivní i autonomní vlákna. Hlavním chytákem v možnostech A a B je počet krčních nervů – ačkoli má člověk 7 krčních obratlů, krčních párů míšních nervů je 8.",
+      "is_warning_topic": true
+    },
+    {
+      "id": 5,
+      "question": "Které tvrzení přesně popisuje uspořádání šedé hmoty míchy a míšních kořenů?",
+      "options": {
+        "A": "Přední rohy přijímají senzitivní vlákna z kůže, zatímco zadní kořen vede motorická vlákna ke kosterním svalům",
+        "B": "Přední rohy obsahují motoneurony pro přední kořen, zatímco zadním kořenem vstupují senzitivní vlákna z míšního ganglia",
+        "C": "Míšní ganglion leží na předním kořeni míšním a probíhá v něm synaptické přepojení motorických vláken",
+        "D": "Šedá hmota míchy leží na jejím povrchu a je tvořena převážně silně myelinizovanými axony drah"
+      },
+      "correct": "B",
+      "explanation": "Přední rohy obsahují motoneurony (vychází z nich motorický přední kořen) a do zadních rohů vstupuje senzitivní zadní kořen s gangliem pseudounipolárních neuronů bez synapsí. Ostatní možnosti prohazují přední/zadní směr nebo uložení šedé a bílé hmoty.",
+      "is_warning_topic": false
+    },
+    {
+      "id": 6,
+      "question": "K jakému výpadku funkcí pod úrovní léze dochází při poškození jedné poloviny míchy (Brownův–Séquardův syndrom)?",
+      "options": {
+        "A": "Na postižené straně vypadává bolest a teplota, na protilehlé straně hybnost a polohocit",
+        "B": "Na postižené straně vypadávají všechny modality čití i hybnost, protilehlá strana je neporušená",
+        "C": "Na obou stranách těla symetricky mizí bolest a teplota, zatímco hybnost zůstává zachována",
+        "D": "Na postižené straně je porucha hybnosti, vibrace a polohocitu, na protilehlé straně čití bolesti a teploty"
+      },
+      "correct": "D",
+      "explanation": "Dráhy hybnosti i zadních provazců (vibrace, polohocit, diskriminační dotyk) vedou v míše stejnostranně, kdežto bolest a teplota se kříží a jdou anterolaterálním systémem druhostranně. Chytákem je obrácení stran v možnosti A.",
+      "is_warning_topic": false
+    },
+    {
+      "id": 7,
+      "question": "Čím se napínací (např. patelární) reflex zásadně liší od kožního únikového reflexu?",
+      "options": {
+        "A": "U napínacího reflexu vlákno Ia ze svalového vřeténka přímo aktivuje α-motoneuron téhož svalu",
+        "B": "Napínací reflex zapojuje více interneuronů, kdežto únikový reflex má pouze jednu synapsi",
+        "C": "Napínací reflex vždy spouští zkřížený extenzorový reflex pro oporu druhé končetiny",
+        "D": "Napínací reflex patří mezi podmíněné reflexy řízené výhradně čelním lalokem mozkové kůry"
+      },
+      "correct": "A",
+      "explanation": "Napínací reflex je monosynaptický: vlákno Ia ze svalového vřeténka přímo excituje α-motoneuron téhož svalu a brání jeho náhlému protažení. Vícesynaptický průběh přes interneurony a zkřížený extenzorový reflex patří naopak ke kožnímu únikovému reflexu.",
+      "is_warning_topic": false
+    },
+    {
+      "id": 8,
+      "question": "Který z následujících oddílů mozku NEPATŘÍ do mozkového kmene (truncus cerebri)?",
+      "options": {
+        "A": "Prodloužená mícha (medulla oblongata)",
+        "B": "Varolův most (pons Varoli)",
+        "C": "Mozeček (cerebellum)",
+        "D": "Střední mozek (mesencephalon)"
+      },
+      "correct": "C",
+      "explanation": "Mozkový kmen tvoří pouze prodloužená mícha, Varolův most a střední mozek. Mozeček leží za mozkovým kmenem jako samostatný oddíl a bývá nejčastějším chytákem v otázkách na složení kmene.",
+      "is_warning_topic": true
+    },
+    {
+      "id": 9,
+      "question": "Která dvojice správně popisuje obranné reflexy mozkového kmene a jejich spouštěcí dráhy?",
+      "options": {
+        "A": "Reflex kašle vede n. trigeminus; kýchací reflex vede z nosní sliznice n. olfactorius",
+        "B": "Centrální zvracení spouští receptory žaludku; periferní zvracení vyvolávají emetika přímo v kmeni",
+        "C": "Rohovkový reflex se integruje v míše hřbetní; mimické pohyby řídí jádro n. vagus v prodloužené míše",
+        "D": "Reflex kašle vede hlavně n. vagus z hrtanu a dolních cest; kýchací reflex vede n. trigeminus z nosu"
+      },
+      "correct": "D",
+      "explanation": "Senzitivní podněty pro kašel vede především n. vagus a pro kýchání trojklaný nerv (n. trigeminus). Možnost B přesně prohazuje centrální zvracení (chemorecepční spouštěcí oblast) a periferní zvracení (receptory trávicí trubice); rohovkový reflex a mimiku řídí most.",
+      "is_warning_topic": false
+    },
+    {
+      "id": 10,
+      "question": "Která struktura a funkce je typická pro střední mozek (mesencephalon)?",
+      "options": {
+        "A": "Leží v něm III. mozková komora a suprachiasmatické jádro řídící cirkadiánní rytmus",
+        "B": "Prochází jím aquaeductus mesencephali a čtverohrbolí řídí zrakové (přední) a sluchové (zadní) orientační reflexy",
+        "C": "Je to největší oddíl mozkového kmene obsahující hlavní centra vdechového a výdechového rytmu",
+        "D": "Obsahuje Purkyňovy buňky v šedé kůře a bílou hmotu tvořící útvar zvaný „strom života“"
+      },
+      "correct": "B",
+      "explanation": "Střední mozek (nejmenší oddíl mozku) obsahuje aquaeductus mesencephali spojující III. a IV. komoru a čtverohrbolí (přední pár = zrakové orientační reflexy, zadní = sluchové). Ostatní možnosti popisují mezimozek (A), prodlouženou míchu (C) a mozeček (D).",
+      "is_warning_topic": false
+    },
+    {
+      "id": 11,
+      "question": "Která kombinace přesně vystihuje funkce retikulární formace mozkového kmene a látky produkované jejími neurony?",
+      "options": {
+        "A": "Regulace stavů bdění a spánku, svalového tonu, dýchání a oběhu; mediátory jsou serotonin, dopamin, noradrenalin a adrenalin",
+        "B": "Řízení volní řeči a jemné motoriky prstů ruky; mediátory jsou inzulín, glukagon a somatostatin",
+        "C": "Zpracování vědomého zrakového vjemu v týlním laloku; mediátory jsou výhradně ionty vápníku a hořčíku",
+        "D": "Ukládání dlouhodobé paměti a čichové analýzy; mediátory jsou trávicí enzymy pepsin, trypsin a lipáza"
+      },
+      "correct": "A",
+      "explanation": "Retikulární formace prochází celým mozkovým kmenem, ovlivňuje bdění a spánek, svalový tonus, dýchání i oběh (ve spolupráci s hypothalamem) a produkuje serotonin, dopamin, noradrenalin a adrenalin. Ostatní možnosti zaměňují mediátory RF za hormony slinivky, ionty či enzymy.",
+      "is_warning_topic": true
+    },
+    {
+      "id": 12,
+      "question": "Která charakteristika správně popisuje mozeček (cerebellum)?",
+      "options": {
+        "A": "Dvě hemisféry spojené kalózním tělesem, uvnitř bazální ganglia řídící myšlení a řeč",
+        "B": "Nepárový útvar před Varolovým mostem obsahující centra hladu, sytosti a termoregulace",
+        "C": "Dvě hemisféry spojené červem mozečkovým, kůra s Purkyňovými buňkami, řízení rovnováhy a přesných pohybů",
+        "D": "Dutý oddíl s IV. komorou uvnitř, který zajišťuje vědomé vnímání bolesti, tepla a chuti"
+      },
+      "correct": "C",
+      "explanation": "Hemisféry mozečku spojuje červ mozečkový (vermis), jeho šedá kůra obsahuje velké Purkyňovy buňky, bílá hmota tvoří „strom života“ a hlavní funkcí je rovnováha a plynulá koordinace přesných pohybů. Kalózní těleso (A) patří ke koncovému mozku a termoregulace (B) k hypothalamu.",
+      "is_warning_topic": false
+    },
+    {
+      "id": 13,
+      "question": "Které tvrzení o mezimozku (diencephalon) je správné?",
+      "options": {
+        "A": "Hypothalamus převádí senzorické signály do kůry, zatímco thalamus řídí tělesnou teplotu a hypofýzu",
+        "B": "Thalamus je „bránou vědomí“ pro většinu smyslových drah kromě čichu, hypothalamus řídí homeostázu a hypofýzu",
+        "C": "Uvnitř mezimozku leží IV. mozková komora a na jeho spodní stěně je připojena šišinka (epifýza)",
+        "D": "Thalamus pracuje nezávisle na mozkové kůře a čichová dráha je jedinou dráhou, která jím prochází"
+      },
+      "correct": "B",
+      "explanation": "Thalamus (boční stěny) převádí do kůry většinu senzorických informací s výjimkou čichové dráhy, zatímco hypothalamus (spodní stěna) řídí vnitřní orgány, homeostázu a hypofýzu. V mezimozku je III. (nikoli IV.) komora a šišinka leží na jeho stropě.",
+      "is_warning_topic": false
+    },
+    {
+      "id": 14,
+      "question": "Které z následujících tvrzení o koncovém mozku (telencephalon) NEPLATÍ?",
+      "options": {
+        "A": "U většiny leváků jsou jazykové funkce uloženy dominantně v pravé hemisféře",
+        "B": "Týlní lalok obsahuje zrakové korové centrum a spánkový lalok centrum sluchu a čichu",
+        "C": "Obě hemisféry koncového mozku spojuje svazek bílé hmoty zvaný mozkový trámec (kalózní těleso)",
+        "D": "Primární chuťová kůra leží zejména v inzule (hluboko v sulcus lateralis) a frontálním operkulu"
+      },
+      "correct": "A",
+      "explanation": "Jazykové funkce jsou u většiny praváků i u většiny leváků dominantní v levé hemisféře – lateralizace řeči není dána pouze dominantní rukou. Ostatní tvrzení o kalózním tělese, funkcích laloků a primární chuťové kůře v inzule jsou správná.",
+      "is_warning_topic": true
+    },
+    {
+      "id": 15,
+      "question": "Jaký je typický důsledek poškození Brocova centra v mozkové kůře?",
+      "options": {
+        "A": "Ztráta schopnosti slyšet vysoké tóny při plném zachování plynulé výslovnosti",
+        "B": "Ztráta prostorové orientace a rovnováhy připomínající akutní otravu alkoholem",
+        "C": "Porucha vnímání bolesti a teploty na stejnostranné polovině obličeje",
+        "D": "Motorická afázie projevující se neschopností vyjádřit myšlenky mluvenou řečí"
+      },
+      "correct": "D",
+      "explanation": "Brocovo centrum v čelním laloku je motorická oblast řeči řídící jemné a přesné pohyby mluvidel, takže jeho poškození způsobuje motorickou afázii. Porozumění řeči naopak zajišťuje Wernickeova oblast a rovnováhu (B) řídí mozeček.",
+      "is_warning_topic": false
+    },
+    {
+      "id": 16,
+      "question": "Které struktury patří funkčně k bazálním gangliím a jaká je jejich hlavní úloha?",
+      "options": {
+        "A": "Hippocampus, amygdala a cingulární kůra – řízení emocí, strachu a ukládání paměti",
+        "B": "Purkyňovy buňky, červ a kůra mozečku – udržování rovnováhy a přesné koordinace pohybů",
+        "C": "Striatum, globus pallidus, subtalamické jádro a substantia nigra – svalový tonus, plánování pohybů a návyky",
+        "D": "Thalamus, suprachiasmatické jádro a šišinka – cirkadiánní rytmy a přepojování smyslových drah"
+      },
+      "correct": "C",
+      "explanation": "Bazální ganglia (dorzální striatum = ncl. caudatus + putamen, globus pallidus) spolu se subtalamickým jádrem a substantia nigra regulují svalový tonus, plánování a provádění pohybů i návyky. Možnost A je častý chyták – popisuje limbický systém.",
+      "is_warning_topic": false
+    },
+    {
+      "id": 17,
+      "question": "Které přiřazení periferního nervu k jeho pleteni a hlavní inervované struktuře je správné?",
+      "options": {
+        "A": "N. phrenicus (krční pleteň) – bránice; n. ischiadicus (křížová pleteň) – nejsilnější nerv těla pro dolní končetinu",
+        "B": "N. phrenicus (hrudní nervy) – mezižeberní svaly; n. femoralis (křížová pleteň) – zadní strana stehna",
+        "C": "N. axillaris (krční pleteň) – extenzory předloktí; n. radialis (bederní pleteň) – m. quadriceps femoris",
+        "D": "N. ulnaris (pažní pleteň) – m. deltoideus; n. ischiadicus (bederní pleteň) – kůže hlavy a krku"
+      },
+      "correct": "A",
+      "explanation": "Brániční nerv (n. phrenicus) vychází z plexus cervicalis a jeho rytmické vzruchy navozují vdech; nejsilnější nerv těla n. ischiadicus patří do nejsilnější pleteně plexus sacralis. V ostatních možnostech jsou pleteně a cílové svaly proházené (n. femoralis jde z pl. lumbalis, m. deltoideus inervuje n. axillaris).",
+      "is_warning_topic": false
+    },
+    {
+      "id": 18,
+      "question": "Které tvrzení o hlavových nervech (I.–XII.) je přesné?",
+      "options": {
+        "A": "Všech 12 párů hlavových nervů vystupuje z mozkového kmene a tvoří čistě periferní nervový systém",
+        "B": "Mimické svaly obličeje inervuje V. nerv (n. trigeminus) a svaly jazyka VIII. nerv (n. vestibulocochlearis)",
+        "C": "Bloudivý nerv (n. vagus, X.) je čistě motorický nerv inervující výhradně okohybné svaly",
+        "D": "Zrakový nerv (II.) je anatomicky součástí CNS a spolu s čichovým nervem (I.) se připojuje k přednímu mozku"
+      },
+      "correct": "D",
+      "explanation": "Zrakový nerv (II.) je anatomicky součástí CNS a I. i II. hlavový nerv se připojují k přednímu mozku (nikoli k mozkovému kmeni). Mimiku inervuje VII. nerv (n. facialis), jazyk XII. (n. hypoglossus) a smíšený X. nerv (n. vagus) zásobuje orgány krku, hrudníku a břicha.",
+      "is_warning_topic": true
+    },
+    {
+      "id": 19,
+      "question": "Které z následujících tvrzení o patologiích nervové soustavy NEPLATÍ?",
+      "options": {
+        "A": "Roztroušená skleróza je imunitně zprostředkované demyelinizační onemocnění CNS",
+        "B": "Při odeznívání míšního šoku se samočinně obnovuje přerušené spojení s nadřazenými mozkovými centry",
+        "C": "Podle kritérií ILAE lze epilepsii za určitých podmínek diagnostikovat už po jednom nevyprovokovaném záchvatu",
+        "D": "Přerušení krční části míchy vede ke kvadruplegii, zatímco přerušení hrudní části míchy k paraplegii"
+      },
+      "correct": "B",
+      "explanation": "Při odeznívání míšního šoku se díky reorganizaci míšních okruhů částečně vracejí reflexy (až hyperreflexie a spasticita), ale ztracené spojení s nadřazenými centry v mozku se samo neobnovuje. Ostatní tvrzení o roztroušené skleróze, definici epilepsie dle ILAE i kvadruplegii/paraplegii platí.",
+      "is_warning_topic": true
+    },
+    {
+      "id": 20,
+      "question": "Jakou část klidové spotřeby kyslíku organismu využívá lidský mozek a které tepny ho zásobují krví?",
+      "options": {
+        "A": "Asi 2 % celkového O₂; krví ho zásobují přední a zadní míšní tepny",
+        "B": "Asi 5 % celkového O₂; krví ho zásobují zevní krkavice a podklíčkové tepny",
+        "C": "Přibližně 20 % (pětinu) celkového O₂; krví ho zásobují vnitřní krkavice a vertebrální tepny",
+        "D": "Asi 50 % celkového O₂; krví ho zásobují mezižeberní tepny a plicní žíly"
+      },
+      "correct": "C",
+      "explanation": "Dospělý mozek (1 300–1 400 g, cca 86 miliard neuronů) tvoří jen asi 2 % tělesné hmotnosti, ale v klidu spotřebuje zhruba pětinu (20 %) kyslíku a vyživují ho vnitřní krkavice a vertebrální tepny. Chytákem v možnosti A je záměna podílu hmotnosti (2 %) se spotřebou kyslíku a záměna mozkových tepen za míšní.",
+      "is_warning_topic": false
+    }
+  ]
+}

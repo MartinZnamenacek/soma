@@ -1,0 +1,449 @@
+{
+  "deck_id": "07",
+  "title": "Kardiovaskulární systém",
+  "exam_alerts": [
+    {
+      "topic": "Tepny × žíly: směr toku vs. okysličení (POZOR!)",
+      "detail": "Tepny (artérie) vedou krev vždy OD srdce, žíly (vény) vždy K srdci. Pravidlo „tepny = okysličená, žíly = odkysličená“ platí jen ve velkém tělním oběhu – v malém (plicním) oběhu je to přesně naopak."
+    },
+    {
+      "topic": "Řada cév směrem od srdce (POZOR!)",
+      "detail": "Musíš znát přesnou posloupnost: tepna (artérie) → tepénka (arteriola) → vlásečnice (kapilára – výměna látek a plynů) → žilka (venula) → žíla (véna)."
+    },
+    {
+      "topic": "Endotel a riziko trombózy",
+      "detail": "Všechny cévy vystýlá hladká, nesmáčivá vrstva epitelu (endotel), která u vlásečnic tvoří jedinou vrstvu stěny. Poškození endotelu vede k aktivaci srážení krve a vzniku trombů."
+    },
+    {
+      "topic": "Cípaté srdeční chlopně",
+      "detail": "Mezi pravou síní a pravou komorou je trojcípá (trikuspidální) chlopeň, mezi levou síní a levou komorou dvojcípá (mitrální). Obě tvoří endokard a před vyvrácením do síní je jistí vazivové šlašinky."
+    },
+    {
+      "topic": "Transport dýchacích plynů v krvi (O₂ vs. CO₂)",
+      "detail": "Kyslík se z 97 % váže na hemoglobin (HbO₂) v erytrocytech a ze 3 % je rozpuštěn v plazmě. Naopak CO₂ se ze ≈ 70 % přenáší jako HCO₃⁻, z 20–23 % vázaný na hemoglobin a bílkoviny a ze 7–10 % rozpuštěný."
+    }
+  ],
+  "core_facts": [
+    {
+      "concept": "Stavba stěny cév a cévní spojky",
+      "what_to_know": "Stěnu tepen a žil tvoří 3 vrstvy (tuniky): vnitřní tunica intima (endotel), střední tunica media (hladká svalovina + elastická vlákna → pružnost) a vnější tunica adventitia (vazivo + vegetativní nervy; stěny velkých cév vyživují vasa vasorum). Boční větve = kolaterály, spojky větví = anastomózy (arteriovenózní spojují přímo tepnu a žílu), spojky povrchových a hlubokých žil = perforátory. Konečné tepny bez spojek jsou v mozku, srdci, slezině a sítnici.",
+      "cs_hook_or_mnemonic": "Síťová topologie: anastomózy a kolaterály = redundantní routy pro failover; konečné tepny (mozek, srdce, slezina, sítnice) = single point of failure (uzávěr znamená infarkt)."
+    },
+    {
+      "concept": "Vlásečnice (kapiláry) – výměna látek a výjimky",
+      "what_to_know": "Průtok se v kapilárách zpomaluje (0,5 mm/s), aby stěnou s póry prostupovaly O₂, CO₂, voda, živiny, zplodiny (difúze) a leukocyty (diapedéza); NEPROSTUPUJÍ bílkoviny, erytrocyty ani trombocyty. Průtok řídí prekapilární svěrače (sfinktery) a a-v můstky. Kapiláry chybí v pokožce (a nehtech, vlasech, chlupech), oční rohovce a chrupavkách.",
+      "cs_hook_or_mnemonic": "I/O rozhraní s throttlingem (0,5 mm/s) a packet filtrem: malé molekuly a „agenti“ (leukocyty) projdou, velké struktury (bílkoviny, erytrocyty, trombocyty) zůstávají v cévě."
+    },
+    {
+      "concept": "Anatomie srdce: vrstvy, dutiny, vstupy a výstupy",
+      "what_to_know": "Dutý svalový orgán krytý osrdečníkem (perikardem; útrobní list = epikard, mezi listy je tekutina snižující tření), svalovou vrstvou (myokard) a nitroblánou (endokard). Do pravé síně ústí horní a dolní dutá žíla, do levé síně 4 plicní žíly; z pravé komory vystupuje plicní kmen (→ pravá a levá plicní tepna), z levé komory aorta. Oba tepenné výstupy jistí poloměsíčité (semilunární) chlopně.",
+      "cs_hook_or_mnemonic": "Vstup = vždy žíly do síní, výstup = vždy tepny z komor. Chlopně: vPravo Tři (Trikuspidální), vLevo Dva (Dvojcípá/Mitrální)."
+    },
+    {
+      "concept": "Srdeční cyklus (revoluce) a srdeční ozvy",
+      "what_to_know": "Obě poloviny pracují současně ve 4 fázích: plnící fáze (rychlé/pomalé plnění + systola síní, AV otevřeny) → izovolumická kontrakce (uzávěr AV chlopní = I. ozva) → ejekční fáze (otevření poloměsíčitých chlopní, výtlak do tepen) → izovolumická relaxace (uzávěr poloměsíčitých chlopní = II. ozva). Poslechová místa: aortální (2. mezižebří vpravo), pulmonální (2. vlevo), mitrální (srdeční hrot), trikuspidální (4.–5. mezižebří u levého okraje sterna).",
+      "cs_hook_or_mnemonic": "Stavový automat se 4 fázemi; obě fyziologické ozvy jsou „klapnutí“ zavíraných ventilů (nikoli otevírání): I. ozva = zavření vstupních (AV), II. ozva = zavření výstupních (semilunárních)."
+    },
+    {
+      "concept": "Převodní systém srdeční (autonomie srdce)",
+      "what_to_know": "Tvořen zvláštními svalovými (NIKOLI nervovými!) vlákny, vzruchy vznikají přímo v srdci. Pořadí šíření: sinoatriální (SA) uzel (horní část pravé síně u ústí horní duté žíly, primární pacemaker ~70/min → systola síní) → síňokomorový (AV) uzel (dolní část pravé síně u dolní duté žíly) → Hisův svazek (jediné spojení síní a komor v přepážce) → pravé a levé Tawarovo raménko → Purkyňova vlákna (pod endokardem → systola komor).",
+      "cs_hook_or_mnemonic": "Hardwarový generátor taktu: SA = master clock → AV = delay buffer (čas na naplnění komor) → His + Tawarova raménka = sběrnice → Purkyňova vlákna = paralelní rozvod ke komorám."
+    },
+    {
+      "concept": "Řízení srdeční činnosti (nervové, látkové, buněčné)",
+      "what_to_know": "Řídící nervové centrum leží v prodloužené míše (senzitivní vlákna z myokardu hlásí napětí stěny). Látkově působí adrenalin a noradrenalin (katecholaminy) přes β-adrenergní receptory jako sympatikus a acetylcholin přes muskarinové receptory jako parasympatikus. Na buněčné úrovni platí Frankův-Starlingův zákon: srdeční práce je přímo úměrná náplni srdce v diastole.",
+      "cs_hook_or_mnemonic": "Lokální auto-scaling: Frankův-Starlingův zákon funguje bez zásahu centrálního CPU (prodloužené míchy) – větší vstupní náplň v diastole automaticky vyvolá silnější stah."
+    },
+    {
+      "concept": "Elektrokardiografie (EKG): křivka, svody a elektrody",
+      "what_to_know": "W. Einthoven zavedl končetinové svody a popis křivky: vlna P = depolarizace (aktivace) síní, QRS komplex = depolarizace komor, vlna T = repolarizace (zotavení) komor. 12svodové EKG tvoří 3 bipolární končetinové (I, II, III – Einthovenovy), 3 unipolární končetinové (aVR, aVL, aVF – Goldbergerovy) a 6 hrudních svodů (V1–V6 – Wilsonovy, horizontální rovina). Barvy končetin: pravá ruka červená, levá ruka žlutá, levá noha zelená, pravá noha černá (uzemnění).",
+      "cs_hook_or_mnemonic": "Pravá noha v hrobě (černá), nad ní červená krev (pravá ruka); levá noha na trávě (zelená), nad trávou svítí slunce (levá ruka žlutá)."
+    },
+    {
+      "concept": "Větvení aorty a vrátnicový (portální) oběh",
+      "what_to_know": "Z vzestupné aorty odstupují 2 věnčité (koronární) tepny; z oblouku aorty 3 tepny (hlavopažní kmen → pravá krkavice + pravá podklíčková; dále levá společná krkavice a levá podklíčková); ze sestupné břišní aorty m.j. nepárová a. coeliaca a břišní aorta končí bifurkací na společné tepny kyčelní. Vrátnicový oběh (součást velkého oběhu) začíná i končí sítí kapilár: odvádí krev z nepárových břišních orgánů (žaludek, střeva, slinivka, slezina) přes vena portae do jater (metabolismus živin) a jaterními žilami do dolní duté žíly.",
+      "cs_hook_or_mnemonic": "Vrátnicový oběh = povinný proxy server (middleware): krev ze zažívacího traktu musí projít druhou kapilární sítí v játrech ke kontrole a zpracování, než vstoupí do dolní duté žíly."
+    }
+  ],
+  "vs_pairs": [
+    {
+      "left_term": "Elastické (pružné) tepny",
+      "left_desc": "Velké tepny v blízkosti srdce (např. aorta, průměr 30 mm) s výraznými elastickými vlákny",
+      "right_term": "Muskulární (svalové) tepny",
+      "right_desc": "Střední tepny dál od srdce (průměr 0,3–1 cm) se silnou vrstvou hladké svaloviny (ledviny, žaludek)",
+      "key_difference": "Elastické tepny tlumí systolickou vlnu a zajišťují rychlý rozvod krve; muskulární aktivně regulují průsvit a prokrvení konkrétních orgánů."
+    },
+    {
+      "left_term": "Stavba a mechanika tepen",
+      "left_desc": "Pevná, pružná silná stěna, uloženy hluboko, bez chlopní, vysoký krevní tlak",
+      "right_term": "Stavba a mechanika žil",
+      "right_desc": "Tenčí, poddajnější stěna s méně svaloviny, nízký tlak (u srdce podtlak → riziko vzduchové embolie), kapsovité chlopně",
+      "key_difference": "Tepny udržují krevní tlak; žíly vedou krev pasivně za pomoci chlopní (hlavně v dolních končetinách), svalové pumpy a dýchání (chlopně chybí v dutých žilách a vena portae)."
+    },
+    {
+      "left_term": "Systola",
+      "left_desc": "Stah srdeční svaloviny a vyprazdňování dutin (nejvyšší tlak v tepnách = systolický)",
+      "right_term": "Diastola",
+      "right_desc": "Ochabnutí srdeční svaloviny a plnění dutin (nejnižší tlak v tepnách = diastolický, ovlivněn periferním odporem cév)",
+      "key_difference": "Systola = aktivní výtlak krve (postupuje jako vlna ze síní na komory), diastola = relaxace a plnění."
+    },
+    {
+      "left_term": "Sympatikus",
+      "left_desc": "Noradrenalin (β-adrenergní receptory): zrychluje srdeční činnost (tachykardie), zvyšuje sílu stahu i AV převod, cévy stahuje",
+      "right_term": "Parasympatikus (nervus vagus)",
+      "right_desc": "Acetylcholin (muskarinové receptory): zpomaluje srdeční činnost, snižuje sílu stahu i AV převod, cévy roztahuje",
+      "key_difference": "Sympatikus je „plyn“ pro zátěž a stres, parasympatikus přes bloudivý nerv funguje jako „brzda“ v klidu."
+    },
+    {
+      "left_term": "Velký (tělní) krevní oběh",
+      "left_desc": "Levá komora → aorta → kapiláry orgánů → horní a dolní dutá žíla → pravá síň",
+      "right_term": "Malý (plicní) krevní oběh",
+      "right_desc": "Pravá komora → plicní kmen a 2 plicní tepny → kapiláry plicních sklípků → 4 plicní žíly → levá síň",
+      "key_difference": "Oba oběhy jsou zapojeny sériově; velký rozvádí O₂ a živiny k buňkám, malý zajišťuje výměnu plynů (okysličení) v plicích."
+    },
+    {
+      "left_term": "Elektrokardiograf",
+      "left_desc": "Přístroj snímající rozdíly elektrických potenciálů z povrchu kůže pomocí elektrod a zesilovačů",
+      "right_term": "Elektrokardiogram",
+      "right_desc": "Výsledný grafický záznam elektrické činnosti srdce (křivka P–QRS–T) na monitoru nebo papíru",
+      "key_difference": "Koncovka -graf znamená měřicí přístroj, koncovka -gram označuje zapsanou křivku."
+    }
+  ],
+  "must_know_numbers": [
+    {
+      "metric": "Rozložení krve v cévním řečišti",
+      "value": "75 % žíly | 20 % tepny | 5 % kapiláry",
+      "context": "V každém okamžiku je největší objem krve v žilách"
+    },
+    {
+      "metric": "Délka revoluce a tepová frekvence",
+      "value": "0,8 s | 70–80 tepů/min",
+      "context": "Klid dospělého (spánek −10 až 20; zátěž 150–200; novorozenec 140/min)"
+    },
+    {
+      "metric": "Tepový a minutový objem srdeční",
+      "value": "60–70 ml (rezerva 50 ml) | ≈ 5,6 l/min",
+      "context": "Klidové hodnoty; při námaze minutový objem stoupá na 18–40 l/min"
+    },
+    {
+      "metric": "Hmotnost, délka a uložení srdce",
+      "value": "280–320 g | 14 cm | 1/3 vpravo, 2/3 vlevo",
+      "context": "Kuželovitý orgán, hrot směřuje dolů, doleva a dopředu na bránici"
+    },
+    {
+      "metric": "Parametry vlásečnic (kapilár)",
+      "value": "průměr 5–20 μm | rychlost 0,5 mm/s",
+      "context": "Průsvit velikosti erytrocytu; celková plocha až 6 300 m² (síť cév 96 000 km)"
+    },
+    {
+      "metric": "Krevní tlak (norma a diagnostické prahy)",
+      "value": "≈ 120/80 mm Hg | hypertenze ≥ 140/90 | hypotenze < 90/60",
+      "context": "120 mm Hg ≈ 16 kPa; kapiláry 35 mm Hg, malé žíly 15 mm Hg, duté žíly u srdce podtlak"
+    },
+    {
+      "metric": "Rychlost posunu a cejch EKG",
+      "value": "25 mm/s | cejch 10 mm = 1 mV",
+      "context": "1 malý dílek = 0,04 s, 1 velký dílek (5 malých) = 0,2 s"
+    },
+    {
+      "metric": "Aorta – průsvit a hlavní odstupy",
+      "value": "průsvit 30 mm (3 cm) | 2 koronární, 3 z oblouku",
+      "context": "Vzestupná aorta vydává 2 věnčité tepny, oblouk 3 tepny"
+    }
+  ],
+  "traps": [
+    "Záměna definice tepen a žil podle okysličení: v malém (plicním) oběhu vedou plicní tepny ODKYSLIČENOU krev a 4 plicní žíly OKYSLIČENOU krev – vždy rozhoduje směr toku (tepny OD srdce, žíly K srdci).",
+    "Převodní systém srdeční NENÍ nervová tkáň: SA uzel, AV uzel, Hisův svazek i Purkyňova vlákna jsou tvořeny zvláštními SVALOVÝMI vlákny; vegetativní nervy srdeční rytmus jen zrychlují nebo zpomalují.",
+    "Vznik srdečních ozev a počty cípů: ozvy vznikají UZAVÍRÁNÍM (nikoli otevíráním) chlopní – I. ozva = cípaté (trojcípá vpravo, dvojcípá/mitrální vlevo), II. ozva = poloměsíčité.",
+    "Kde chybí chlopně a kapiláry: žilní chlopně chybí v horní i dolní duté žíle a ve vena portae; kapiláry chybí v pokožce (nepleť s celou kůží – škára je má), chrupavkách a oční rohovce.",
+    "Odstupy z oblouku aorty a přenos CO₂: z oblouku aorty neodstupují 4 tepny, ale jen 3 (pravá krkavice a pravá podklíčková se dělí až z hlavopažního kmene); CO₂ se nepřenáší hlavně na hemoglobinu, ale ze ≈ 70 % jako HCO₃⁻."
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "question": "Které tvrzení o tepnách a žilách platí bez výjimky v celém krevním oběhu člověka?",
+      "options": {
+        "A": "Tepny vedou vždy okysličenou krev s živinami a žíly vedou vždy odkysličenou krev.",
+        "B": "Tepny vedou krev vždy směrem od srdce a žíly vždy směrem k srdci.",
+        "C": "Tepny mají vždy kapsovité chlopně a žíly jsou uloženy hluboko mezi svaly.",
+        "D": "Tepny mají tenčí stěnu bez svaloviny a žíly udržují vysoký krevní tlak."
+      },
+      "correct": "B",
+      "explanation": "Rozhodujícím znakem je směr toku krve, nikoli její okysličení – v malém (plicním) oběhu vedou plicní tepny odkysličenou krev a plicní žíly okysličenou krev (častý chyták možnosti A). Kapsovité chlopně patří žilám a silnou pružnou stěnu udržující tlak mají tepny.",
+      "is_warning_topic": true
+    },
+    {
+      "id": 2,
+      "question": "Jaké je správné pořadí krevních cév směrem od srdce zpět k srdci?",
+      "options": {
+        "A": "tepna (artérie) → žilka (venula) → vlásečnice (kapilára) → tepénka (arteriola) → žíla (véna)",
+        "B": "tepénka (arteriola) → tepna (artérie) → vlásečnice (kapilára) → žíla (véna) → žilka (venula)",
+        "C": "tepna (artérie) → tepénka (arteriola) → vlásečnice (kapilára) → žilka (venula) → žíla (véna)",
+        "D": "žíla (véna) → žilka (venula) → vlásečnice (kapilára) → tepénka (arteriola) → tepna (artérie)"
+      },
+      "correct": "C",
+      "explanation": "Směrem od srdce se tepny větví na tepénky, přecházejí do sítě vlásečnic (výměna látek a plynů) a krev se následně sbírá do žilek a žil zpět k srdci. Pozor na zcela opačné pořadí v D nebo prohození průsvitu cév v B.",
+      "is_warning_topic": true
+    },
+    {
+      "id": 3,
+      "question": "Který popis přesně vystihuje průběh malého (plicního) krevního oběhu?",
+      "options": {
+        "A": "Začíná v pravé komoře plicním kmenem a končí čtyřmi plicními žilami v levé síni.",
+        "B": "Začíná v levé komoře plicním kmenem a končí horní a dolní dutou žilou v pravé síni.",
+        "C": "Začíná v pravé síni plicními tepnami a končí dvěma plicními žilami v levé komoře.",
+        "D": "Začíná v pravé komoře aortou a končí čtyřmi plicními žilami v pravé síni."
+      },
+      "correct": "A",
+      "explanation": "Malý oběh vede odkysličenou krev z pravé komory plicním kmenem (větvícím se na pravou a levou plicní tepnu) do plic a okysličenou krev vrací 4 plicními žilami do levé síně. Ostatní možnosti míchají velký a malý oběh nebo zaměňují síně s komorami.",
+      "is_warning_topic": true
+    },
+    {
+      "id": 4,
+      "question": "Která vrstva tvoří vnitřní nesmáčivou výstelku všech krevních cév, jejíž poškození vyvolává vznik trombů?",
+      "options": {
+        "A": "Tunica media tvořená hladkou svalovinou a elastickými vlákny.",
+        "B": "Tunica adventitia složená z kolagenního vaziva a nervových vláken.",
+        "C": "Vasa vasorum zajišťující výživu stěny velkých tepen a žil.",
+        "D": "Endotel tvořící součást tunica intima a jedinou vrstvu stěny kapilár."
+      },
+      "correct": "D",
+      "explanation": "Endotel (součást vnitřní tunica intima) vytváří hladkou nesmáčivou výstelku a při jeho poškození se aktivuje srážení krve (tvorba trombů). Tunica media a adventitia jsou střední a vnější vrstvy větších cév, nikoli vnitřní výstelka.",
+      "is_warning_topic": false
+    },
+    {
+      "id": 5,
+      "question": "Která z následujících složek krve za fyziologických podmínek NEPROSTUPUJE stěnou krevních vlásečnic (kapilár) do tkání?",
+      "options": {
+        "A": "Voda a v ní rozpuštěné nízkomolekulární živiny",
+        "B": "Bílé krvinky (leukocyty) procesem diapedézy",
+        "C": "Kyslík a oxid uhličitý na principu difúze",
+        "D": "Krevní bílkoviny, erytrocyty a trombocyty"
+      },
+      "correct": "D",
+      "explanation": "Póry mezi endotelovými buňkami kapilár nepropouštějí velké molekuly krevních bílkovin ani erytrocyty a trombocyty. Častým chytákem je možnost B – leukocyty jako jediné krevní elementy dokážou stěnou kapilár aktivně prostupovat (diapedéza).",
+      "is_warning_topic": false
+    },
+    {
+      "id": 6,
+      "question": "Které z následujících tvrzení o krevních kapilárách a rozložení krve v těle NEPLATÍ?",
+      "options": {
+        "A": "Průsvit kapilár odpovídá zhruba velikosti erytrocytu a krev se v nich zpomaluje na 0,5 mm/s.",
+        "B": "Kapiláry hustě prostupují oční rohovkou, chrupavkami a svrchní vrstvou pokožky.",
+        "C": "Průtok krve kapilární sítí ve svalech regulují v klidu uzavřené prekapilární svěrače (sfinktery).",
+        "D": "V každém okamžiku je přibližně 75 % krve v žilách, 20 % v tepnách a 5 % v kapilárách."
+      },
+      "correct": "B",
+      "explanation": "V pokožce (a kožních derivátech – nehtech, vlasech, chlupech), oční rohovce a chrupavkách kapiláry naopak zcela chybí. Ostatní tvrzení o zpomalení toku, sfinkterech i rozložení objemu krve platí.",
+      "is_warning_topic": false
+    },
+    {
+      "id": 7,
+      "question": "Která možnost správně uvádí mechanismy žilního návratu a příklad žil, v nichž kapsovité chlopně CHYBÍ?",
+      "options": {
+        "A": "Krev pohání silná svalovina stěny žil; chlopně chybí hlavně v žilách dolních končetin.",
+        "B": "Krev pohání přetlak v pravé síni; chlopně chybí výhradně v podkožních žilách horních končetin.",
+        "C": "Návratu pomáhá svalová pumpa, dýchání a podtlak u srdce; chlopně chybí v dutých žilách a vrátnicové žíle.",
+        "D": "Návratu pomáhají perforátory a tepny; chlopně chybí pouze v hlubokých žilách bérce a předloktí."
+      },
+      "correct": "C",
+      "explanation": "Krev v žilách proudí pasivně pomocí činnosti kosterních svalů, dýchání a podtlaku u srdce (při poranění velkých žil u srdce hrozí vzduchová embolie). Chlopně jsou nejrozvinutější v dolních končetinách, zatímco v dutých žilách a vena portae chybí.",
+      "is_warning_topic": false
+    },
+    {
+      "id": 8,
+      "question": "Jakým způsobem se v krvi přenáší největší podíl oxidu uhličitého (CO₂) a největší podíl kyslíku (O₂)?",
+      "options": {
+        "A": "CO₂ přibližně ze 70 % ve formě HCO₃⁻; O₂ z 97 % vázaný na hemoglobin (HbO₂) v erytrocytech.",
+        "B": "CO₂ ze 70 % vázaný na bílkoviny plazmy; O₂ z 97 % v podobě hydrogenuhličitanu (HCO₃⁻).",
+        "C": "CO₂ ze 70 % fyzikálně rozpuštěný v plazmě; O₂ z 97 % vázaný na leukocyty a trombocyty.",
+        "D": "CO₂ z 97 % vázaný na hemoglobin; O₂ ze 70 % rozpuštěný přímo v krevní plazmě."
+      },
+      "correct": "A",
+      "explanation": "Zatímco kyslík cestuje z 97 % navázaný na hemoglobin v erytrocytech (HbO₂), CO₂ se ze ≈ 70 % přenáší jako HCO₃⁻ (na hemoglobin a bílkoviny připadá jen 20–23 % a 7–10 % je rozpuštěno). Chytákem v D je prohození dominantního mechanismu obou plynů.",
+      "is_warning_topic": false
+    },
+    {
+      "id": 9,
+      "question": "Která vrstva stěny srdce tvoří jeho vnitřní výstelku a zároveň vytváří cípaté srdeční chlopně?",
+      "options": {
+        "A": "Epikard (přísrdečník), tedy útrobní list serózního osrdečníku.",
+        "B": "Myokard, silná vrstva příčně pruhované srdeční svaloviny.",
+        "C": "Endokard (nitroblána srdeční), tenká blána podobná endotelu cév.",
+        "D": "Perikard (osrdečník), zevní vazivový obal obklopující srdeční dutiny."
+      },
+      "correct": "C",
+      "explanation": "Vnitřní výstelkou srdce je endokard, který vytváří cípaté chlopně mezi síněmi a komorami. Epikard je naopak vnější povrchová vrstva (útrobní list serózního perikardu) a myokard tvoří střední svalovou vrstvu.",
+      "is_warning_topic": false
+    },
+    {
+      "id": 10,
+      "question": "Jak jsou v srdci umístěny srdeční chlopně a která struktura brání vyvrácení cípatých chlopní do síní?",
+      "options": {
+        "A": "Dvojcípá (mitrální) vpravo, trojcípá vlevo, poloměsíčité u vstupu žil; vyvrácení brání svalová přepážka.",
+        "B": "Trojcípá (trikuspidální) vpravo, dvojcípá (mitrální) vlevo, poloměsíčité u výstupu tepen; vyvrácení brání šlašinky.",
+        "C": "Trojcípá vlevo, dvojcípá vpravo, poloměsíčité mezi síněmi a komorami; vyvrácení brání věncová brázda.",
+        "D": "Poloměsíčité mezi síněmi a komorami, trojcípá v aortě, dvojcípá v plicním kmeni; vyvrácení brání perikard."
+      },
+      "correct": "B",
+      "explanation": "Mezi pravou síní a pravou komorou leží trojcípá (trikuspidální) chlopeň, mezi levou síní a levou komorou dvojcípá (mitrální) chlopeň – obě před vyvrácením kotví vazivové šlašinky. Poloměsíčité chlopně jsou při výstupu aorty a plicního kmene z komor.",
+      "is_warning_topic": false
+    },
+    {
+      "id": 11,
+      "question": "Které velké cévy ústí do jednotlivých srdečních síní a odkud vystupuje srdečnice (aorta)?",
+      "options": {
+        "A": "Do pravé síně ústí pravá plicní žíla a dolní dutá žíla, do levé síně levá plicní žíla; aorta vystupuje z levé komory.",
+        "B": "Do pravé síně ústí 4 plicní žíly, do levé síně horní a dolní dutá žíla; aorta vystupuje z pravé komory.",
+        "C": "Do pravé síně ústí horní dutá žíla a plicní kmen, do levé síně dolní dutá žíla; aorta vystupuje z levé síně.",
+        "D": "Do pravé síně ústí horní a dolní dutá žíla, do levé síně 4 plicní žíly; aorta vystupuje z levé komory."
+      },
+      "correct": "D",
+      "explanation": "Do síní vždy vstupují velké žíly (horní a dolní dutá žíla do pravé síně, 4 plicní žíly do levé síně) a z komor vystupují velké tepny (plicní kmen z pravé komory, aorta z levé komory). Chytákem v B a C je záměna pravé a levé poloviny srdce nebo vstupů a výstupů.",
+      "is_warning_topic": false
+    },
+    {
+      "id": 12,
+      "question": "Co probíhá v srdci během ejekční fáze (vlastního vypuzování při systole komor)?",
+      "options": {
+        "A": "Tlak v komorách přesáhne tlak ve velkých tepnách, otevřou se poloměsíčité chlopně a krev proudí do tepen.",
+        "B": "Všechny chlopně jsou uzavřené, myokard komor ochabuje a nitrokomorový tlak prudce klesá.",
+        "C": "Všechny chlopně jsou uzavřené, nitrokomorový tlak prudce stoupá a zaznívá I. srdeční ozva.",
+        "D": "Cípaté chlopně jsou otevřené, poloměsíčité uzavřené a krev proudí ze síní do komor."
+      },
+      "correct": "A",
+      "explanation": "Během ejekční fáze překoná nitrokomorový tlak diastolický tlak v aortě a plicním kmeni, otevřou se poloměsíčité chlopně a krev je vypuzována do tepen (síně jsou v diastole). Možnost C popisuje předcházející izovolumickou kontrakci a B izovolumickou relaxaci.",
+      "is_warning_topic": false
+    },
+    {
+      "id": 13,
+      "question": "Jak vznikají fyziologické I. a II. srdeční ozva při poslechovém vyšetření (auskultaci)?",
+      "options": {
+        "A": "I. ozva vzniká otevřením poloměsíčitých chlopní, II. ozva otevřením cípatých chlopní při plnění komor.",
+        "B": "I. ozva odpovídá uzávěru mitrální a trikuspidální chlopně, II. ozva uzávěru aortální a pulmonální chlopně.",
+        "C": "I. ozva vzniká úderem srdečního hrotu na hrudník, II. ozva stahem svaloviny obou síní.",
+        "D": "I. ozva odpovídá uzávěru aortální a pulmonální chlopně, II. ozva uzávěru mitrální a trikuspidální chlopně."
+      },
+      "correct": "B",
+      "explanation": "Srdeční ozvy vznikají uzavíráním (nikoli otevíráním – chyták A) srdečních chlopní: I. ozva doprovází uzávěr cípatých chlopní (mitrální a trikuspidální) a II. ozva uzávěr poloměsíčitých chlopní (aortální a pulmonální). Pozor na obrácené pořadí v D.",
+      "is_warning_topic": false
+    },
+    {
+      "id": 14,
+      "question": "Jaké jsou orientační klidové hodnoty srdeční činnosti zdravého dospělého člověka?",
+      "options": {
+        "A": "Délka srdeční revoluce 1,5 s, tepová frekvence 140 tepů/min a minutový objem přibližně 1,5 l/min.",
+        "B": "Délka srdeční revoluce 0,4 s, tepová frekvence 40–50 tepů/min a minutový objem přibližně 18 l/min.",
+        "C": "Délka srdeční revoluce 0,8 s, tepová frekvence 70–80 tepů/min a minutový objem přibližně 0,7 l/min.",
+        "D": "Délka srdeční revoluce 0,8 s, tepová frekvence 70–80 tepů/min a minutový objem přibližně 5,6 l/min."
+      },
+      "correct": "D",
+      "explanation": "V klidu trvá srdeční revoluce asi 0,8 s (70–80 tepů/min) a minutový objem srdeční činí zhruba 5,6 l/min (při námaze 18–40 l/min). Hodnota 140 tepů/min v A patří novorozenci a 0,7 l/min v C plete minutový objem s tepovým objemem (60–70 ml).",
+      "is_warning_topic": false
+    },
+    {
+      "id": 15,
+      "question": "Jaká tkáň tvoří převodní systém srdeční a v jakém pořadí jím postupuje elektrický vzruch?",
+      "options": {
+        "A": "Zvláštní svalová vlákna: AV uzel → SA uzel → Purkyňova vlákna → Hisův svazek → Tawarova raménka.",
+        "B": "Specializovaná nervová vlákna: SA uzel → AV uzel → Hisův svazek → Tawarova raménka → Purkyňova vlákna.",
+        "C": "Zvláštní svalová vlákna: SA uzel → AV uzel → Hisův svazek → Tawarova raménka → Purkyňova vlákna.",
+        "D": "Vazivová vlákna endokardu: SA uzel → Hisův svazek → AV uzel → Purkyňova vlákna → Tawarova raménka."
+      },
+      "correct": "C",
+      "explanation": "Převodní systém srdeční tvoří zvláštní svalová (nikoli nervová – klasický chyták v B) vlákna. Primárním centrem je SA uzel v pravé síni, odkud vzruch postupuje přes AV uzel, Hisův svazek a obě Tawarova raménka do Purkyňových vláken v komorách.",
+      "is_warning_topic": false
+    },
+    {
+      "id": 16,
+      "question": "Které z následujících tvrzení o nervovém, látkovém a buněčném řízení srdeční činnosti NEPLATÍ?",
+      "options": {
+        "A": "Sympatikus působí přes acetylcholin na muskarinové receptory a vyvolává zpomalení tepové frekvence.",
+        "B": "Parasympatikus působí přes bloudivý nerv (nervus vagus) a acetylcholin, čímž srdeční činnost zpomaluje.",
+        "C": "Frankův-Starlingův zákon uvádí, že srdeční práce je úměrná náplni srdce v diastole.",
+        "D": "Hlavní nervové řídící centrum srdeční činnosti se nachází v prodloužené míše."
+      },
+      "correct": "A",
+      "explanation": "Sympatikus nepůsobí přes acetylcholin, ale především přes noradrenalin (a adrenalin) na β-adrenergní receptory, čímž srdeční činnost zrychluje (tachykardie) a zesiluje. Acetylcholin a muskarinové receptory patří parasympatiku.",
+      "is_warning_topic": false
+    },
+    {
+      "id": 17,
+      "question": "Čemu odpovídají základní úseky křivky elektrokardiogramu (vlna P, QRS komplex a vlna T)?",
+      "options": {
+        "A": "Vlna P = depolarizace komor, QRS komplex = depolarizace síní, vlna T = stah chlopní.",
+        "B": "Vlna P = plnění komor, QRS komplex = uzavření poloměsíčitých chlopní, vlna T = systola síní.",
+        "C": "Vlna P = repolarizace síní, QRS komplex = repolarizace komor, vlna T = aktivace SA uzlu.",
+        "D": "Vlna P = depolarizace (aktivace) síní, QRS komplex = depolarizace komor, vlna T = repolarizace komor."
+      },
+      "correct": "D",
+      "explanation": "EKG zachycuje elektrickou aktivitu myokardu (depolarizaci a repolarizaci), nikoli přímo mechanické děje chlopní (B). Vlna P představuje aktivaci síní, QRS komplex depolarizaci komor a vlna T jejich následnou repolarizaci (zotavení).",
+      "is_warning_topic": false
+    },
+    {
+      "id": 18,
+      "question": "Která kombinace přesně odpovídá složení 12svodového EKG, barvám končetinových elektrod a standardní rychlosti posunu papíru?",
+      "options": {
+        "A": "Svody I–III, aVR/aVL/aVF a V1–V6; pravá ruka červená, levá žlutá, levá noha zelená, pravá černá; posun 25 mm/s.",
+        "B": "Svody I–IV, aVR/aVL a V1–V6; pravá ruka červená, levá žlutá, levá noha černá, pravá zelená; posun 10 mm/s.",
+        "C": "Svody I–III, aVR/aVL/aVF a V1–V6; pravá ruka žlutá, levá červená, levá noha zelená, pravá černá; posun 25 mm/s.",
+        "D": "Svody I–III, aVR/aVL/aVF a V1–V6; pravá ruka červená, levá zelená, levá noha žlutá, pravá černá; posun 50 mm/s."
+      },
+      "correct": "A",
+      "explanation": "Klasických 12 svodů tvoří 3 bipolární (I–III) a 3 unipolární (aVR, aVL, aVF) končetinové svody a 6 hrudních svodů (V1–V6) při standardním posunu 25 mm/s (cejch 10 mm = 1 mV). Pozor na prohozené barvy pravé a levé ruky v C nebo končetin v D.",
+      "is_warning_topic": false
+    },
+    {
+      "id": 19,
+      "question": "Které tvrzení o krevním tlaku a jeho měření na pažní tepně je správné?",
+      "options": {
+        "A": "Systolický tlak odpovídá nejnižšímu tlaku během diastoly komor a hypertenze v ordinaci začíná hodnotou ≥ 120/80 mm Hg.",
+        "B": "Diastolický tlak ovlivňuje hlavně odpor periferních cév a hypertenze v ordinaci se definuje hodnotou ≥ 140/90 mm Hg.",
+        "C": "Krevní tlak během dne klesá (ráno je nejvyšší) a s rostoucím věkem se díky vyšší pružnosti tepen snižuje.",
+        "D": "Nejvyšší tlak v oběhu je v horní a dolní duté žíle a hypotenze se orientačně uvádí pod hodnotou 110/70 mm Hg."
+      },
+      "correct": "B",
+      "explanation": "Diastolický tlak odráží zejména odpor periferních cév a hranicí hypertenze v ordinaci je ≥ 140/90 mm Hg (hypotenze orientačně pod 90/60 mm Hg). Možnosti C a D obracejí denní rytmus, vliv stárnutí (tlak s věkem stoupá) a tlakový spád (nejvyšší tlak je v levé komoře a aortě).",
+      "is_warning_topic": false
+    },
+    {
+      "id": 20,
+      "question": "Které tepny odstupují přímo z oblouku aorty (arcus aortae)?",
+      "options": {
+        "A": "Pravá a levá věnčitá (koronární) tepna a společná tepna kyčelní.",
+        "B": "Pravá a levá společná krkavice a pravá a levá podklíčková tepna samostatně.",
+        "C": "Hlavopažní kmen, levá společná krkavice a levá podklíčková tepna.",
+        "D": "Trojdílná útrobní tepna (a. coeliaca), pažní tepna a mezižeberní tepny."
+      },
+      "correct": "C",
+      "explanation": "Z oblouku aorty odstupují pouze 3 tepny: hlavopažní kmen (ten se až po 2–4 cm dělí na pravou společnou krkavici a pravou podklíčkovou tepnu), levá společná krkavice a levá podklíčková tepna. Chyták v B uvádí 4 samostatné odstupy; věnčité tepny (A) odstupují už ze vzestupné aorty.",
+      "is_warning_topic": false
+    },
+    {
+      "id": 21,
+      "question": "Čím je specifický vrátnicový (portální) oběh v rámci velkého krevního oběhu?",
+      "options": {
+        "A": "Začíná v levé komoře a přivádí okysličenou krev z aorty přímo do jater přes jaterní tepnu.",
+        "B": "Začíná i končí sítí kapilár a přivádí krev z nepárových břišních orgánů přes vena portae do jater.",
+        "C": "Tvoří nezávislý třetí oběh oddělený od velkého oběhu, ve kterém se nevyskytují žádné kapilární sítě.",
+        "D": "Odvádí žilní krev z párových orgánů dutiny břišní (ledvin a nadledvin) přímo do horní duté žíly."
+      },
+      "correct": "B",
+      "explanation": "Vrátnicový oběh je součástí velkého oběhu a jako jediný začíná i končí kapilární sítí – odvádí krev se vstřebanými živinami ze žaludku, střev, slinivky a sleziny přes vrátnicovou žílu (vena portae) do jater ke zpracování, odkud pokračuje jaterními žilami do dolní duté žíly.",
+      "is_warning_topic": false
+    },
+    {
+      "id": 22,
+      "question": "Které z následujících tvrzení o cévních spojkách, konečných tepnách a žilním systému NEPLATÍ?",
+      "options": {
+        "A": "Konečné tepny bez vzájemných anastomóz se nacházejí například v mozku, srdci, slezině a sítnici.",
+        "B": "Povrchové podkožní žíly jsou s hlubokými doprovodnými žilami propojeny četnými spojkami zvanými perforátory.",
+        "C": "Arteriovenózní anastomózy jsou výhradně patologické uzávěry bránící vzniku kolaterálního oběhu v orgánech.",
+        "D": "Dolní dutá žíla probíhá vpravo od sestupné aorty, prostupuje bránicí a ústí do pravé síně srdeční."
+      },
+      "correct": "C",
+      "explanation": "Arteriovenózní anastomózy nejsou patologické uzávěry, ale fyziologické přímé spojky mezi tepnou a žílou, které umožňují regulaci průtoku krve. Ostatní tvrzení o konečných tepnách, perforátorech i průběhu dolní duté žíly jsou správná.",
+      "is_warning_topic": false
+    }
+  ]
+}

@@ -1,0 +1,414 @@
+{
+  "deck_id": "02",
+  "title": "Buňka",
+  "exam_alerts": [
+    {
+      "topic": "Mitóza × meióza (POZOR ze zkouškových upozornění!)",
+      "detail": "Mitóza (nepřímé dělení tělních/somatických buněk) vytváří 2 geneticky shodné diploidní buňky se zachovaným počtem chromozomů. Meióza (redukční dělení pohlavních buněk/gamet) vytváří 4 haploidní buňky s polovičním počtem chromozomů a probíhá při ní crossing-over."
+    },
+    {
+      "topic": "Pasivní × aktivní transport (červené zvýraznění)",
+      "detail": "Pasivní transport (exergonický) běží po elektrochemickém spádu bez dodání energie — patří sem prostá i usnadněná difúze (kanály, přenašeče). Aktivní transport (endergonický) běží proti spádu s nutností dodat energii — řadí se sem i transport membránovými váčky (exo- a endocytóza)."
+    },
+    {
+      "topic": "Viry – nitrobuněční molekulární parazité (podtrženo)",
+      "detail": "Nebuněčné agens bez vlastního metabolismu s jediným typem nukleové kyseliny (DNA, nebo RNA) v bílkovinném kapsidu; jedna infekce schopná částice je virion. Mimo hostitele se nerozmnožují, využívají hostitelskou proteosyntézu (bakteriofágy napadají bakterie)."
+    },
+    {
+      "topic": "Lyzozomy – trávicí systém buňky (oranžové + podtrženo)",
+      "detail": "Vezikuly (250–750 nm) vznikající v souvislosti s Golgiho aparátem a endozomálním systémem; obsahují trávicí enzymy pro rozklad makromolekul (C, L, P, NK), starých částí buňky i mikroorganismů. Většinu uvolněných produktů buňka znovu využije."
+    }
+  ],
+  "core_facts": [
+    {
+      "concept": "Definice buňky a buněčná teorie",
+      "what_to_know": "Buňka je základní a současně minimální morfologická a funkční jednotka živé hmoty ohraničená plazmatickou membránou a schopná samostatné existence. Buněčná teorie (1838 – Schleiden, Schwann; doplnili Purkyně, Virchow): organismy jsou z buněk či na nich závislé, každá buňka vzniká jen z buňky, předává dědičnou informaci a buňky mají obdobné chemické složení.",
+      "cs_hook_or_mnemonic": "Buňka je nejmenší samostatně spustitelný kontejner; nová instance nikdy nevzniká z ničeho, vždy jen přes fork() existující mateřské buňky."
+    },
+    {
+      "concept": "Protoplazma, cytoplazma a cytosol",
+      "what_to_know": "Protoplazma je veškerý živý obsah buňky (jádro + cytoplazma). Cytoplazma zahrnuje tekutý cytosol (směs anorganických a organických roztoků, pH 7,0–7,4; prostředí pro činnost organel), organely a cytoskelet mimo jádro.",
+      "cs_hook_or_mnemonic": "Proto-plazma = celý systém včetně jádra (kernelu); Cyto-plazma = user space mimo jádro; Cyto-sol = jen samotný tekutý roztok („solution“)."
+    },
+    {
+      "concept": "Jádro (karyon), jadérko (nucleolus) a výjimky v počtu jader",
+      "what_to_know": "Jádro kryjí dvě dvouvrstevné membrány s bílkovinnými póry (transport RNA), vnější navazuje na ER; obsahuje chromatin (DNA + histony → při dělení chromozomy) v karyolymfě. Jadérko nemá membránu, tvoří rRNA a sestavuje ribozomální podjednotky; je patrné v interfázi a při mitóze dočasně zaniká. Výjimky: bezjaderné jsou erytrocyty; mnohojaderné jsou osteoklasty, rhabdomyocyty a nádorové buňky.",
+      "cs_hook_or_mnemonic": "ERY = 0 jader (maximum místa pro hemoglobin); OSTEOklast + RHABDOmyocyt = mnohojádrový procesor."
+    },
+    {
+      "concept": "Typy RNA a ribozomy",
+      "what_to_know": "mRNA (informační) nese návod z DNA k ribozomu; tRNA (transferová) přináší jednotlivé aminokyseliny z cytoplazmy; rRNA (ribozomální) tvoří spolu s více než 50 proteiny ribozom, který spojuje aminokyseliny v bílkovinný řetězec. Ribozomy jsou volně v cytosolu, na drsném ER i na vnější jaderné membráně.",
+      "cs_hook_or_mnemonic": "mRNA = instrukční kód (bytecode), tRNA = kurýři doručující argumenty (aminokyseliny), ribozom s rRNA = interpreter skládající výsledný protein."
+    },
+    {
+      "concept": "Golgiho aparát (GA) a peroxizomy",
+      "what_to_know": "GA (systém cisteren a váčků u ER na sekrečním konci buňky) přijímá váčky z ER, upravuje, třídí a odesílá látky (zejména bílkoviny) a vydává sekreční nebo lyzozomální vezikuly. Peroxizomy (mikrotělíska) odbourávají velmi dlouhé mastné kyseliny, metabolizují peroxid vodíku (H₂O₂) a syntetizují některé lipidy.",
+      "cs_hook_or_mnemonic": "GA = message broker a poštovní třídírna buňky (přijme balík z ER, označí cílovou adresu a odešle ven sekrecí nebo do lyzozomu)."
+    },
+    {
+      "concept": "Mitochondrie – semiautonomní elektrárna buňky",
+      "what_to_know": "Semiautonomní organela (původně endosymbiotická buňka) se 2 membránami a vlastní mimojadernou DNA (mtDNA). Vnější membrána je hladká, vnitřní tvoří zvlněné kristy — na nich probíhá buněčné dýchání (respirace), kde protonový elektrochemický gradient pohání tvorbu ATP (C₆H₁₂O₆ + 6 O₂ → 6 CO₂ + 6 H₂O + ATP). Kontaktní místa s ER zajišťují homeostázu Ca²⁺ a import lipidů.",
+      "cs_hook_or_mnemonic": "Mitochondrie = integrovaný napájecí zdroj (PSU) s vlastním malým firmwarem (mtDNA); kristy slouží jako žebra chladiče pro maximalizaci reakční plochy."
+    },
+    {
+      "concept": "Cytoplazmatická membrána (plazmalema) a cytoskelet",
+      "what_to_know": "Plazmalema je tenký semipermeabilní obal tvořený jednou fosfolipidovou dvojvrstvou s ukotvenými bílkovinami (kanály, přenašeče, receptory), cholesterolem a glykolipidy; přenáší hmotu, energii i informace (signály). Cytoskelet (proteinové polymery: aktinová filamenta + mikrotubuly) ji propojuje s nitrem buňky jako oporná i transportní síť.",
+      "cs_hook_or_mnemonic": "Plazmalema = firewall + řízené síťové rozhraní s porty (kanály/přenašeče); cytoskelet = nosný rám a interní datová sběrnice pro pohyb váčků."
+    },
+    {
+      "concept": "Fáze množení viru a typy virové infekce",
+      "what_to_know": "Množení viru v živočišné buňce: adsorpce (přisednutí na specifické receptory) → penetrace (průnik a odpláštění kapsidu) → převzetí řízení a replikace virové NK → uvolnění (lýza). Typy infekce: lytická (virus se množí a ničí buňku), perzistentní (množí se a uvolňuje, buňka nehyne), latentní (přežívá v buňce, ale nemnoží se).",
+      "cs_hook_or_mnemonic": "Lytická = destruktivní wiper (shodí hostitele), Perzistentní = botnet daemon běžící na pozadí, Latentní = spící rootkit čekající na spouštěč."
+    }
+  ],
+  "vs_pairs": [
+    {
+      "left_term": "Prokaryotická buňka (Bacteria, Archaea)",
+      "left_desc": "Menší, bez jádra, jadérka, membránových organel, cytoskeletu a endo/exocytózy; jediný kruhový chromozom (obnažená DNA), buněčná stěna, respirační enzymy v plazmatické membráně, transkripce a translace v jednom prostoru.",
+      "right_term": "Eukaryotická buňka (prvoci, živočichové, rostliny, houby)",
+      "right_desc": "Větší, s jádrem, jadérkem, membránovými organelami, cytoskeletem a endo/exocytózou; mnohočetné chromozomy (DNA s histony), respirace v mitochondriích, RNA z jádra do cytoplazmy; živočišná bez buněčné stěny (má extracelulární matrix).",
+      "key_difference": "Membránově ohraničené jádro a organely, organizace DNA a umístění respiračních enzymů (plazmatická membrána × mitochondrie)."
+    },
+    {
+      "left_term": "Viry",
+      "left_desc": "Nebuněčné částice obsahující jeden typ nukleové kyseliny (DNA nebo RNA) v bílkovinném kapsidu; způsobují např. chřipku, rýmu, opary, spalničky, dětskou obrnu, infekční žloutenky či variolu.",
+      "right_term": "Priony",
+      "right_desc": "Extrémně odolné infekční bílkoviny zcela BEZ nukleové kyseliny; patologicky složený protein nutí normální prionové proteiny v nervové tkáni k chybnému skládání → houbovitá degenerace (Creutzfeldtova–Jakobova nemoc, kuru, BSE, scrapie).",
+      "key_difference": "Přítomnost nukleové kyseliny: viry nesou DNA nebo RNA, priony jsou výhradně chybně složené bílkoviny bez NK."
+    },
+    {
+      "left_term": "Drsné (hrubé) ER",
+      "left_desc": "Na svém povrchu nese ribozomy; probíhá na něm proteosyntéza (hlavně bílkoviny určené k sekreci, do membrán a do endomembránového systému).",
+      "right_term": "Hladké ER (HEPR)",
+      "right_desc": "Neobsahuje ribozomy; zajišťuje syntézu lipidů, detoxikaci škodlivých látek a ukládání iontů Ca²⁺.",
+      "key_difference": "Ribozomy na povrchu a funkce: drsné ER vyrábí proteiny, hladké ER lipidy, detoxikuje a skladuje Ca²⁺."
+    },
+    {
+      "left_term": "Transkripce (přepis)",
+      "left_desc": "Probíhá v jádře; úsek DNA (gen) se přepisuje do RNA s párováním bází A→U, T→A, C→G, G→C, po úpravě vzniká mRNA a opouští jádro pórem.",
+      "right_term": "Translace (překlad)",
+      "right_desc": "Probíhá v cytoplazmě na ribozomech; podle návodu v mRNA se pomocí tRNA skládají jednotlivé aminokyseliny do bílkoviny (polypeptidu).",
+      "key_difference": "Místo průběhu a převod: transkripce přepisuje DNA → RNA v jádře, translace překládá mRNA → bílkovinu v cytoplazmě."
+    },
+    {
+      "left_term": "Exocytóza",
+      "left_desc": "Sekreční váčky (typicky z trans-Golgiho sítě) splývají s plazmatickou membránou, vylévají obsah do extracelulárního prostoru a membrána se tím rozrůstá.",
+      "right_term": "Endocytóza",
+      "right_desc": "Plazmatická membrána se vchlipuje dovnitř buňky a odškrcením vytváří váček pohlcující látky z okolí.",
+      "key_difference": "Směr aktivního vezikulárního transportu: exocytóza = výdej ven fúzí váčku, endocytóza = příjem dovnitř vchlípením membrány."
+    },
+    {
+      "left_term": "Uvolnění viru cytolýzou",
+      "left_desc": "Hostitelská buňka praská a zaniká; uvolněné virové částice nezískávají membránový obal.",
+      "right_term": "Uvolnění viru prostupem membránou",
+      "right_desc": "Virus prochází buněčnou membránou, získává z ní vlastní obal a hostitelskou buňku nemusí hned zničit (ale mění ji).",
+      "key_difference": "Získání obalu z hostitelské membrány a okamžitý zánik vs. přežití hostitelské buňky."
+    }
+  ],
+  "must_know_numbers": [
+    {
+      "metric": "Počet buněk lidského těla",
+      "value": "3–4 × 10¹³ (30–40 bilionů)",
+      "context": "Přesněji přibližně 3,7 ± 0,8 × 10¹³ buněk."
+    },
+    {
+      "metric": "Počet základních typů lidských buněk",
+      "value": "cca 200",
+      "context": "Vysoká tvarová variabilita a tkáňová specializace."
+    },
+    {
+      "metric": "Velikost virů",
+      "value": "15–400 nm",
+      "context": "Pozorovatelné pouze elektronovým mikroskopem."
+    },
+    {
+      "metric": "pH cytosolu",
+      "value": "7,0–7,4",
+      "context": "Neutrální až slabě alkalické prostředí vnitřku buňky."
+    },
+    {
+      "metric": "Velikost lyzozomů",
+      "value": "250–750 nm",
+      "context": "Vezikuly s trávicími enzymy."
+    },
+    {
+      "metric": "Počet mitochondrií ve vybraných lidských buňkách",
+      "value": "spermie ~50 | vajíčko až 100 000 | erytrocyty 0",
+      "context": "Běžná buňka má stovky až tisíce mitochondrií dle energetické potřeby."
+    },
+    {
+      "metric": "Povrch endoplazmatického retikula",
+      "value": "až 30× větší než povrch buňky",
+      "context": "Rozsáhlá membránová síť nasedající na vnější jadernou membránu."
+    }
+  ],
+  "traps": [
+    "Usnadněná difúze (pomocí kanálů a přenašečů) je PASIVNÍ transport bez dodání energie (po spádu), kdežto vezikulární transport (exo- a endocytóza) patří mezi AKTIVNÍ transport vyžadující energii.",
+    "V RNA nahrazuje thymin (T) uracil (U) → při transkripci se adenin z DNA páruje s uracilem (A→U, nikoli A→T); virus má navíc vždy jen JEDEN typ nukleové kyseliny (DNA, nebo RNA, nikdy obojí).",
+    "Priony neobsahují žádnou nukleovou kyselinu — jde čistě o chybně složené infekční bílkoviny (nezaměňovat s viry).",
+    "Ne každá lidská buňka má právě jedno jádro a stovky mitochondrií: zralé erytrocyty nemají ani jádro, ani mitochondrie (0), zatímco osteoklasty a rhabdomyocyty jsou mnohojaderné.",
+    "Jadérko (nucleolus) není obaleno membránou (na rozdíl od jádra se dvěma membránami), během mitózy dočasně zaniká a tvoří rRNA + podjednotky ribozomů, nikoli samotné bílkoviny."
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "question": "Jaký je hlavní výsledek meiózy (redukčního dělení) u člověka?",
+      "options": {
+        "A": "Vznik 2 geneticky shodných diploidních tělních buněk se zachovaným počtem chromozomů.",
+        "B": "Vznik 4 haploidních pohlavních buněk (gamet) s polovičním počtem chromozomů.",
+        "C": "Vznik 2 haploidních tělních buněk bez průběhu rekombinace (crossing-overu).",
+        "D": "Vznik 4 geneticky identických diploidních buněk sloužících k růstu tkání."
+      },
+      "correct": "B",
+      "explanation": "Meióza (redukční dělení) produkuje 4 haploidní gamety s polovičním počtem chromozomů a probíhá při ní crossing-over. Možnost A je chyták popisující mitózu somatických buněk.",
+      "is_warning_topic": true
+    },
+    {
+      "id": 2,
+      "question": "Které z následujících tvrzení o mitóze (nepřímém buněčném dělení) NEPLATÍ?",
+      "options": {
+        "A": "Probíhá u tělních (somatických) buněk organismu.",
+        "B": "Výsledkem dělení jsou dvě geneticky shodné diploidní dceřiné buňky.",
+        "C": "Zachovává původní počet chromozomů a jadérko při ní dočasně zaniká.",
+        "D": "Dochází při ní k redukci počtu chromozomů na polovinu a k procesu crossing-over."
+      },
+      "correct": "D",
+      "explanation": "Redukce počtu chromozomů na polovinu a crossing-over jsou charakteristické výhradně pro meiózu, nikoli pro mitózu. Mitóza zachovává diploidní sadu chromozomů a produkuje dvě shodné tělní buňky.",
+      "is_warning_topic": true
+    },
+    {
+      "id": 3,
+      "question": "Která charakteristika přesně vystihuje viry?",
+      "options": {
+        "A": "Jsou to nitrobuněční molekulární parazité bez vlastního metabolismu obsahující vždy jen jeden typ nukleové kyseliny (DNA, nebo RNA).",
+        "B": "Jsou to nejjednodušší prokaryotické buňky obsahující současně kruhovou DNA i vlastní ribozomy pro proteosyntézu.",
+        "C": "Jsou to infekční bílkoviny zcela bez nukleové kyseliny, které se samostatně množí mimo hostitelské buňky.",
+        "D": "Jedna virová částice schopná infekce se nazývá kapsid a lze ji běžně pozorovat světelným mikroskopem."
+      },
+      "correct": "A",
+      "explanation": "Viry jsou nebuněční parazité bez vlastního metabolismu s jediným typem NK (15–400 nm, jen elektronový mikroskop). Chytákem v C je definice prionů a v D záměna pojmů virion (celá infekční částice) a kapsid (bílkovinná schránka).",
+      "is_warning_topic": false
+    },
+    {
+      "id": 4,
+      "question": "Jak označujeme typ virové infekce, při níž virus v hostitelské buňce přežívá, ale aktivně se v ní nemnoží?",
+      "options": {
+        "A": "Lytická infekce",
+        "B": "Perzistentní infekce",
+        "C": "Latentní infekce",
+        "D": "Endogenní cytolýza"
+      },
+      "correct": "C",
+      "explanation": "Při latentní infekci virus v buňce skrytě přežívá bez aktivního množení. Pozor na záměnu s perzistentní infekcí (B), při níž se virus množí a uvolňuje, aniž by buňka zahynula, a s lytickou (A), která buňku ničí.",
+      "is_warning_topic": false
+    },
+    {
+      "id": 5,
+      "question": "Jaký je hlavní rozdíl mezi uvolněním viru cytolýzou a prostupem přes buněčnou membránu?",
+      "options": {
+        "A": "Při prostupu membránou virus získá obal z hostitelské buňky a nemusí ji zničit, zatímco cytolýza buňku ničí a virus obal nezíská.",
+        "B": "Při cytolýze virus získá membránový obal a hostitelská buňka přežívá beze změny.",
+        "C": "Cytolýza probíhá výhradně u živočišných buněk s obalenými viry, zatímco prostup membránou vede vždy k prasknutí buňky.",
+        "D": "Při prostupu membránou dochází k odpláštění kapsidu, kdežto při cytolýze se virus uvolňuje přímo z jadérka."
+      },
+      "correct": "A",
+      "explanation": "Prostupem přes plazmalemu virus získává hostitelský obal a buňku pouze mění (nemusí ji zničit), kdežto cytolýzou se buňka rozpadá a virus zůstává bez membránového obalu. Možnost B oba mechanismy přesně prohazuje.",
+      "is_warning_topic": false
+    },
+    {
+      "id": 6,
+      "question": "Čím jsou charakteristické priony a které onemocnění vyvolávají u člověka?",
+      "options": {
+        "A": "Obsahují krátké vlákno RNA bez bílkovinného obalu a způsobují dětskou obrnu.",
+        "B": "Jsou to sporulující bakterie produkující toxiny a vyvolávají infekční žloutenku.",
+        "C": "Jsou to odolné infekční bílkoviny bez nukleové kyseliny měnící nervovou tkáň na houbovitou hmotu; způsobují Creutzfeldtovu–Jakobovu nemoc.",
+        "D": "Jsou to obalené DNA viry způsobující pravé neštovice (variolu)."
+      },
+      "correct": "C",
+      "explanation": "Priony neobsahují žádnou nukleovou kyselinu — jde o patologicky složené bílkoviny způsobující chybné skládání normálních prionových proteinů (u člověka Creutzfeldtova–Jakobova nemoc a kuru, u zvířat BSE a scrapie). Ostatní možnosti je chybně zaměňují za viry či bakterie.",
+      "is_warning_topic": false
+    },
+    {
+      "id": 7,
+      "question": "Který z následujících znaků NEPLATÍ pro prokaryotickou buňku?",
+      "options": {
+        "A": "Genetickou informaci tvoří jediný chromozom z obnažené DNA bez jaderné membrány.",
+        "B": "Syntéza proteinů probíhá spřaženě s transkripcí v jednom buněčném prostoru.",
+        "C": "Patří do ní domény Bacteria a Archaea a na povrchu má buněčnou stěnu.",
+        "D": "Respirační enzymy jsou uloženy v mitochondriích a buňka provádí endocytózu."
+      },
+      "correct": "D",
+      "explanation": "Prokaryotická buňka nemá membránové organely (tedy ani mitochondrie), cytoskelet ani endocytózu/exocytózu; její respirační enzymy leží v plazmatické membráně. Možnost D popisuje znaky eukaryotické buňky.",
+      "is_warning_topic": false
+    },
+    {
+      "id": 8,
+      "question": "Co přesně tvoří cytoplazmu eukaryotické buňky a jaké je fyziologické pH její tekuté složky (cytosolu)?",
+      "options": {
+        "A": "Zahrnuje jádro, jadérko a karyolymfu; pH cytosolu je kyselé kolem 4,5–5,0.",
+        "B": "Zahrnuje tekutý cytosol, buněčné organely a cytoskelet mimo jádro; pH cytosolu je přibližně 7,0–7,4.",
+        "C": "Zahrnuje výhradně čistý vodný roztok bez organel a bez cytoskeletu; pH se pohybuje kolem 8,2–8,6.",
+        "D": "Je zcela totožná s protoplazmou včetně jádra; pH cytosolu je kolem 6,0–6,5."
+      },
+      "correct": "B",
+      "explanation": "Cytoplazma obsahuje cytosol (pH 7,0–7,4), organely a cytoskelet mimo jádro. Častým chytákem (D) je záměna s protoplazmou, která zahrnuje i jádro, nebo zúžení cytoplazmy jen na samotný cytosol (C).",
+      "is_warning_topic": false
+    },
+    {
+      "id": 9,
+      "question": "Kolik buněk přibližně tvoří lidské tělo a zhruba kolik jejich základních typů rozlišujeme?",
+      "options": {
+        "A": "Asi 3–4 × 10⁹ buněk (miliard) a přibližně 20 základních typů.",
+        "B": "Asi 3–4 × 10¹³ buněk (30–40 bilionů) a přibližně 200 základních typů.",
+        "C": "Asi 3–4 × 10¹⁶ buněk a přibližně 2 000 základních typů.",
+        "D": "Asi 3–4 × 10¹⁰ buněk (desítek miliard) a přibližně 50 základních typů."
+      },
+      "correct": "B",
+      "explanation": "Lidské tělo tvoří asi 3–4 × 10¹³ buněk (přesněji 3,7 ± 0,8 × 10¹³, tedy 30–40 bilionů) rozdělených zhruba do 200 základních specializovaných typů. Distraktory mění řád mocniny deseti (10⁹, 10¹⁰, 10¹⁶).",
+      "is_warning_topic": false
+    },
+    {
+      "id": 10,
+      "question": "Které tvrzení správně popisuje stavbu a funkci jadérka (nucleolu)?",
+      "options": {
+        "A": "Není od karyoplazmy odděleno membránou, vzniká v něm rRNA, sestavují se zde ribozomální podjednotky a při mitóze dočasně zaniká.",
+        "B": "Je od karyoplazmy odděleno dvěma dvouvrstevnými membránami s póry a probíhá v něm replikace DNA.",
+        "C": "Je trvale patrné po celou dobu mitózy a slouží k ukládání vápenatých iontů Ca²⁺.",
+        "D": "Leží vně jádra na drsném endoplazmatickém retikulu a třídí sekreční vezikuly."
+      },
+      "correct": "A",
+      "explanation": "Jadérko leží uvnitř jádra bez vlastní membrány, produkuje rRNA a skládá ribozomální podjednotky (patrné v interfázi, při mitóze zaniká). Možnost B je chyták zaměňující jadérko za celé buněčné jádro.",
+      "is_warning_topic": false
+    },
+    {
+      "id": 11,
+      "question": "Která dvojice správně uvádí příklad bezjaderné a mnohojaderné lidské buňky?",
+      "options": {
+        "A": "Bezjaderné: osteoklasty; mnohojaderné: erytrocyty nebo hepatocyty.",
+        "B": "Bezjaderné: spermie; mnohojaderné: vajíčka nebo neurony.",
+        "C": "Bezjaderné: erytrocyty; mnohojaderné: osteoklasty nebo rhabdomyocyty.",
+        "D": "Bezjaderné: rhabdomyocyty; mnohojaderné: zralé červené krvinky."
+      },
+      "correct": "C",
+      "explanation": "Zralé lidské erytrocyty jsou bezjaderné, zatímco mezi mnohojaderné útvary patří osteoklasty (kostní buňky odbourávající kost), rhabdomyocyty (příčně pruhovaná svalovina) a nádorové buňky. Ostatní možnosti tyto výjimky prohazují.",
+      "is_warning_topic": false
+    },
+    {
+      "id": 12,
+      "question": "Jak probíhá tok genetické informace od DNA k bílkovině v lidské buňce?",
+      "options": {
+        "A": "Translace probíhá v jádře (DNA → tRNA), přičemž se adenin páruje s thyminem, a transkripce probíhá na ribozomech v cytoplazmě.",
+        "B": "DNA opouští jádro jadernými póry přímo k ribozomům, kde na jejím základě vzniká peptid bez účasti RNA.",
+        "C": "Při transkripci v mitochondriích vzniká rRNA, která přenáší jednotlivé aminokyseliny do jádra k syntéze proteinu.",
+        "D": "Při transkripci v jádře se gen z DNA přepisuje do RNA (A→U, T→A, C→G, G→C), upravená mRNA odchází póry do cytoplazmy a při translaci podle ní ribozom syntetizuje bílkovinu."
+      },
+      "correct": "D",
+      "explanation": "Transkripce (přepis DNA → RNA s uracilem místo thyminu) probíhá v jádře, mRNA pak putuje jadernými póry k ribozomům v cytoplazmě, kde probíhá translace (překlad do bílkoviny). Chytákem v A je prohození transkripce a translace i chybný pár A→T.",
+      "is_warning_topic": false
+    },
+    {
+      "id": 13,
+      "question": "Jakou konkrétní úlohu plní transferová RNA (tRNA) při proteosyntéze?",
+      "options": {
+        "A": "Nese genetický návod pro pořadí aminokyselin z jaderné DNA k ribozomu.",
+        "B": "Přináší jednotlivé aminokyseliny z cytoplazmy k ribozomu jako stavební kameny bílkoviny.",
+        "C": "Tvoří hlavní strukturní složku samotného ribozomu a spojuje aminokyseliny do řetězce.",
+        "D": "Zajišťuje úpravu pre-mRNA uvnitř jádra a její uvolnění přes jaderné póry."
+      },
+      "correct": "B",
+      "explanation": "tRNA (transferová) transportuje jednotlivé aminokyseliny z cytoplazmy k ribozomu. Chyták v A popisuje mRNA (informační) a v C popisuje rRNA (ribozomální).",
+      "is_warning_topic": false
+    },
+    {
+      "id": 14,
+      "question": "Které funkce zajišťuje hladké endoplazmatické retikulum (HEPR)?",
+      "options": {
+        "A": "Syntézu lipidů, detoxikaci a ukládání vápenatých iontů Ca²⁺.",
+        "B": "Syntézu sekrečních bílkovin pomocí navázaných ribozomů a tvorbu rRNA.",
+        "C": "Aerobní buněčné dýchání na kristách a tvorbu ATP pomocí protonového gradientu.",
+        "D": "Enzymatický rozklad starých částí buňky a pohlcených mikroorganismů."
+      },
+      "correct": "A",
+      "explanation": "Hladké ER neobsahuje ribozomy a specializuje se na syntézu lipidů, detoxikaci a skladování Ca²⁺. Možnost B je chyták mířící na drsné ER (proteosyntéza), C patří mitochondriím a D lyzozomům.",
+      "is_warning_topic": false
+    },
+    {
+      "id": 15,
+      "question": "Jaká je hlavní funkce Golgiho aparátu a jaké typy váčků (vezikul) vydává?",
+      "options": {
+        "A": "Syntetizuje vlastní mitochondriální bílkoviny a uvolňuje peroxizomální a jaderné váčky.",
+        "B": "Odbourává velmi dlouhé mastné kyseliny a uvolňuje endocytární váčky směrem k jádru.",
+        "C": "Přepisuje DNA do mRNA a odesílá ribozomální podjednotky přímo do extracelulárního prostoru.",
+        "D": "Ve spolupráci s ER upravuje, třídí a odesílá látky (zejména proteiny) a vydává sekreční nebo lyzozomální vezikuly."
+      },
+      "correct": "D",
+      "explanation": "Golgiho aparát leží u ER na sekrečním konci buňky, zpracovává dodané proteiny a expeduje je v sekrečních nebo lyzozomálních vezikulech. Ostatní možnosti mu připisují funkce mitochondrií, peroxizomů či jádra.",
+      "is_warning_topic": false
+    },
+    {
+      "id": 16,
+      "question": "Které z následujících tvrzení o mitochondriích NEPLATÍ?",
+      "options": {
+        "A": "Jsou to semiautonomní organely obklopené dvěma membránami s vlastní mimojadernou DNA (mtDNA).",
+        "B": "Buněčné dýchání a tvorba ATP poháněná protonovým gradientem probíhají na kristách vnitřní membrány.",
+        "C": "Nejvíce mitochondrií ze všech lidských buněk obsahují zralé erytrocyty a spermie, protože vyžadují nejvíce energie.",
+        "D": "S endoplazmatickým retikulem tvoří kontaktní místa pro transport Ca²⁺, homeostázu a import lipidů."
+      },
+      "correct": "C",
+      "explanation": "Zralé erytrocyty nemají žádné mitochondrie (0) a lidská spermie jich má redukovaný počet (~50), zatímco lidské vajíčko až 100 000. Všechna ostatní tvrzení o stavbě a funkcích mitochondrií platí.",
+      "is_warning_topic": false
+    },
+    {
+      "id": 17,
+      "question": "V čem spočívá hlavní rozdíl mezi funkcí lyzozomů a peroxizomů?",
+      "options": {
+        "A": "Lyzozomy vytvářejí ATP aerobním dýcháním, zatímco peroxizomy syntetizují sekreční bílkoviny.",
+        "B": "Peroxizomy rozkládají pohlcené bakterie ve vezikulech z Golgiho aparátu, zatímco lyzozomy ukládají Ca²⁺.",
+        "C": "Lyzozomy jsou trávicím systémem buňky (rozklad makromolekul, starých struktur a mikrobů), zatímco peroxizomy odbourávají velmi dlouhé mastné kyseliny a metabolizují peroxid vodíku.",
+        "D": "Lyzozomy se vyskytují výhradně u prokaryot, kdežto peroxizomy jsou tvořeny vlákny cytoskeletu."
+      },
+      "correct": "C",
+      "explanation": "Lyzozomy obsahují trávicí enzymy pro recyklaci makromolekul i likvidaci mikrobů, kdežto peroxizomy (mikrotělíska) řeší velmi dlouhé mastné kyseliny, metabolismus H₂O₂ a syntézu některých lipidů. Možnost B jejich role prohazuje a míchá s HEPR.",
+      "is_warning_topic": false
+    },
+    {
+      "id": 18,
+      "question": "Z čeho je tvořena cytoplazmatická membrána (plazmalema) a co zajišťuje její propojení s vnitřními strukturami buňky?",
+      "options": {
+        "A": "Tvoří ji dvě samostatné dvojvrstvy s jadernými póry; k vnitřním strukturám ji připojuje karyolymfa.",
+        "B": "Tvoří ji jedna fosfolipidová dvojvrstva s ukotvenými bílkovinami, cholesterolem a glykolipidy; k vnitřním strukturám ji kotví cytoskelet (aktinová filamenta a mikrotubuly).",
+        "C": "Tvoří ji tuhá buněčná stěna z celulózy; k organelám ji kotví hladké endoplazmatické retikulum.",
+        "D": "Tvoří ji jednovrstva globulárních bílkovin bez lipidů; vnitrobuněčnou oporu zajišťují výhradně ribozomy."
+      },
+      "correct": "B",
+      "explanation": "Plazmalema je semipermeabilní jedna lipidová dvojvrstva s bílkovinami a na vnitřní struktury navazuje přes hustou síť cytoskeletu (filamenta + mikrotubuly). Chytákem v A je popis jaderného obalu (dvě dvojvrstvy s póry).",
+      "is_warning_topic": false
+    },
+    {
+      "id": 19,
+      "question": "Které zařazení membránových transportních mechanismů z energetického hlediska je SPRÁVNÉ?",
+      "options": {
+        "A": "Pasivní (exergonický) transport probíhá po spádu bez dodání energie (prostá a usnadněná difúze); aktivní (endergonický) vyžaduje energii (primární/sekundární aktivní transport i transport váčky).",
+        "B": "Exocytóza a endocytóza probíhají po koncentračním spádu bez spotřeby energie, patří tedy do pasivního transportu.",
+        "C": "Prostá difúze je pasivní transport, ale usnadněná difúze přes přenašeče a kanály vyžaduje energii, takže patří mezi aktivní transport.",
+        "D": "Aktivní transport je exergonický a nevyžaduje energii, kdežto pasivní transport je endergonický a běží proti elektrochemickému gradientu."
+      },
+      "correct": "A",
+      "explanation": "Podle prezentace patří prostá i usnadněná difúze do pasivního (exergonického) transportu bez dodání energie, zatímco vezikulární transport (exo- a endocytóza) spadá do aktivního (endergonického) transportu s nutností dodat energii. Možnosti B a C představují nejčastější zkouškové chytáky.",
+      "is_warning_topic": false
+    },
+    {
+      "id": 20,
+      "question": "Které z následujících tvrzení o transportu látek přes buněčnou membránu NEPLATÍ?",
+      "options": {
+        "A": "Při exocytóze splývají sekreční váčky z trans-Golgiho sítě s plazmatickou membránou, která se tím rozrůstá.",
+        "B": "Při endocytóze se plazmatická membrána vchlipuje dovnitř a odškrcením vzniká membránový váček.",
+        "C": "Látky neprostupné pro lipidovou dvojvrstvu (např. minerály, cukry) se mohou přenášet usnadněnou difúzí přes selektivní kanály a přenašeče.",
+        "D": "Malé nepolární molekuly nemohou procházet přes fosfolipidovou dvojvrstvu volně a vyžadují vždy aktivní transport pomocí váčků."
+      },
+      "correct": "D",
+      "explanation": "Biologické membrány jsou semipermeabilní — právě malé nepolární molekuly jimi putují volně (prostou difúzí), zatímco transport ostatních látek je řízený. Ostatní tři tvrzení o exocytóze, endocytóze a usnadněné difúzi jsou správná.",
+      "is_warning_topic": false
+    }
+  ]
+}

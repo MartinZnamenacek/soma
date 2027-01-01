@@ -1,0 +1,444 @@
+{
+  "deck_id": "03",
+  "title": "Buněčný cyklus, buněčné dělení a stavba tkání",
+  "exam_alerts": [
+    {
+      "topic": "Mitóza × meióza (00_Pozor)",
+      "detail": "Mitóza (nepřímé dělení somatických buněk) vytváří 2 geneticky shodné diploidní (2n) buňky se zachováním počtu chromozomů. Meióza (redukční dělení zárodečných buněk) vytváří 4 haploidní (n) buňky (u muže 4 spermie, u ženy 1 funkční oocyt + pólová tělíska) a zajišťuje genetickou pestrost díky crossing-overu v profázi I."
+    },
+    {
+      "topic": "Respirační epitel × epitel dýchacích cest (00_Pozor)",
+      "detail": "Respirační epitel vystýlá plicní sklípky (alveoly): velmi ploché pneumocyty I. typu umožňují výměnu plynů (O₂, CO₂), kubické pneumocyty II. typu tvoří surfaktant a fungují jako progenitory. Epitel dýchacích cest je cylindrický řasinkový s pohárkovými buňkami tvořícími hlen a zajišťuje čištění směrem k hltanu (mukociliární transport)."
+    },
+    {
+      "topic": "4 základní typy tkání (+ tekutá tkáň)",
+      "detail": "Rozlišujeme 4 základní tkáně: 1. epitelovou (krycí), 2. pojivovou a podpůrnou, 3. svalovou a 4. nervovou. K pojivovým se řadí i tekutá (trofická) tkáň – krev, míza a tkáňový mok."
+    },
+    {
+      "topic": "Kost je orgán; epitel i chrupavka jsou bezcévné",
+      "detail": "K pravému pojivu dospělých patří vazivo, chrupavka a kostní tkáň – samotná kost jako celek je však orgán. Epitely (kromě stria vascularis vnitřního ucha) a všechny chrupavky nemají vlastní cévy a vyživují se difuzí; chrupavka navíc postrádá i inervaci."
+    },
+    {
+      "topic": "Radiosenzitivita tkání (ionizující záření)",
+      "detail": "Nejcitlivější k záření jsou málo diferencované, rychle se dělící buňky: vyvíjející se embryo, krvetvorné orgány (kostní dřeň), střevní epitel a zárodečné epitely. Záření způsobuje buněčnou smrt (apoptózu/nekrózu), klonogenní (reprodukční) smrt nebo mutace DNA."
+    }
+  ],
+  "core_facts": [
+    {
+      "concept": "Buněčný cyklus (interfáze, G0 a kontrolní body)",
+      "what_to_know": "Interfáze (90–95 % cyklu) má 3 fáze: G1 (růst všeho kromě DNA, kontrolní bod G1/S rozhoduje o dělení či přechodu do G0), S (replikace DNA – množství DNA se zdvojnásobí, ale počet chromozomů se nemění, každý má 2 sesterské chromatidy) a G2 (kontrola replikace, příprava na mitózu). G0 může být vratná (hepatocyty) nebo trvalá u terminálně diferencovaných buněk (většina neuronů, kardiomyocytů). Checkpoints brání vstupu do S/M s poškozenou DNA a do anafáze bez uchycení všech chromozomů na vřeténku; tutéž fázi nelze v jednom cyklu opakovat 2×.",
+      "cs_hook_or_mnemonic": "Stavový automat s unit-testy (checkpoints): G1/S je vstupní validace, G0 je sleep/hibernate mód a každá fáze smí v jedné iteraci proběhnout jen jednou."
+    },
+    {
+      "concept": "Semikonzervativní replikace DNA (5 kroků a enzymy)",
+      "what_to_know": "Z jedné dvoušroubovice (templátu) vznikají 2 identické molekuly, každá s 1 původním a 1 novým vláknem. Pořadí enzymů: 1. helikáza rozpojí vodíkové vazby (vzniká replikační vidlice) → 2. primáza vytvoří krátký RNA primer → 3. DNA polymeráza připojuje nukleotidy podle komplementarity (A–T, G–C), přičemž vedoucí vlákno roste plynule a opožďující po částech (Okazakiho fragmenty) → 4. DNA ligáza fragmenty spojí.",
+      "cs_hook_or_mnemonic": "Jednosměrný klonovač: helikáza = unzip, primáza = startovací pointer, polymeráza = copy (A↔T, G↔C), ligáza = linker slepující Okazakiho fragmenty."
+    },
+    {
+      "concept": "Fáze mitózy (karyokineze a cytokineze)",
+      "what_to_know": "Karyokineze (dělení jádra) má 4 fáze: Profáze (spiralizace/kondenzace chromozomů, rozpad jaderné membrány do ER, vznik dělicího vřeténka z cytoskeletu) → Metafáze (seřazení chromozomů v ekvatoriální rovině, uchycení mikrotubulů přes kinetochory na centromery) → Anafáze (podélné roztržení sesterských chromatid v centromerách, tah k opačným pólům) → Telofáze (dekondenzace, obnova jaderného obalu a jadérek). Cytokineze rozdělí cytoplazmu kontraktilním prstencem aktinu a myosinu.",
+      "cs_hook_or_mnemonic": "PMAT: P = Připrav/Praskne jádro, M = Middle (ekvatoriální rovina), A = Apart (chromatidy od sebe), T = Two (dvě nová jádra)."
+    },
+    {
+      "concept": "Epitel: polarita, bazální membrána a krycí epitely",
+      "what_to_know": "Epitel leží na bazální lamině (s retikulární laminou vaziva tvoří bazální membránu), je polární (apikální pól = funkční, bazální = upevnění, regenerace z germinativní vrstvy a příjem látek) a buňky drží pohromadě spojovacím komplexem. Klíčové krycí epitely: jednovrstevný dlaždicový (endotel, alveoly, pobřišnice, Bowmanovo pouzdro), kubický (žlázové vývody, folikuly štítné žlázy), cylindrický (střevo, žlučník; s řasinkami malé průdušky), přechodný (močový měchýř, močovod, ledvinová pánvička), vícevrstevný dlaždicový nerohovatějící (dutina ústní, jícen, pochva) vs. rohovatějící (zevní kůže).",
+      "cs_hook_or_mnemonic": "Polarita epitelu = frontend/backend: apikální pól je uživatelské rozhraní (mikroklky/řasinky), bazální pól je ukotvení a přísun dat difuzí."
+    },
+    {
+      "concept": "Specializované epitely a prostorové uspořádání",
+      "what_to_know": "Podle uspořádání rozlišujeme epitely plošné (nejčastější), trámčité (endokrinní žlázy – adenohypofýza, kůra nadledvin, Langerhansovy ostrůvky – a játra) a retikulární (brzlík). Resorpční epitel má mikroklky (tenké střevo, proximální tubulus nefronu). Smyslový epitel: primární buňky mají vlastní axon (čich), sekundární bez vlastního axonu předávají signál synapsí (chuť, sluch, vestibulární aparát). Zárodečný epitel zajišťuje spermatogenezi ve varleti, na vaječníku má po narození už jen krycí funkci. Pigmentový epitel tvoří pigmentovou vrstvu sítnice.",
+      "cs_hook_or_mnemonic": "Primární = Přímý kabel (vlastní axon, čich); Sekundární = Přes Synapsi (bez axonu, chuť a sluch)."
+    },
+    {
+      "concept": "Vazivo a chrupavka (výplňové pojivo)",
+      "what_to_know": "Vazivo tvoří buňky (fibrocyty, tukové bb.) a vlákna (kolagenní, elastická, retikulární): řídké (rosolovité, mezi orgány), tukové (mechanická a tepelná izolace, zásobárna), tuhé (kolagenní – šlachy, vazy, kloubní pouzdra) a lymfoidní (retikulární síť s lymfocyty – mízní uzliny). Chrupavka (chondrocyty, chondroblasty) se dělí na hyalinní (kloubní povrchy, žebra, nos, průdušnice), elastickou (ušní boltec, epiglottis, sluchová trubice) a vazivovou (meziobratlové ploténky, stydká spona, menisky). Kloubní a vazivová chrupavka nemají perichondrium.",
+      "cs_hook_or_mnemonic": "Chrupavky HEV: Hyalinní = Hlavice kloubů a dýchací trubice, Elastická = Ear + Epiglottis, Vazivová = Vydrží tlak (ploténky, menisky, spona)."
+    },
+    {
+      "concept": "Kostní a zubní tkáň (opěrné pojivo)",
+      "what_to_know": "Kostní tkáň tvoří ze 60–70 % minerální složka (krystaly hydroxyapatitu = fosforečnan vápenatý) uložená v organické matrix s kolagenem I. Osteoblasty produkují nemineralizovaný osteoid a po obklopení matrix se mění v osteocyty v lakunách (komunikují výběžky v kanálcích). Základní jednotkou hutné kosti je osteon (Haversův systém – až 20 soustředných lamel kolem Haversova kanálku; příčné propojení zajišťují Volkmannovy kanálky). Zubní tkáň (konkrétně sklovina enamel) je nejtužší tkání těla (jen 2 % organických látek).",
+      "cs_hook_or_mnemonic": "Kost jako železobeton: kolagen I = ocelová armatura proti tahu, hydroxyapatit = beton zajišťující tvrdost v tlaku."
+    },
+    {
+      "concept": "Svalová tkáň: 3 typy a jejich ovládání",
+      "what_to_know": "Schopnost kontrakce zajišťují myofibrily z aktinu a myosinu. 1. Hladká svalovina: jednobuněčná, vřetenovité buňky s 1 centrálním jádrem, bez příčného pruhování, neovladatelná vůlí (trávicí trakt, cévy, močové cesty, děloha). 2. Příčně pruhovaná kosterní: mnohojaderná vlákna, volní inervace (kosterní svaly, jazyk, hltan). 3. Srdeční příčně pruhovaná: má příčné pruhování, ale vegetativní (mimovolní) inervaci, nachází se pouze v myokardu.",
+      "cs_hook_or_mnemonic": "Matice pruhování × řízení: kosterní = pruhy + manuál; srdeční = pruhy + autopilot; hladká = bez pruhů + autopilot."
+    },
+    {
+      "concept": "Nervová tkáň a odběr histologických vzorků",
+      "what_to_know": "Nervovou tkáň tvoří neurony (příjem, zpracování a vedení vzruchů; vstup = dendrity + tělo s Nisslovou substancí; výstup = axon, myelinová pochva Schwannových buněk s Ranvierovými zářezy, presynaptická zakončení) a neuroglie (podpůrné buňky – ochrana a výživa neuronů). Odběr vzorků: biopsie (z živého – excize, punkce, aspirace tenkou jehlou FNA, trepanobiopsie, kyretáž, exfoliativní cytologie = stěr) × nekropsie (ze zemřelého); fixace a barvení brání rozkladu a vzniku artefaktů.",
+      "cs_hook_or_mnemonic": "Neuron = síťový uzel: dendrity jsou vstupní porty, tělo CPU, myelinizovaný axon s Ranvierovými zářezy je stíněný kabel se zesilovači a neuroglie jsou servisní infrastruktura."
+    }
+  ],
+  "vs_pairs": [
+    {
+      "left_term": "Meióza I (heterotypické, redukční dělení)",
+      "left_desc": "V profázi I vznikají tetrády a probíhá crossing-over; v anafázi I putují k pólům celé dvouchromatidové homologické chromozomy.",
+      "right_term": "Meióza II (homeotypické, ekvační dělení)",
+      "right_desc": "Průběh obdobný mitóze bez replikace DNA; v anafázi II se dělí centromery a k pólům jdou sesterské chromatidy (jednochromatidové chromozomy).",
+      "key_difference": "Redukce počtu chromozomů (2n → n) nastává už v anafázi I oddělením celých homologů; anafáze II rozděluje centromery a dává finální 4 haploidní buňky."
+    },
+    {
+      "left_term": "Apoptóza",
+      "left_desc": "Programovaná fyziologická smrt (kaspázová kaskáda) → rozpad na apoptotická tělíska, která fagocytují makrofágy.",
+      "right_term": "Nekróza",
+      "right_desc": "Patologický rozpad po narušení membrány → otok (edém) buňky a organel, únik enzymů do okolí a řetězová destrukce.",
+      "key_difference": "Apoptóza je čistá řízená likvidace bez poškození okolí, kdežto nekróza uvolňuje enzymy a vyvolává rozsáhlé poškození tkáně a zánět."
+    },
+    {
+      "left_term": "Totipotentní kmenové buňky",
+      "left_desc": "Zygota a buňky jejích prvních dělení – mohou vytvořit všechny buněčné typy embrya i extraembryonální tkáně (celý organismus).",
+      "right_term": "Pluripotentní kmenové buňky",
+      "right_desc": "Embryonální a indukované pluripotentní buňky (přeprogramované somatické) – tvoří všechny 3 zárodečné listy, ne však celý organismus samostatně.",
+      "key_difference": "Totipotentní zvládnou i extraembryonální tkáně (celý jedinec); dále v hierarchii klesá potenciál k multipotentním (kostní dřeň → krevní bb.) a progenitorům."
+    },
+    {
+      "left_term": "Epitelová tkáň",
+      "left_desc": "Těsně na sebe naléhající buňky spojené do ploch s minimem mezibuněčné hmoty; kryje povrchy a vystýlá dutiny.",
+      "right_term": "Pojivová tkáň",
+      "right_desc": "Buňky obklopené velkým množstvím mezibuněčné hmoty (vlákna + základní hmota); mechanická opora, výplň, zásoby a obrana.",
+      "key_difference": "U epitelů je mezibuněčné hmoty minimum, zatímco u pojiv tvoří velký podíl a přímo určuje fyzikální vlastnosti tkáně."
+    },
+    {
+      "left_term": "Exokrinní žlázy",
+      "left_desc": "Mají vývod na povrch těla (exkreční – pot) nebo do orgánových dutin (sekreční – žaludeční šťáva); tvar tubulózní, acinózní či smíšený.",
+      "right_term": "Endokrinní (inkreční) žlázy",
+      "right_desc": "Nemají vývod; uvolňují hormony do intersticia, odkud přecházejí přímo do krevního oběhu (např. štítná žláza).",
+      "key_difference": "Hlavním rozdílem je přítomnost vývodu a směr odvodu produktu (vývodem na povrch/do dutiny × bez vývodu do krve)."
+    },
+    {
+      "left_term": "Hutná kostní tkáň (substantia compacta)",
+      "left_desc": "Na povrchu kosti; soustředné lamely tvoří válcovité osteony (Haversovy systémy) kolem centrálních kanálků.",
+      "right_term": "Houbovitá kostní tkáň (substantia spongiosa)",
+      "right_desc": "Uvnitř kosti; prostorová síť kostních trámců (např. v hlavici femuru), které se přestavují podle směru mechanické zátěže.",
+      "key_difference": "Kompakta leží povrchově a má osteony, spongióza je uvnitř a tvoří zátěži přizpůsobenou trámčinu."
+    }
+  ],
+  "must_know_numbers": [
+    {
+      "metric": "Podíl interfáze na buněčném cyklu",
+      "value": "90–95 %",
+      "context": "Drtivou většinu života buňky tvoří přípravné fáze (G1, S, G2), nikoli samotná mitóza."
+    },
+    {
+      "metric": "Počet a ploidie dceřiných buněk (mitóza × meióza)",
+      "value": "2 (2n) × 4 (n)",
+      "context": "Mitóza dá 2 diploidní buňky; meióza 4 haploidní (u ženy 1 funkční oocyt + pólová tělíska)."
+    },
+    {
+      "metric": "Minerální složka kostní tkáně",
+      "value": "60–70 % hmotnosti",
+      "context": "Především krystaly hydroxyapatitu (fosforečnan vápenatý) v matrix s kolagenem I."
+    },
+    {
+      "metric": "Počet lamel v jednom osteonu",
+      "value": "až 20 lamel",
+      "context": "Soustředně uspořádaných kolem centrálního Haversova kanálku v hutné kosti."
+    },
+    {
+      "metric": "Podíl organických látek v zubní tkáni",
+      "value": "pouze 2 %",
+      "context": "Díky extrémní mineralizaci je zubní tkáň nejtužší opěrnou tkání v lidském těle."
+    },
+    {
+      "metric": "Frekvence dělení hepatocytů",
+      "value": "cca 2× ročně",
+      "context": "Ukázka dlouhé generační doby a návratu z dočasného G0 stavu při vhodném podnětu."
+    }
+  ],
+  "traps": [
+    "V S-fázi se zdvojnásobí množství DNA, ale NE počet chromozomů – každý chromozom jen získá druhou sesterskou chromatidu.",
+    "V anafázi I meiózy se centromery NErozdělují: k pólům putují celé dvouchromatidové chromozomy (redukce 2n → n). Sesterské chromatidy se oddělují až v anafázi II (a v mitóze).",
+    "Pozor na slajd o chrupavce: kloubní chrupavka nemá perichondrium a NENÍ kryta synoviální membránou – je v přímém kontaktu se synoviální tekutinou.",
+    "Srdeční svalovina je příčně pruhovaná, ale NENÍ ovládána vůlí (má vegetativní inervaci) – nenech se nachytat rovnicí „příčně pruhovaná = vždy volní“.",
+    "Respirační epitel plicních alveolů NEobsahuje řasinky ani pohárkové buňky – je extrémně tenký pro difuzi plynů; řasinkový epitel patří do dýchacích cest."
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "question": "Které tvrzení přesně vystihuje rozdíl mezi mitózou a meiózou u člověka?",
+      "options": {
+        "A": "Mitóza probíhá v pohlavních buňkách a vede ke vzniku dvou haploidních buněk, zatímco meióza probíhá v somatických buňkách.",
+        "B": "Mitóza je nepřímé dělení somatických buněk za vzniku dvou geneticky shodných diploidních buněk, zatímco meióza je redukční dělení zárodečných buněk vedoucí ke vzniku haploidních gamet.",
+        "C": "Při mitóze se počet chromozomů snižuje na polovinu, zatímco při meióze zůstává počet chromozomů zachován díky crossing-overu.",
+        "D": "Mitóza vytváří čtyři diploidní buňky a meióza dvě haploidní buňky, které se dále vyvíjejí bez oplodnění."
+      },
+      "correct": "B",
+      "explanation": "Mitóza zachovává diploidní sadu (2n → 2× 2n) u somatických buněk, kdežto meióza redukuje počet chromozomů na polovinu (2n → n) při vzniku gamet. Možnosti A, C a D prohazují typy buněk, ploidii nebo počty vzniklých buněk.",
+      "is_warning_topic": true
+    },
+    {
+      "id": 2,
+      "question": "Ve které fázi buněčného dělení vznikají chromatidové tetrády (bivalenty) a dochází k překřižování (chiazmatům) a výměně úseků nesesterských chromatid (crossing-over)?",
+      "options": {
+        "A": "V profázi mitózy",
+        "B": "V metafázi I meiózy",
+        "C": "V profázi I meiózy",
+        "D": "V profázi II meiózy"
+      },
+      "correct": "C",
+      "explanation": "Párování homologických chromozomů do tetrád a crossing-over (zdroj genetické pestrosti) probíhají v profázi I meiózy. V mitóze ani v meióze II se homologické chromozomy do tetrád nepřikládají a v metafázi I se již hotové tetrády jen řadí do ekvatoriální roviny.",
+      "is_warning_topic": true
+    },
+    {
+      "id": 3,
+      "question": "Čím se zásadně liší anafáze I od anafáze II při meióze?",
+      "options": {
+        "A": "V anafázi I putují k opačným pólům celé dvouchromatidové homologické chromozomy (nastává redukce), kdežto v anafázi II se dělí centromery a rozcházejí se sesterské chromatidy.",
+        "B": "V anafázi I se dělí centromery a rozcházejí se sesterské chromatidy, kdežto v anafázi II putují k pólům celé tetrády.",
+        "C": "V anafázi I probíhá semikonzervativní replikace DNA, kdežto v anafázi II dochází ke crossing-overu mezi homologickými chromozomy.",
+        "D": "V anafázi I vznikají čtyři haploidní spermie, kdežto v anafázi II se obnovuje diploidní počet chromozomů."
+      },
+      "correct": "A",
+      "explanation": "Klíčem redukčního (I.) dělení je rozchod celých dvouchromatidových chromozomů v anafázi I; až ekvační (II.) dělení rozděluje centromery a odděluje sesterské chromatidy. Možnost B oba mechanismy přesně prohazuje.",
+      "is_warning_topic": true
+    },
+    {
+      "id": 4,
+      "question": "Co platí pro S-fázi (syntetickou fázi) interfáze buněčného cyklu?",
+      "options": {
+        "A": "Dorůstají v ní všechny buněčné organely kromě DNA a buňka v ní rozhoduje o přechodu do klidového stavu G0.",
+        "B": "Zdvojnásobí se v ní množství DNA i počet chromozomů v jádře buňky na dvojnásobek (4n).",
+        "C": "Dochází v ní ke kondenzaci chromozomů, rozpadu jaderného obalu a tvorbě dělicího vřeténka.",
+        "D": "Probíhá v ní replikace DNA, při níž se množství DNA zdvojnásobí, ale počet chromozomů se nemění (každý se skládá ze dvou sesterských chromatid)."
+      },
+      "correct": "D",
+      "explanation": "V S-fázi se zdvojnásobí množství DNA, avšak počet chromozomů zůstává stejný (stanou se dvouchromatidovými). Možnost B je klasický chyták zaměňující množství DNA za počet chromozomů, A popisuje G1 fázi a C profázi.",
+      "is_warning_topic": false
+    },
+    {
+      "id": 5,
+      "question": "Které z následujících tvrzení o buněčném cyklu, klidové fázi G0 a kontrolních bodech (checkpoints) NEPLATÍ?",
+      "options": {
+        "A": "V rámci jednoho buněčného cyklu může buňka při potřebě rychlé regenerace zopakovat tutéž fázi dvakrát po sobě.",
+        "B": "Interfáze tvoří přibližně 90–95 % celkového trvání buněčného cyklu.",
+        "C": "Hepatocyty mohou dočasně setrvávat v G0 a při vhodném podnětu se vrátit do buněčného cyklu, zatímco většina neuronů a kardiomyocytů zůstává v trvalém postmitotickém stavu.",
+        "D": "Buňka nemůže vstoupit do anafáze, dokud nejsou všechny chromozomy řádně sestaveny a připojeny k mitotickému vřeténku."
+      },
+      "correct": "A",
+      "explanation": "Jedním ze základních pravidel kontrolních bodů je, že tutéž fázi nelze v rámci téhož buněčného cyklu opakovat dvakrát. Všechna ostatní tvrzení o interfázi, G0 stavu a anafázovém checkpointu přesně platí.",
+      "is_warning_topic": false
+    },
+    {
+      "id": 6,
+      "question": "Která kombinace enzymů a jejich funkcí při semikonzervativní replikaci DNA je uvedena SPRÁVNĚ?",
+      "options": {
+        "A": "Helikáza spojuje Okazakiho fragmenty; DNA ligáza rozpojuje vodíkové vazby mezi bázemi v replikační vidlici.",
+        "B": "DNA polymeráza vytváří krátký RNA primer; primáza připojuje nukleotidy na vedoucí vlákno.",
+        "C": "Helikáza rozpojuje vodíkové vazby v replikační vidlici; primáza vytváří RNA primer; DNA ligáza spojuje Okazakiho fragmenty na opožďujícím vlákně.",
+        "D": "DNA polymeráza páruje adenin s cytosinem (A–C) a guanin s thyminem (G–T) plynule na obou vláknech současně."
+      },
+      "correct": "C",
+      "explanation": "Helikáza rozplétá šroubovici, primáza připraví startovací RNA primer, DNA polymeráza syntetizuje vlákna dle párování A–T a G–C a DNA ligáza spojí Okazakiho fragmenty. Možnosti A a B enzymy prohazují, D má chybnou komplementaritu i směr syntézy.",
+      "is_warning_topic": false
+    },
+    {
+      "id": 7,
+      "question": "Ve které fázi mitózy se chromozomy seskupují v centrální (ekvatoriální) rovině buňky a mikrotubuly dělicího vřeténka se pomocí kinetochorů uchycují na jejich centromery?",
+      "options": {
+        "A": "V profázi",
+        "B": "V metafázi",
+        "C": "V anafázi",
+        "D": "V telofázi"
+      },
+      "correct": "B",
+      "explanation": "Typickým znakem metafáze je vyrovnání dvouchromatidových chromozomů v ekvatoriální rovině a oboustranné napojení vřeténka přes kinetochory na centromery. V profázi vřeténko teprve vzniká a v anafázi se chromatidy již roztrhávají k pólům.",
+      "is_warning_topic": false
+    },
+    {
+      "id": 8,
+      "question": "Jaký je konečný výsledek meiotického dělení zárodečné buňky u muže a u ženy?",
+      "options": {
+        "A": "U muže vznikají dvě haploidní spermie, u ženy čtyři funkční haploidní oocyty.",
+        "B": "U muže i u ženy vznikají z jedné mateřské buňky čtyři funkční diploidní gamety.",
+        "C": "U muže vznikají čtyři diploidní spermatidy, u ženy jedna diploidní zygota a dvě pólová tělíska.",
+        "D": "U muže vznikají čtyři haploidní spermie, u ženy jeden funkční haploidní oocyt a pólová tělíska."
+      },
+      "correct": "D",
+      "explanation": "Z jedné diploidní buňky vznikají meiózou u muže 4 haploidní spermie, zatímco u ženy zůstává cytoplazma v 1 funkčním haploidním oocytu a zbytek tvoří pólová tělíska. Diploidní zygota vzniká až následným splynutím gamet při oplození (chyták v C).",
+      "is_warning_topic": true
+    },
+    {
+      "id": 9,
+      "question": "Který z následujících znaků je typický pro nekrózu (na rozdíl od apoptózy)?",
+      "options": {
+        "A": "Aktivace enzymatické kaskády kaspáz s rozpadem buňky na apoptotická tělíska bez poškození okolí",
+        "B": "Narušení integrity cytoplazmatické membrány, otok (edém) buňky i organel, únik enzymů do okolí a následný zánět tkáně",
+        "C": "Programovaný fyziologický zánik buňky spouštěný cíleně zevnitř při neopravitelném poškození DNA",
+        "D": "Šetrné odstranění zbytků odumřelé buňky makrofágy bez vyvolání zánětlivé reakce v okolí"
+      },
+      "correct": "B",
+      "explanation": "Nekróza vzniká při narušení membrány a vnitřní rovnováhy: buňka i organely otékají, rozpadají se a uvolněné enzymy spouštějí řetězové poškození okolí a zánět. Možnosti A, C a D popisují apoptózu.",
+      "is_warning_topic": false
+    },
+    {
+      "id": 10,
+      "question": "Jaký je zásadní rozdíl mezi totipotentními a pluripotentními kmenovými buňkami u člověka?",
+      "options": {
+        "A": "Totipotentní buňky (zygota a buňky z jejích prvních dělení) mohou vytvořit celý organismus včetně extraembryonálních tkání, zatímco pluripotentní buňky vytvoří buněčné typy všech tří zárodečných listů, nikoli však samostatně celý organismus.",
+        "B": "Totipotentní buňky se v dospělosti nacházejí v kostní dřeni a tvoří krevní elementy, zatímco pluripotentní buňky existují výhradně jako zygota.",
+        "C": "Pluripotentní buňky mohou produkovat pouze příbuzné buňky jedné linie, zatímco totipotentní buňky jsou uměle přeprogramované somatické buňky.",
+        "D": "Totipotentní buňky jsou částečně diferencované progenitory s omezenou sebeobnovou, zatímco pluripotentní buňky vytvářejí i všechny extraembryonální tkáně."
+      },
+      "correct": "A",
+      "explanation": "Pouze totipotentní buňky (zygota a první dělení) dají vznik celému organismu včetně extraembryonálních tkání; pluripotentní (embryonální a indukované přeprogramované somatické buňky) pokryjí všechny 3 zárodečné listy. Krvetvorné kmenové buňky kostní dřeně v B a C jsou multipotentní.",
+      "is_warning_topic": false
+    },
+    {
+      "id": 11,
+      "question": "Které tvrzení správně popisuje rozdíl mezi respiračním epitelem plicních alveolů a řasinkovým epitelem dýchacích cest?",
+      "options": {
+        "A": "Respirační epitel tvoří vysoké cylindrické buňky s řasinkami pro čištění vzduchu, zatímco dýchací cesty vystýlají ploché pneumocyty pro výměnu plynů.",
+        "B": "Oba epitely jsou tvořeny vícevrstevným rohovatějícím dlaždicovým epitelem a liší se pouze přítomností surfaktantu v průdušnici.",
+        "C": "Respirační epitel alveolů tvoří velmi ploché pneumocyty I. typu (výměna plynů) a kubické pneumocyty II. typu (tvorba surfaktantu), zatímco řasinkový epitel dýchacích cest s pohárkovými buňkami zajišťuje tvorbu hlenu a mukociliární transport směrem k hltanu.",
+        "D": "Pneumocyty I. typu produkují hlen zachycující prachové částice, zatímco pneumocyty II. typu posouvají hlen pomocí řasinek směrem do plicních sklípků."
+      },
+      "correct": "C",
+      "explanation": "V alveolech musí být bariéra extrémně tenká (ploché pneumocyty I. typu + endotel kapilár), zatímco v dýchacích cestách probíhá čištění mukociliárním transportem k hltanu. Možnosti A a D funkce obou epitelů a typů pneumocytů prohazují.",
+      "is_warning_topic": true
+    },
+    {
+      "id": 12,
+      "question": "Které z následujících tvrzení o epitelové tkáni NEPLATÍ?",
+      "options": {
+        "A": "Epitelové buňky těsně naléhají na sebe a mají jen minimum mezibuněčné hmoty.",
+        "B": "Epitely vykazují polaritu – jejich apikální pól je funkční, zatímco bazální pól zajišťuje upevnění, regeneraci a předávání látek.",
+        "C": "Epitelové buňky spočívají na bazální lamině, která společně s retikulární laminou přilehlého vaziva tvoří bazální membránu.",
+        "D": "Epitely mají bohaté vlastní cévní zásobení kapilárami přímo mezi epitelovými buňkami, díky čemuž výborně regenerují."
+      },
+      "correct": "D",
+      "explanation": "Epitely nemají vlastní cévní zásobení (jedinou výjimkou je stria vascularis vnitřního ucha) a vyživují se difuzí z hlubších struktur. Dobrá regenerace je zajištěna dělením z germinativní vrstvy při bazální membráně.",
+      "is_warning_topic": false
+    },
+    {
+      "id": 13,
+      "question": "Která dvojice typu krycího epitelu a jeho typického výskytu v lidském těle je přiřazena SPRÁVNĚ?",
+      "options": {
+        "A": "Přechodný epitel – zevní kůže dlaní a chodidel",
+        "B": "Přechodný epitel – ledvinová pánvička, močovod a močový měchýř",
+        "C": "Vícevrstevný rohovatějící dlaždicový epitel – dutina ústní, jícen a pochva",
+        "D": "Jednovrstevný dlaždicový epitel – sliznice nosu, průdušnice a velkých průdušek"
+      },
+      "correct": "B",
+      "explanation": "Přechodný epitel (urotel) je typický pro vývodné močové cesty (ledvinová pánvička, močovod, močový měchýř). Zevní kůži kryje vícevrstevný dlaždicový rohovatějící epitel, jícen a ústa jeho nerohovatějící varianta (chyták v C) a průdušnici cylindrický epitel s řasinkami.",
+      "is_warning_topic": false
+    },
+    {
+      "id": 14,
+      "question": "Jaký je hlavní rozdíl mezi exokrinními a endokrinními (inkrečními) žlázami?",
+      "options": {
+        "A": "Exokrinní žlázy jsou tvořeny výhradně tuhým vazivem, zatímco endokrinní žlázy vznikají z nervové tkáně.",
+        "B": "Exokrinní žlázy vylučují hormony bez vývodu do krve, zatímco endokrinní žlázy odvádějí sekret vývodem na povrch těla.",
+        "C": "Exokrinní žlázy odvádějí produkt vývodem na povrch těla nebo do dutiny (např. potní či žaludeční žlázy), zatímco endokrinní žlázy nemají vývod a uvolňují hormony přes intersticium do krevního oběhu (např. štítná žláza).",
+        "D": "Exokrinní žlázy vždy tvoří trámčitý epitel, zatímco všechny endokrinní žlázy jsou jednoduché stočené tubulózní žlázy."
+      },
+      "correct": "C",
+      "explanation": "Exokrinní a endokrinní žlázy se liší především přítomností vývodu a směrem odvodu produktu (vývodem ven/do dutiny × bez vývodu do krevního oběhu). Možnost B pojmy obrací a D prohazuje trámčitý epitel (typický pro endokrinní žlázy) s tvarem potní žlázy.",
+      "is_warning_topic": false
+    },
+    {
+      "id": 15,
+      "question": "Které tvrzení o specializovaných epitelech je SPRÁVNÉ?",
+      "options": {
+        "A": "Resorpční epitel má na apikální straně mikroklky ke zvětšení povrchu a je typický pro tenké střevo a proximální tubulus nefronu.",
+        "B": "Sekundární smyslové buňky (např. chuťové a vláskové buňky) mají vlastní dlouhý axon, zatímco primární smyslové buňky (čichové) axon nemají.",
+        "C": "Zárodečný epitel na povrchu vaječníku zajišťuje tvorbu nových vajíček po celý život ženy.",
+        "D": "Pigmentový epitel vystýlá semenotvorné kanálky varlete a chrání spermie před zářením."
+      },
+      "correct": "A",
+      "explanation": "Resorpční epitel využívá mikroklky pro maximální plochu vstřebávání ve střevě i v proximálním tubulu nefronu. Možnost B prohazuje primární a sekundární smyslové buňky, vaječníkový epitel má po narození už jen krycí funkci (C) a pigmentový epitel patří do sítnice (D).",
+      "is_warning_topic": false
+    },
+    {
+      "id": 16,
+      "question": "Které z následujících tvrzení o klasifikaci tkání a pojivech NEPLATÍ?",
+      "options": {
+        "A": "Základní typy tkání jsou epitelová, pojivová a podpůrná, svalová a nervová; k pojivovým se řadí i tekutá (trofická) tkáň – krev, míza a tkáňový mok.",
+        "B": "Pojivové tkáně obsahují velké množství mezibuněčné hmoty, která zásadně určuje jejich mechanické a funkční vlastnosti.",
+        "C": "V dospělém organismu k pravé pojivové tkáni patří vazivová tkáň, chrupavka a kostní tkáň.",
+        "D": "Celá kost jako anatomický útvar se klasifikuje pouze jako jednoduchá pojivová tkáň, nikoli jako orgán."
+      },
+      "correct": "D",
+      "explanation": "Slajdy výslovně upozorňují na rozdíl: kostní tkáň je pravé pojivo, ale celá kost je orgán (tvořený více tkáněmi – kostní tkání, okosticí, chrupavkou, cévami, kostní dření). Ostatní tvrzení přesně odpovídají rozdělení tkání.",
+      "is_warning_topic": true
+    },
+    {
+      "id": 17,
+      "question": "Které z následujících struktur jsou tvořeny převážně vazivovou chrupavkou?",
+      "options": {
+        "A": "Ušní boltec, hrtanová příklopka (epiglottis) a sluchová trubice",
+        "B": "Meziobratlové ploténky, stydká spona a kloubní menisky",
+        "C": "Kloubní povrchy, žeberní chrupavky, nos a průdušnice",
+        "D": "Šlachy, vazy a kloubní pouzdra"
+      },
+      "correct": "B",
+      "explanation": "Vazivová chrupavka odolává vysokému tlaku i tahu v meziobratlových ploténkách, stydké sponě a meniscích. Možnost A vyjmenovává elastickou chrupavku, C hyalinní chrupavku a D tuhé kolagenní vazivo.",
+      "is_warning_topic": false
+    },
+    {
+      "id": 18,
+      "question": "Co platí pro výživu a povrchové krytí chrupavky?",
+      "options": {
+        "A": "Chrupavka je bohatě prokrvená i inervovaná a všechny její typy včetně kloubní chrupavky kryje perichondrium.",
+        "B": "Chrupavka nemá cévy, ale má bohatou inervaci; kloubní chrupavku na povrchu kryje synoviální membrána.",
+        "C": "Chrupavka je bezcévná i bez inervace a živiny získává difuzí; kloubní a vazivová chrupavka nemají perichondrium a kloubní chrupavka je v přímém kontaktu se synoviální tekutinou.",
+        "D": "Chrupavka je tvořena výhradně mineralizovanou mezibuněčnou hmotou a vyživují ji Haversovy kanálky."
+      },
+      "correct": "C",
+      "explanation": "Chrupavka nemá cévy ani nervy (živiny dostává difuzí) a kloubní ani vazivová chrupavka nemají perichondrium; povrch kloubní chrupavky není kryt synoviální membránou, nýbrž omýván synoviální tekutinou. Haversovy kanálky (D) patří do hutné kosti.",
+      "is_warning_topic": false
+    },
+    {
+      "id": 19,
+      "question": "Které tvrzení o složení a mikroskopické stavbě kostní tkáně je SPRÁVNÉ?",
+      "options": {
+        "A": "Minerální složka (60–70 % hmotnosti) je tvořena krystaly hydroxyapatitu v organické matrix bohaté na kolagen I; osteoblasty tvoří nemineralizovaný osteoid a po obklopení matrix se mění v osteocyty v lakunách.",
+        "B": "Minerální složka tvoří pouze 2 % hmotnosti kosti a hlavní stavební jednotkou houbovité kostní tkáně (substantia spongiosa) je válcovitý osteon.",
+        "C": "Hutná kostní tkáň (substantia compacta) se nachází výhradně uvnitř kosti a tvoří trámčinu orientovanou podle směru zátěže.",
+        "D": "Osteocyty produkují nemineralizovaný kolagen IV a jsou uloženy výhradně uvnitř Haversova kanálku."
+      },
+      "correct": "A",
+      "explanation": "Kostní matrix má 60–70 % hydroxyapatitu (fosforečnanu vápenatého) a kolagen I; osteoblasty tvoří osteoid a dozrávají v osteocyty v lakunách. Hodnota 2 % v B patří organické složce zubní tkáně, a B i C prohazují lokalizaci a stavbu kompakty se spongiózou.",
+      "is_warning_topic": true
+    },
+    {
+      "id": 20,
+      "question": "Která charakteristika přesně rozlišuje tři typy svalové tkáně?",
+      "options": {
+        "A": "Hladká svalovina se skládá z mnohojaderných příčně pruhovaných vláken a je ovládána vůlí.",
+        "B": "Srdeční svalovina nemá příčné pruhování, protože podléhá vegetativní (mimovolní) inervaci.",
+        "C": "Kosterní svalovina je tvořena vřetenovitými buňkami s jedním centrálním jádrem a vystýlá stěny cév a dělohy.",
+        "D": "Kosterní i srdeční svalovina jsou příčně pruhované (kosterní má volní, srdeční vegetativní inervaci), zatímco hladká svalovina nemá příčné pruhování, tvoří ji vřetenovité buňky s jedním centrálním jádrem a není ovládána vůlí."
+      },
+      "correct": "D",
+      "explanation": "Hladká svalovina je jednobuněčná, nepruhovaná a mimovolní; kosterní je mnohojaderná, příčně pruhovaná a volní; srdeční kombinuje příčné pruhování s vegetativní inervací. Možnost B je častý chyták spojující mimovolní řízení pouze s absencí pruhování.",
+      "is_warning_topic": false
+    },
+    {
+      "id": 21,
+      "question": "Které tvrzení o buňkách a stavbě nervové tkáně je SPRÁVNÉ?",
+      "options": {
+        "A": "Neuroglie jsou hlavní vzrušivé buňky nervové tkáně, které přijímají a vedou nervové vzruchy pomocí axonů.",
+        "B": "Neurony přijímají, zpracovávají a vysílají vzruchy (vstupní část tvoří dendrity a tělo s Nisslovou substancí, výstupní část axon s myelinovou pochvou a Ranvierovými zářezy), zatímco neuroglie jsou podpůrné buňky zajišťující jejich ochranu a výživu.",
+        "C": "Dendrity tvoří výstupní část neuronu zakončenou presynaptickými knoflíky a jsou obaleny Schwannovými buňkami.",
+        "D": "Schwannovy buňky a Ranvierovy zářezy jsou typické výhradně pro svalová vlákna kosterní svaloviny."
+      },
+      "correct": "B",
+      "explanation": "V nervové tkáni jsou nositeli přenosu informací neurony (vstup: dendrity + tělo; výstup: myelinizovaný axon), zatímco neuroglie plní podpůrnou, ochrannou a výživnou roli. Možnost A prohazuje neurony a neuroglie, C zaměňuje vstupní dendrity za výstupní axon.",
+      "is_warning_topic": false
+    },
+    {
+      "id": 22,
+      "question": "Která z následujících tkání či buněčných populací NEPATŘÍ mezi nejvíce radiosenzitivní vůči účinkům ionizujícího záření?",
+      "options": {
+        "A": "Krvetvorné buňky kostní dřeně",
+        "B": "Buňky vyvíjejícího se embrya (zárodku) a epitel tenkého střeva",
+        "C": "Terminálně diferencované, trvale se nedělící buňky (např. většina dospělých neuronů)",
+        "D": "Zárodečné (germinativní) epitely s vysokou proliferační aktivitou"
+      },
+      "correct": "C",
+      "explanation": "Radiosenzitivita je nejvyšší u málo diferencovaných a rychle se dělících buněk (embryo, krvetvorba, střevní a zárodečné epitely). Terminálně diferencované buňky v trvalém postmitotickém stavu (většina neuronů) se nedělí, a proto jsou vůči záření výrazně odolnější.",
+      "is_warning_topic": false
+    }
+  ]
+}

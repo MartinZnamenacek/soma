@@ -1,0 +1,439 @@
+{
+  "deck_id": "10",
+  "title": "Trávicí soustava",
+  "exam_alerts": [
+    {
+      "topic": "Tvorba žluči v játrech vs. úloha žlučníku",
+      "detail": "Žluč se tvoří nepřetržitě v játrech (hepatocytech), nikoli ve žlučníku – ten ji pouze skladuje a zahušťuje vstřebáváním vody a elektrolytů. Žluč neobsahuje trávicí enzymy a neaktivuje pankreatickou lipázu, ale její žlučové kyseliny emulgují tuky a tvoří micely pro vstřebávání lipidů a vitaminů A, D, E a K."
+    },
+    {
+      "topic": "Cholesterol, žlučové kyseliny a žlučové kameny",
+      "detail": "Játra přeměňují přebytečný cholesterol na žlučové kyseliny a část jej vylučují přímo do žluči. Při nadbytku cholesterolu ve žluči se může srážet a vytvářet žlučové kameny (cholelitiázu)."
+    },
+    {
+      "topic": "Dvojí funkce slinivky břišní (pancreas)",
+      "detail": "Zevně sekreční (exokrinní) část tvoří pankreatickou šťávu (hydrogenuhličitan + amyláza, lipáza, zymogeny proteáz jako trypsinogen) odváděnou vývodem do dvanáctníku. Vnitřně sekreční (endokrinní) Langerhansovy ostrůvky uvolňují do krve inzulin (β-buňky ↓ glykémii), glukagon (α-buňky ↑ glykémii) a somatostatin (δ-buňky tlumí oba)."
+    },
+    {
+      "topic": "Tři oddíly tenkého střeva a Vaterská papila",
+      "detail": "Tenké střevo se ve směru průchodu dělí na dvanáctník (duodenum), lačník (jejunum) a kyčelník (ileum) a je hlavním místem trávení a vstřebávání živin díky klkům a mikroklkům. Do duodena ústí na Vaterské (dvanáctníkové) papile s Oddiho svěračem žlučovod i hlavní vývod slinivky."
+    },
+    {
+      "topic": "Hlavní metabolické funkce jater",
+      "detail": "Základní funkcí jater je udržení homeostázy: regulují glykémii (glykogen i glukoneogeneze), tvoří i rozkládají většinu plazmatických bílkovin a koagulačních faktorů, mění toxický amoniak z aminokyselin na močovinu a detoxikují alkohol i léčiva."
+    }
+  ],
+  "core_facts": [
+    {
+      "concept": "Čtyři vrstvy stěny GIT a přechody svaloviny",
+      "what_to_know": "Stěnu trávicí trubice tvoří zevnitř ven: 1. sliznice (mucosa), 2. podslizniční vazivo (submucosa), 3. svalovina (muscularis externa – vnitřní cirkulární, zevní podélná) a 4. seróza/adventicie. Jícen má v horní třetině příčně pruhovanou, ve střední smíšenou a v dolní hladkou svalovinu; konečník má vnitřní svěrač hladký (mimovolní) a zevní příčně pruhovaný (volní).",
+      "cs_hook_or_mnemonic": "Jako síťový stack se 4 vrstvami (M-S-M-S) – ruční user-space ovládání máš jen na vstupu (horní jícen) a výstupu (zevní řitní svěrač), zbytek jede v autonomním kernelu."
+    },
+    {
+      "concept": "Enzymatická kaskáda a aktivace zymogenů",
+      "what_to_know": "Slinná α-amyláza (ve slinách z ~99 % tvořených vodou) zahajuje štěpení škrobu v ústech. V žaludku HCl aktivuje pepsinogen na pepsin (štěpí bílkoviny na peptidy). V duodenu hydrogenuhličitan z pankreatu neutralizuje chymus, enteropeptidáza aktivuje trypsinogen na trypsin (jenž aktivuje další proteázy), lipáza pracuje s kolipázou a enzymy kartáčového lemu enterocytů dokončují štěpení na monomery.",
+      "cs_hook_or_mnemonic": "Zymogeny (pepsinogen, trypsinogen) jsou jako zamčené binárky – rozbalí se až v cílovém sandboxu (lumen žaludku/střeva), aby nesežraly samotnou žlázu."
+    },
+    {
+      "concept": "Žaludek: oddíly, šťáva, vnitřní faktor a 3 fáze řízení",
+      "what_to_know": "Oddíly žaludku jsou kardie (česlo), tělo (corpus) s klenbou (fornix) a pylorus (vrátník se svěračem). Žaludeční šťáva obsahuje HCl, pepsinogen, lipázu, ochranný hlen s hydrogenuhličitanem a vnitřní faktor nutný pro vstřebání vitaminu B₁₂ v terminálním ileu. Řízení má fázi cefalickou (smysly, vagus), žaludeční (roztažení, peptidy, gastrin) a střevní (duodenum sekreci následně tlumí).",
+      "cs_hook_or_mnemonic": "Řízení sekrece = feed-forward (cefalická fáze předehřeje cache) + pozitivní akcelerace (gastrin) + negative feedback throttling ze střeva."
+    },
+    {
+      "concept": "Dvojí cesta vstřebávání (resorpce) ve střevním klku",
+      "what_to_know": "Přes enterocyty klků (s mikroklky tvořícími kartáčový lem) vstupují monosacharidy, aminokyseliny, minerály, ve vodě rozpustné vitaminy i krátké/středně dlouhé mastné kyseliny do krevních kapilár a portální krví do jater. Dlouhořetězcové mastné kyseliny se v enterocytech balí do chylomikronů a odcházejí centrální mízní kapilárou klku.",
+      "cs_hook_or_mnemonic": "Malé hydrofilní pakety jdou přímo přes inspekční firewall jater (portální žíla), objemné tukové payloady (chylomikrony) jedou boční mízní sběrnicí."
+    },
+    {
+      "concept": "Portální oběh a protisměrný tok v jaterním lalůčku",
+      "what_to_know": "Do jaterní brány (porty) vstupuje vrátnicová žíla (vena portae – krev bohatá na živiny z nepárových orgánů břicha) a jaterní tepna (O₂); vystupují žlučovody. V jaterním lalůčku krev proudí sinusoidami z okraje (portální pole) ke středu (centrální žíla → dolní dutá žíla), zatímco žluč teče z hepatocytů opačně – k okraji do drobných žlučovodů.",
+      "cs_hook_or_mnemonic": "Krev teče do středu (Centrální žíla = „Central sink“), žluč utíká ven na okraj jako v protiproudém výměníku."
+    },
+    {
+      "concept": "Žlučové cesty, cholecystokinin (CCK) a bilirubin",
+      "what_to_know": "Pravý a levý jaterní žlučovod tvoří společný jaterní vývod, po připojení žlučníkového vývodu (ductus cysticus) vzniká žlučovod (ductus choledochus) ústící do duodena. Tuky a AMK v duodenu uvolní CCK → kontrakce žlučníku a relaxace Oddiho svěrače. Bilirubin (produkt rozpadu hemu) se konjuguje v hepatocytech, odchází žlučí a ve střevě ovlivňuje barvu stolice a moči; při cholestáze vzniká steatorea a deficit vitaminů A, D, E, K.",
+      "cs_hook_or_mnemonic": "Hepaticus (z jater) + Cysticus (z měchýře/cysty) = Choledochus (finální roura do duodena)."
+    },
+    {
+      "concept": "Hltan a koordinovaná ochrana dýchacích cest při polykání",
+      "what_to_know": "Hltan má 3 části: nosohltan (choany, Eustachovy trubice, nosní mandle), ústní část (patrové mandle) a hrtanovou část (společný úsek dýchací a polykací cesty). Polykání má ústní (volní), hltanovou (reflexní) a jícnovou (mimovolní peristaltickou) fázi. Ochranu dýchacích cest zajišťuje souhra zvednutí a posunu hrtanu dopředu, uzavření hlasivek i sklopení příklopky.",
+      "cs_hook_or_mnemonic": "Hltanová fáze používá redundantní hardwarový zámek (elevace hrtanu + uzávěr hlasivek + příklopka), nikoli jediný spínač."
+    },
+    {
+      "concept": "Tlusté střevo, mikrobiota a ochranná úloha omenta",
+      "what_to_know": "Oddíly tlustého střeva: slepé střevo (caecum s apendixem bohatým na mízní tkáň – odstup odpovídá McBurneyovu bodu), tračník (vzestupný, příčný, sestupný, esovitý) a konečník (rectum). Vstřebává zbývající vodu a elektrolyty; mikrobiota fermentuje vlákninu na krátkořetězcové MK (hlavně butyrát = zdroj energie pro kolonocyty). V břiše velká předstěra (velké omentum) opouzdřuje ložiska zánětu a brání šíření infekce.",
+      "cs_hook_or_mnemonic": "Tlusté střevo = výstupní kompresor, kde mikrobiota vyrábí lokální palivo (butyrát); velké omentum funguje jako břišní karanténní firewall."
+    }
+  ],
+  "vs_pairs": [
+    {
+      "left_term": "Anabolismus",
+      "left_desc": "Vytváření složitých látek z jednoduchých (např. syntéza bílkovin, škrobů/glykogenu); energii spotřebovává.",
+      "right_term": "Katabolismus",
+      "right_desc": "Štěpení složitých látek na jednoduché (např. bílkoviny → aminokyseliny); energii uvolňuje pro obnovné děje a teplo.",
+      "key_difference": "Spotřeba energie a stavba molekul vs. uvolnění energie a štěpení (oba děje probíhají v těle současně)."
+    },
+    {
+      "left_term": "Tenké střevo (stavba stěny)",
+      "left_desc": "Sliznice má kruhové řasy, střevní klky (villi) a mikroklky (kartáčový lem); podélná svalovina je souvislá.",
+      "right_term": "Tlusté střevo (stavba stěny)",
+      "right_desc": "Sliznice nemá klky, má hluboké krypty a mnoho pohárkových buněk (hlen); podélná svalovina je ve 3 pruzích (taeniae coli) tvořících haustra.",
+      "key_difference": "Přítomnost klků vs. jejich absence a přítomnost pruhů taeniae coli s výdutěmi haustra v tračníku."
+    },
+    {
+      "left_term": "Dočasný (mléčný) chrup",
+      "left_desc": "20 zubů (8 řezáků, 4 špičáky, 8 stoliček); prořezává cca od 6. měsíce do 2 let; značí se malými písmeny (i, c, m).",
+      "right_term": "Definitivní (stálý) chrup",
+      "right_desc": "32 zubů (8 řezáků, 4 špičáky, 8 třenových, 12 stoliček); prořezává mezi 6.–18. rokem (3. stoličky později); značí se velkými písmeny (I, C, P, M).",
+      "key_difference": "V mléčném chrupu zcela chybí třenové zuby (premoláry) a třetí stoličky."
+    },
+    {
+      "left_term": "Intraperitoneální orgány",
+      "left_desc": "Téměř celé kryté pobřišnicí (často na závěsu/mesenteriu): žaludek, játra, slezina, jejunum, ileum, příčný a esovitý tračník.",
+      "right_term": "Retroperitoneální orgány",
+      "right_desc": "Leží za pobřišnicí: primárně ledviny, nadledviny, močovody a velké cévy; sekundárně většina duodena, pankreas (kromě ocasu), vzestupný a sestupný tračník.",
+      "key_difference": "V GIT jsou duodenum, pankreas (mimo ocas) a svislé úseky tračníku sekundárně retroperitoneální, nikoli intraperitoneální."
+    },
+    {
+      "left_term": "Štěpení jaterního glykogenu",
+      "left_desc": "První odpověď jater při poklesu glykémie – rychlé uvolnění glukózy z uložených zásob glykogenu.",
+      "right_term": "Glukoneogeneze",
+      "right_desc": "Novotvorba glukózy v játrech po vyčerpání glykogenu z necukerných látek: laktátu (ze svalů/erytrocytů), glycerolu (z tuků) a některých AMK.",
+      "key_difference": "Čerpání hotové sacharidové zásoby vs. syntéza nové glukózy z laktátu, glycerolu a aminokyselin."
+    },
+    {
+      "left_term": "Segmentační pohyby",
+      "left_desc": "Místní zaškrcování střevní stěny, které tráveninu důkladně promíchává s trávicími šťávami.",
+      "right_term": "Peristaltické vlny",
+      "right_desc": "Postupné stahy hladké svaloviny aktivně posouvající obsah kupředu (při zvracení se obracejí).",
+      "key_difference": "Promíchávání obsahu na místě vs. jednosměrný posun (zrychlení vede k průjmu, zástava k ileu)."
+    }
+  ],
+  "must_know_numbers": [
+    {
+      "metric": "Délky hlavních úseků GIT",
+      "value": "jícen ~25 cm; tenké střevo 3–5 m; tlusté střevo ~1,5 m",
+      "context": "Tenké střevo je nejdelším oddílem trubice kvůli ploše pro trávení a vstřebávání."
+    },
+    {
+      "metric": "Počet zubů ve dvou generacích",
+      "value": "20 (mléčný) / 32 (definitivní)",
+      "context": "Mléčný chrup nemá 8 premolárů a 4 zuby moudrosti."
+    },
+    {
+      "metric": "Denní tvorba hlavních trávicích sekretů",
+      "value": "žluč 0,5–1 l; pankreatická šťáva 1–1,5 l; žaludeční šťáva 1,5–2 l",
+      "context": "Snadný žebříček za 24 hodin (kapacita žaludku dospělého je rovněž 1–2 l)."
+    },
+    {
+      "metric": "Doba setrvání a vstřebávání živin",
+      "value": "v žaludku: cukry 3–4 hod., tuky 5–7 hod.; tuky vstřebány až za 12 hod.",
+      "context": "Tuky nejvíce tlumí žaludeční stahy; tekutiny protékají a alkohol se vstřebává okamžitě."
+    },
+    {
+      "metric": "Játra: hmotnost a průtok krve",
+      "value": "1300–1700 g; průtok 1,5 l krve/min",
+      "context": "Největší žláza v těle; při vstřebávání protéká cévami tenkého střeva až 2 l krve/min."
+    },
+    {
+      "metric": "Slinivka břišní: rozměry a společné ústí",
+      "value": "12–15 cm; 60–100 g; společné ústí se žlučovodem u ~77 % lidí",
+      "context": "Hlavní vývod (ductus pancreaticus) ústí na Vaterské papile v duodenu."
+    }
+  ],
+  "traps": [
+    "Žluč nevzniká ve žlučníku a neobsahuje trávicí enzymy ani neaktivuje pankreatickou lipázu – vzniká v hepatocytech jater a emulguje tuky.",
+    "Prohození α- a β-buněk pankreatu: β-buňky tvoří inzulin (glykémii snižuje), α-buňky glukagon (glykémii zvyšuje) a δ-buňky somatostatin (tlumí oba).",
+    "Opačný směr toků v jaterním lalůčku: krev proudí z okraje ke středu (centrální žíla), kdežto žluč proudí od hepatocytů směrem k okraji (do žlučovodů).",
+    "Dlouhořetězcové mastné kyseliny nejdou do portální krve, ale v chylomikronech do mízy; vitamin B₁₂ potřebuje žaludeční vnitřní faktor, ale vstřebává se až v terminálním ileu.",
+    "Sliznice tlustého střeva nemá klky (má jen krypty a pohárkové buňky) a dětský mléčný chrup nemá žádné třenové zuby (premoláry)."
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "question": "Které tvrzení o tvorbě a funkci žluči je správné?",
+      "options": {
+        "A": "Žluč vzniká ve žlučníku, obsahuje lipázu a přímo štěpí tuky na mastné kyseliny.",
+        "B": "Žluč vzniká v dvanáctníku, obsahuje enzymy a neutralizuje kyselý obsah ze žaludku.",
+        "C": "Žluč se tvoří nepřetržitě v játrech, neobsahuje trávicí enzymy a slouží k emulgaci tuků.",
+        "D": "Žluč se tvoří v pankreatu, zahušťuje se v játrech a aktivuje trypsinogen na trypsin."
+      },
+      "correct": "C",
+      "explanation": "Žluč tvoří nepřetržitě hepatocyty v játrech (žlučník ji jen skladuje a zahušťuje), neobsahuje trávicí enzymy a díky žlučovým kyselinám emulguje tuky. Nejčastějším chytákem je tvrzení, že žluč vzniká ve žlučníku nebo že obsahuje enzymy.",
+      "is_warning_topic": true
+    },
+    {
+      "id": 2,
+      "question": "Jakým způsobem játra nakládají s přebytečným cholesterolem a jaký klinický důsledek může mít jeho nadbytek?",
+      "options": {
+        "A": "Přeměňují jej na žlučové kyseliny a vylučují žlučí, při nadbytku vznikají žlučové kameny.",
+        "B": "Přeměňují jej na močovinu a vylučují ledvinami, při nadbytku vznikají ledvinové kameny.",
+        "C": "Odbourávají jej na bilirubin a ukládají ve slezině, při nadbytku vzniká akutní žloutenka.",
+        "D": "Převádějí jej na glykogen a ukládají v hepatocytech, při nadbytku vzniká jaterní cirhóza."
+      },
+      "correct": "A",
+      "explanation": "Přebytečný cholesterol játra přeměňují na žlučové kyseliny a část jej vylučují přímo do žluči, kde při přesycení mohou vznikat žlučové kameny (cholelitiáza). Na močovinu se v játrech přeměňuje dusík (amoniak) z odbourávaných aminokyselin, nikoli cholesterol.",
+      "is_warning_topic": true
+    },
+    {
+      "id": 3,
+      "question": "Jaké je správné pořadí tří oddílů tenkého střeva ve směru průchodu tráveniny ze žaludku?",
+      "options": {
+        "A": "Lačník (jejunum) → dvanáctník (duodenum) → kyčelník (ileum).",
+        "B": "Dvanáctník (duodenum) → kyčelník (ileum) → lačník (jejunum).",
+        "C": "Kyčelník (ileum) → lačník (jejunum) → dvanáctník (duodenum).",
+        "D": "Dvanáctník (duodenum) → lačník (jejunum) → kyčelník (ileum)."
+      },
+      "correct": "D",
+      "explanation": "Chymus ze žaludku postupuje přes pylorus do dvanáctníku (duodenum), dále do lačníku (jejunum) a nakonec do kyčelníku (ileum), který přechází do slepého střeva. Chytákem bývá prohození pořadí jejuna a ilea.",
+      "is_warning_topic": true
+    },
+    {
+      "id": 4,
+      "question": "Které z následujících tvrzení o slinivce břišní (pancreas) NEPLATÍ?",
+      "options": {
+        "A": "Její exokrinní část tvoří pankreatickou šťávu s amylázou, lipázou a proteázami.",
+        "B": "Její vývod ústí společně se žlučovodem do dolní části žaludku v oblasti pyloru.",
+        "C": "Její endokrinní Langerhansovy ostrůvky uvolňují inzulin, glukagon a somatostatin.",
+        "D": "Její exokrinní šťáva obsahuje hydrogenuhličitan, který neutralizuje kyselý chymus."
+      },
+      "correct": "B",
+      "explanation": "Hlavní vývod slinivky břišní ústí společně se žlučovodem na dvanáctníkové (Vaterské) papile v duodenu, nikoli v žaludku. Ostatní možnosti správně popisují exokrinní i endokrinní funkci pankreatu.",
+      "is_warning_topic": true
+    },
+    {
+      "id": 5,
+      "question": "Které buňky Langerhansových ostrůvků slinivky břišní a jaký jejich hormon snižují hladinu glukózy v krvi (glykémii)?",
+      "options": {
+        "A": "β-buňky produkující inzulin, který snižuje glykémii.",
+        "B": "α-buňky produkující glukagon, který snižuje glykémii.",
+        "C": "δ-buňky produkující somatostatin, který snižuje glykémii.",
+        "D": "β-buňky produkující glukagon, který snižuje glykémii."
+      },
+      "correct": "A",
+      "explanation": "Inzulin tvoří β-buňky Langerhansových ostrůvků a glykémii snižuje. α-buňky produkují glukagon (glykémii zvyšuje) a δ-buňky somatostatin, který tlumí sekreci inzulinu i glukagonu.",
+      "is_warning_topic": true
+    },
+    {
+      "id": 6,
+      "question": "Jak probíhá aktivace trávicích enzymů pankreatické šťávy a trávení tuků v dvanáctníku?",
+      "options": {
+        "A": "Pankreatickou lipázu aktivuje žluč a trypsinogen se mění na trypsin působením HCl.",
+        "B": "Žluč přímo štěpí triacylglyceroly a enteropeptidáza aktivuje pankreatickou amylázu.",
+        "C": "Trypsinogen aktivuje enteropeptidáza a pankreatická lipáza pracuje spolu s kolipázou.",
+        "D": "Pepsin ze žaludku aktivuje trypsinogen a kolipáza neutralizuje kyselý obsah chymu."
+      },
+      "correct": "C",
+      "explanation": "Pankreatické proteázy se uvolňují jako neaktivní zymogeny – trypsinogen aktivuje střevní enteropeptidáza na trypsin, jenž aktivuje další zymogeny. Pankreatická lipáza spolupracuje s kolipázou; žluč ji neaktivuje, ale emulgací tuků vytváří podmínky pro jejich trávení.",
+      "is_warning_topic": true
+    },
+    {
+      "id": 7,
+      "question": "Jaký je základní rozdíl mezi anabolismem a katabolismem v lidském metabolismu?",
+      "options": {
+        "A": "Anabolismus štěpí složité látky za uvolnění energie, katabolismus je tvoří za spotřeby energie.",
+        "B": "Anabolismus tvoří složité látky za spotřeby energie, katabolismus je štěpí za uvolnění energie.",
+        "C": "Anabolismus probíhá výhradně během spánku v játrech, katabolismus jen při trávení ve střevech.",
+        "D": "Anabolismus a katabolismus se v organismu přísně střídají a nikdy neprobíhají v těle současně."
+      },
+      "correct": "B",
+      "explanation": "Anabolismus představuje syntézu složitých látek z jednoduchých za spotřeby energie, kdežto katabolismus je štěpení za uvolnění energie. Chytákem bývá prohození obou definic nebo tvrzení, že oba děje nemohou běžet současně.",
+      "is_warning_topic": false
+    },
+    {
+      "id": 8,
+      "question": "Jaké je správné pořadí čtyř základních vrstev stěny trávicí trubice směrem zevnitř (od dutiny) ven?",
+      "options": {
+        "A": "Seróza → svalovina (muscularis externa) → podslizniční vazivo (submucosa) → sliznice (mucosa).",
+        "B": "Sliznice (mucosa) → svalovina (muscularis externa) → podslizniční vazivo (submucosa) → seróza.",
+        "C": "Podslizniční vazivo (submucosa) → sliznice (mucosa) → svalovina (muscularis externa) → seróza.",
+        "D": "Sliznice (mucosa) → podslizniční vazivo (submucosa) → svalovina (muscularis externa) → seróza."
+      },
+      "correct": "D",
+      "explanation": "Od vnitřního lumina k povrchu na sebe navazují sliznice (mucosa), podslizniční vazivo (submucosa), svalovina (muscularis externa) a zevní kryt (seróza nebo adventicie). Možnost A uvádí vrstvy v obráceném směru zvenčí dovnitř.",
+      "is_warning_topic": false
+    },
+    {
+      "id": 9,
+      "question": "Které tvrzení o zubech a chrupu člověka NEPLATÍ?",
+      "options": {
+        "A": "Definitivní chrup má celkem 32 zubů, z toho 8 řezáků, 4 špičáky, 8 třenových a 12 stoliček.",
+        "B": "Dočasný (mléčný) chrup tvoří 20 zubů včetně 4 třenových zubů, po jednom v každém kvadrantu.",
+        "C": "Hlavní hmotu zubu tvoří na podněty citlivý dentin, korunku kryje sklovina a kořen kryje cement.",
+        "D": "Zub je v alveolární jamce pružně zavěšen vazivovými vlákny ozubice, odborně zvané periodontium."
+      },
+      "correct": "B",
+      "explanation": "Dočasný (mléčný) chrup žádné třenové zuby (premoláry) neobsahuje – jeho 20 zubů tvoří 8 řezáků, 4 špičáky a 8 stoliček. Ostatní údaje o stavbě zubu a definitivním chrupu platí.",
+      "is_warning_topic": false
+    },
+    {
+      "id": 10,
+      "question": "Jak se mění typ svaloviny v průběhu jícnu (oesophagus) směrem od hltanu k žaludku?",
+      "options": {
+        "A": "V horní třetině je hladká, ve střední smíšená a v dolní třetině příčně pruhovaná.",
+        "B": "V celém svém průběhu obsahuje výhradně hladkou svalovinu bez volního ovládání.",
+        "C": "V horní polovině je příčně pruhovaná a v dolní polovině ji nahrazuje srdeční tkáň.",
+        "D": "V horní třetině je příčně pruhovaná, ve střední smíšená a v dolní třetině hladká."
+      },
+      "correct": "D",
+      "explanation": "Jícen (cca 25 cm) má proximálně převážně příčně pruhovanou svalovinu, ve střední třetině smíšenou a distálně hladkou. Možnost A směr tohoto přechodu obrací.",
+      "is_warning_topic": false
+    },
+    {
+      "id": 11,
+      "question": "Který úsek hltanu a jaký mechanismus zajišťují ochranu dýchacích cest během polykání?",
+      "options": {
+        "A": "V hrtanové části hltanu se koordinovaně zvedá hrtan, uzavírají hlasivky a sklápí příklopka.",
+        "B": "V nosohltanu dochází k uzavření choan pouze mechanickým sklopením hrtanové příklopky.",
+        "C": "V ústní části hltanu zajišťuje ochranu dýchacích cest výhradně kontrakce patrových mandlí.",
+        "D": "V hrtanové části hltanu se vchod do hrtanu otevírá a dýchací cesty chrání jen pohyb jazyka."
+      },
+      "correct": "A",
+      "explanation": "Hrtanová část hltanu je společným úsekem dýchací a polykací cesty; ochrana dýchacích cest při polykání spočívá v koordinaci zvednutí a posunu hrtanu dopředu, uzavření hlasivkové štěrbiny a sklopení příklopky, nikoli pouze v pohybu příklopky.",
+      "is_warning_topic": false
+    },
+    {
+      "id": 12,
+      "question": "Jakou úlohu plní vnitřní faktor produkovaný v žaludeční šťávě a kde se daná látka následně vstřebává?",
+      "options": {
+        "A": "Aktivuje pepsinogen na pepsin a umožňuje vstřebání aminokyselin přímo ve stěně žaludku.",
+        "B": "Neutralizuje kyselinu chlorovodíkovou a chrání sliznici dvanáctníku před natrávením.",
+        "C": "Váže se na vitamin B₁₂ a umožňuje jeho vstřebávání až v koncovém úseku kyčelníku (ileu).",
+        "D": "Váže na sebe železo z potravy a umožňuje jeho aktivní vstřebávání v horní části jejuna."
+      },
+      "correct": "C",
+      "explanation": "Vnitřní faktor ze žaludečních žlázek se váže na vitamin B₁₂ (nezbytný pro syntézu DNA, krvetvorbu a nervový systém) a umožňuje jeho vstřebání v terminálním ileu. Pepsinogen aktivuje HCl a sliznici chrání hlen s hydrogenuhličitanem.",
+      "is_warning_topic": false
+    },
+    {
+      "id": 13,
+      "question": "Jak složení potravy a jednotlivé fáze řízení ovlivňují činnost žaludku?",
+      "options": {
+        "A": "Tuky nejvíce tlumí žaludeční stahy (zůstávají 5–7 hod.) a střevní fáze sekreci převážně tlumí.",
+        "B": "Cukry nejvíce tlumí žaludeční stahy (zůstávají 5–7 hod.) a cefalickou fázi řídí hlavně gastrin.",
+        "C": "Bílkoviny opouštějí žaludek nejrychleji (do 1 hod.) a střevní fáze sekreci trvale maximalizuje.",
+        "D": "Tuky nejvíce zrychlují vyprazdňování žaludku a žaludeční fázi spouští pouze vůně a vzhled jídla."
+      },
+      "correct": "A",
+      "explanation": "Tuky tlumí žaludeční stahy nejvíce (v žaludku 5–7 hodin, strava bohatá na cukry jen 3–4 hodiny) a střevní fáze po krátkém povzbuzení žaludeční sekreci převážně tlumí. Gastrin dominuje v žaludeční fázi, zatímco smyslové podněty spouštějí fázi cefalickou.",
+      "is_warning_topic": false
+    },
+    {
+      "id": 14,
+      "question": "Jakými cestami opouštějí vstřebané živiny enterocyty střevního klku tenkého střeva?",
+      "options": {
+        "A": "Veškeré mastné kyseliny i monosacharidy odcházejí společně v chylomikronech mízními cévami.",
+        "B": "Dlouhořetězcové lipidy vstupují přímo do portální krve a aminokyseliny odcházejí do mízy.",
+        "C": "Všechny vstřebané živiny včetně chylomikronů vstupují nejprve přímo do dolní duté žíly.",
+        "D": "Glukóza a aminokyseliny vstupují do portální krve, dlouhořetězcové lipidy chylomikrony do mízy."
+      },
+      "correct": "D",
+      "explanation": "Monosacharidy, aminokyseliny, minerály, ve vodě rozpustné vitaminy a krátké/střední mastné kyseliny vstupují do krevních kapilár a portální krví míří do jater. Dlouhořetězcové mastné kyseliny se v enterocytech zabudují do chylomikronů a odcházejí centrální mízní kapilárou klku.",
+      "is_warning_topic": false
+    },
+    {
+      "id": 15,
+      "question": "Které tvrzení o stavbě a cévním zásobení jater (hepar) NEPLATÍ?",
+      "options": {
+        "A": "Do jaterní brány (porty) vstupuje vrátnicová žíla (vena portae) a jaterní tepna.",
+        "B": "Vrátnicová žíla přivádí do jater krev bohatou na živiny z nepárových orgánů břišní dutiny.",
+        "C": "V jaterním lalůčku proudí krev ze středu ven a žluč naopak z okraje do centrální žíly.",
+        "D": "Játra jsou největší žlázou těla o hmotnosti 1300–1700 g s průtokem kolem 1,5 l krve za minutu."
+      },
+      "correct": "C",
+      "explanation": "V jaterním lalůčku je směr toků přesně opačný než v možnosti C: krev přitéká z portálního pole na okraji a sinusoidami proudí ke středu do centrální žíly, zatímco žluč vzniká v hepatocytech a kanálky proudí k okraji do drobných žlučovodů.",
+      "is_warning_topic": false
+    },
+    {
+      "id": 16,
+      "question": "Který z následujících souborů dějů patří mezi klíčové metabolické funkce jaterních buněk (hepatocytů)?",
+      "options": {
+        "A": "Tvorba pankreatické amylázy, syntéza pepsinogenu a sekrece kyseliny chlorovodíkové.",
+        "B": "Udržování glykémie (včetně glukoneogeneze), syntéza plazmatických bílkovin a tvorba močoviny.",
+        "C": "Vstřebávání dlouhých mastných kyselin do chylomikronů a tvorba inzulinu v ostrůvcích.",
+        "D": "Přímé vylučování amoniaku žlučí do střeva a syntéza veškerého erytropoetinu v dospělosti."
+      },
+      "correct": "B",
+      "explanation": "Játra udržují homeostázu regulací glykémie (glykogen i glukoneogeneze z laktátu, glycerolu a AMK), syntézou i rozkladem plazmatických bílkovin (vč. koagulačních faktorů) a přeměnou toxického amoniaku na močovinu vylučovanou ledvinami. V dospělosti vzniká většina erytropoetinu v ledvinách.",
+      "is_warning_topic": false
+    },
+    {
+      "id": 17,
+      "question": "Který hormon vyvolává stah žlučníku a uvolnění Oddiho svěrače, a co nastává při poruše odtoku žluči (cholestáze)?",
+      "options": {
+        "A": "Cholecystokinin; při cholestáze vzniká steatorea a nedostatek vitaminů A, D, E a K.",
+        "B": "Gastrin; při cholestáze se zastavuje štěpení škrobu a chybí hlavně vitamin C a B₁₂.",
+        "C": "Somatostatin; při cholestáze klesá pH v žaludku a vzniká akutní nedostatek železa.",
+        "D": "Inzulin; při cholestáze selhává vstřebávání glukózy a hromadí se močovina v krvi."
+      },
+      "correct": "A",
+      "explanation": "Tuky a aminokyseliny v duodenu spouštějí uvolnění cholecystokininu (CCK), který stáhne žlučník a uvolní Oddiho svěrač. Při cholestáze chybí ve střevě žlučové kyseliny pro tvorbu micel, takže vzniká tuková stolice (steatorea) a deficit vitaminů rozpustných v tucích (A, D, E, K).",
+      "is_warning_topic": false
+    },
+    {
+      "id": 18,
+      "question": "Spojením kterých dvou vývodů vzniká žlučovod (ductus choledochus) ústící do dvanáctníku?",
+      "options": {
+        "A": "Pravého jaterního žlučovodu a hlavního vývodu slinivky břišní.",
+        "B": "Žlučníkového vývodu (ductus cysticus) a vývodu slinivky břišní.",
+        "C": "Společného jaterního vývodu a žlučníkového vývodu (ductus cysticus).",
+        "D": "Pravého a levého jaterního žlučovodu bez napojení vývodu žlučníku."
+      },
+      "correct": "C",
+      "explanation": "Spojením pravého a levého jaterního žlučovodu vzniká nejprve společný jaterní vývod (možnost D); teprve po připojení žlučníkového vývodu (ductus cysticus) vzniká žlučovod (ductus choledochus), který ústí do duodena.",
+      "is_warning_topic": false
+    },
+    {
+      "id": 19,
+      "question": "Čím se stavba stěny a sliznice tračníku (tlustého střeva) charakteristicky liší od tenkého střeva?",
+      "options": {
+        "A": "Má vyvinuté husté střevní klky s kartáčovým lemem a tenkou souvislou podélnou svalovinu.",
+        "B": "Postrádá klky, má hluboké krypty s pohárkovými buňkami a podélnou svalovinu ve třech pruzích.",
+        "C": "Obsahuje kruhové řasy pro hlavní štěpení bílkovin a postrádá vnitřní cirkulární svalovinu.",
+        "D": "Má vícevrstevný dlaždicový epitel pro mechanickou ochranu a postrádá žlázky tvořící hlen."
+      },
+      "correct": "B",
+      "explanation": "Sliznice tlustého střeva na rozdíl od tenkého nemá klky, nýbrž hluboké krypty s velkým množstvím pohárkových buněk produkujících hlen. Zevní podélná svalovina je soustředěna do tří pruhů (taeniae coli), které spolu s cirkulární svalovinou tvoří vakovité úseky (haustra).",
+      "is_warning_topic": false
+    },
+    {
+      "id": 20,
+      "question": "Jakou úlohu má střevní mikrobiota v tlustém střevě a jak jsou ovládány řitní svěrače při defekaci?",
+      "options": {
+        "A": "Mikrobiota štěpí bílkoviny na pepsin; vnitřní svěrač je volní a zevní svěrač je mimovolní.",
+        "B": "Mikrobiota tvoří žlučové kyseliny; oba hlavní řitní svěrače tvoří příčně pruhovaná svalovina.",
+        "C": "Mikrobiota tráví hlavně tuky na chylomikrony; oba hlavní řitní svěrače jsou zcela mimovolní.",
+        "D": "Mikrobiota fermentuje vlákninu na krátké MK (butyrát); vnitřní svěrač je mimovolní a zevní volní."
+      },
+      "correct": "D",
+      "explanation": "Mikrobiota fermentuje nestravitelné sacharidy a vlákninu na krátkořetězcové mastné kyseliny (acetát, propionát, butyrát jako zdroj energie pro kolonocyty). Vnitřní řitní svěrač tvoří hladká svalovina (relaxuje mimovolně), kdežto zevní svěrač je z příčně pruhované svaloviny a ovládáme jej vůlí.",
+      "is_warning_topic": false
+    },
+    {
+      "id": 21,
+      "question": "Který z následujících orgánů NEPATŘÍ mezi intraperitoneální orgány (téměř celé kryté pobřišnicí)?",
+      "options": {
+        "A": "Žaludek, játra a slezina.",
+        "B": "Lačník (jejunum) a kyčelník.",
+        "C": "Vzestupný a sestupný tračník.",
+        "D": "Příčný a esovitý tračník."
+      },
+      "correct": "C",
+      "explanation": "Vzestupný a sestupný tračník leží (spolu s většinou duodena a pankreatem kromě ocasu) sekundárně retroperitoneálně. Žaludek, játra, slezina, jejunum, ileum i příčný a esovitý tračník jsou naopak orgány intraperitoneální.",
+      "is_warning_topic": false
+    },
+    {
+      "id": 22,
+      "question": "Které tvrzení přesně vystihuje sliny a jejich úlohu na začátku trávicího traktu?",
+      "options": {
+        "A": "Obsahují asi 99 % vody a slinná α-amyláza v nich zahajuje štěpení škrobu na kratší cukry.",
+        "B": "Obsahují asi 80 % vody a slinná lipáza v nich dokončuje kompletní štěpení bílkovin a tuků.",
+        "C": "Obsahují asi 99 % vody a jejich sekreci řídí výhradně hormony uvolňované ze stěny žaludku.",
+        "D": "Obsahují asi 90 % vody a pepsin v nich zahajuje rozklad bílkovin ještě před polknutím sousta."
+      },
+      "correct": "A",
+      "explanation": "Sliny tvoří zhruba z 99 % voda (dále minerální soli, muciny, obranné látky a enzymy) a slinná α-amyláza zahajuje štěpení škrobu na maltózu, maltotriózu a kratší oligosacharidy. Sekreci slin řídí autonomní nervový systém a pepsin působí až v kyselém prostředí žaludku.",
+      "is_warning_topic": false
+    }
+  ]
+}

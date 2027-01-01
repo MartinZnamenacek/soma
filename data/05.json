@@ -1,0 +1,418 @@
+{
+  "deck_id": "05",
+  "title": "Svalová tkáň, sval a kosterní svalová soustava",
+  "exam_alerts": [
+    {
+      "topic": "Aktin + myosin a klouzání filament (ne jejich zkracování)",
+      "detail": "Základní myofilamenta jsou tenký aktin a tlustý myosin (červeně podtrženo). Při kontrakci po sobě pouze kloužou — samotná filamenta se nezkracují, zkracuje se celá sarkomera ohraničená Z-liniemi."
+    },
+    {
+      "topic": "Hladká svalovina nemá myofibrily ani sarkomery",
+      "detail": "Červené varování ve slidech: myofibrily a sarkomery se u hladké svaloviny nevyskytují, proto nemá příčné pruhování. Aktin a myosin však obsahuje — kříží se do mřížovité struktury upnuté na denzní tělíska."
+    },
+    {
+      "topic": "Sval = orgán × svalové vlákno = syncytium",
+      "detail": "Sval (musculus) je celý orgán složený ze svalové tkáně, vaziva, nervů a cév. Svalové vlákno (rhabdomyocyt) je naproti tomu jediná dlouhá mnohojaderná buňka kosterní svaloviny vzniklá splynutím mnoha buněk (syncytium)."
+    },
+    {
+      "topic": "Postmitotický myokard a automatický převodní systém",
+      "detail": "Kardiomyocyty jsou postmitotické, takže regenerace srdečního svalu je velmi omezená a poškození se hojí vazivovou jizvou. Vzruchy generuje převodní myokard automaticky a nezávisle; autonomní nervy srdeční akci jen zrychlují nebo zpomalují."
+    },
+    {
+      "topic": "Kosterní svalovina mimo kosti a kruhový sval ústní",
+      "detail": "Příčně pruhovaná kosterní svalovina se neupíná jen na kosti — tvoří i mimické svaly upínající se do kůže (včetně kruhového svalu ústního, který NEPATŘÍ mezi žvýkací svaly!), jazyk, stěnu hltanu a část jícnu."
+    }
+  ],
+  "core_facts": [
+    {
+      "concept": "4 základní vlastnosti a energetika svalové tkáně",
+      "what_to_know": "Vzrušivost (reakce na podněty), kontraktibilita (stah/zkrácení), distenzibilita (prodloužení/roztažení) a elasticita (návrat po zatížení do původního stavu). Sval mění chemickou energii živin v kinetickou energii a teplo.",
+      "cs_hook_or_mnemonic": "Akronym VKDE (Vzrušivost → Kontrakce → Distenze → Elasticita); energeticky funguje sval jako aktuátor produkující práci a odpadní teplo."
+    },
+    {
+      "concept": "Specifická terminologie svalové buňky (prefix sarko-)",
+      "what_to_know": "Buněčná membrána = sarkolema, cytoplazma = sarkoplazma, endoplazmatické retikulum = sarkoplazmatické retikulum (zásobárna Ca²⁺).",
+      "cs_hook_or_mnemonic": "Namespace aliasing: běžné buněčné komponenty přejmenované pod prefix sarko- (řec. sarx = maso)."
+    },
+    {
+      "concept": "Mechanismus kontrakce a relaxace kosterního svalu",
+      "what_to_know": "Kontrakce: ACh z motorického neuronu na nikotinový receptor (AChR) → akční potenciál po sarkolemě a T-tubulech → uvolnění Ca²⁺ ze SR → vazba Ca²⁺ na troponin C → tropomyosin odkryje aktin → příčné můstky poháněné ATP. Relaxace: acetylcholinesteráza (AChE) rozloží ACh a pumpa SERCA načerpá Ca²⁺ zpět do SR.",
+      "cs_hook_or_mnemonic": "Event-driven pipeline: ACh (trigger) → T-tubuly (sběrnice) → Ca²⁺ na troponin C (odemkne zámek tropomyosinu) → ATP cyklus; AChE + SERCA provedou reset."
+    },
+    {
+      "concept": "Hierarchie kosterního svalu, vazivové obaly a šlachy",
+      "what_to_know": "Od celku k detailu: kosterní sval > svalový snopec > svalový snopeček > svalové vlákno > myofibrila > sarkomera. Obaly: endomysium (kolem vlákna), perimysium (kolem snopce), epimysium (kolem vlastního svalu), fascie (povázka kryjící svaly). Obaly se sbíhají ve šlachy (tendo), v místech tření chráněné šlachovými pochvami (vaginae tendinum) se synoviální tekutinou.",
+      "cs_hook_or_mnemonic": "Vrstvená enkapsulace zevnitř ven: Endo (uvnitř u vlákna) → Peri (kolem snopce) → Epi (povrch svalu) → Fascie (vnější plášť)."
+    },
+    {
+      "concept": "Tvary svalů a silový kompromis zpeření",
+      "what_to_know": "Rozlišujeme svaly ploché, dlouhé (tvoří bříška či hlavy) a zpeřené (jedno-, dvoj- a mnohozpeřené). U zpeřených se snopce upínají šikmo ke šlaše/aponeuróze — soustředí více vláken a vyvinou větší sílu, ale za cenu menšího rozsahu zkrácení.",
+      "cs_hook_or_mnemonic": "Klasický inženýrský trade-off: zpeření paralelizuje více vláken pro vyšší sílu na úkor kratší dráhy zkrácení."
+    },
+    {
+      "concept": "Funkční role svalů a protichůdné dvojice",
+      "what_to_know": "Protagonisté (iniciátoři), agonista × antagonista (protichůdný pohyb), synergisté (spoluúčastní se), neutralizační svaly (ruší nežádoucí směry). Dvojice: flexory (ohýbače) × extenzory (natahovače), abduktory (odtahovače) × adduktory (přitahovače), sfinktery (svěrače) × dilatátory (rozvěrače), pronátory (vnitřní rotátory) × supinátory (vnější rotátory), levátory (zdvihače) × depresory (stahovače).",
+      "cs_hook_or_mnemonic": "AB-dukce = od těla (ABsent), AD-dukce = k tělu (ADd); SUPinace = dlaň vzhůru (jako při držení misky polévky – soup)."
+    },
+    {
+      "concept": "Hlavní svaly hlavy, hrudníku, bránice a břicha",
+      "what_to_know": "Hlava: 4 párové žvýkací (spánkový, žvýkací, 2 křídlaté); 6 okohybných (4 přímé ze společného šlachového prstence na hrotu očnice + 2 šikmé zvlášť). Bránice je kupolovitá svalo-šlachová blána oddělující hrudní a břišní dutinu a hlavní nádechový sval. Břišní svaly (přímé spojené lineou albou, zevní a vnitřní šikmý, příčný, čtyřhranný bederní) tvoří břišní lis.",
+      "cs_hook_or_mnemonic": "Bránice pracuje jako hlavní píst pro nádech (snižuje tlak v hrudníku), zatímco břišní lis zvyšuje tlak v břiše pro vyprazdňování."
+    },
+    {
+      "concept": "Klíčové svaly zad a končetin",
+      "what_to_know": "Záda: povrchově plochý trapézový a široký zádový sval (pohyb lopatky a paže), v hloubce vzpřimovač páteře (vzpřímení a otáčení páteře). Rameno a paže: nadhřebenový sval zahajuje abdukci, deltový je hlavní abduktor, rotátorová manžeta stabilizuje hlavici; biceps dělá flexi a supinaci předloktí, triceps extenzi. Dolní končetina: velký hýžďový (extenze stehna), střední a malý (abdukce + stabilizace pánve), čtyřhlavý stehenní (extenze kolene; kyčel ohýbá jen m. rectus femoris), trojhlavý lýtkový (Achillovou šlachou na patní kost).",
+      "cs_hook_or_mnemonic": "Rameno: nadhřebenový je startér abdukce, deltový hlavní motor; stehno: ze 4 hlav čtyřhlavého svalu přesahuje na kyčel jen rovný sval (m. rectus femoris)."
+    }
+  ],
+  "vs_pairs": [
+    {
+      "left_term": "Kosterní svalovina (rhabdomyocyt)",
+      "left_desc": "Dlouhá mnohojaderná vlákna (⌀ 25–100 μm) s příčným pruhováním, rychlá kontrakce, volní řízení míšními a hlavovými nervy, regenerace z kmenových (satelitních) buněk.",
+      "right_term": "Hladká svalovina (leiomyocyt)",
+      "right_desc": "Vřetenovité jednojaderné buňky (⌀ 3–10 μm) bez pruhování, pomalá a dlouhotrvající kontrakce s velkou výdrží a tonem, mimovolní (autonomní nervy, hormony), snadná regenerace dělením.",
+      "key_difference": "Rychlý volní pohyb s příčným pruhováním vs. pomalý vytrvalý mimovolní pohyb stěn dutých orgánů a cév bez pruhování."
+    },
+    {
+      "left_term": "Srdeční svalovina (kardiomyocyt)",
+      "left_desc": "Větvené buňky s 1–2 jádry (⌀ 15 μm) spojené interkalárními disky, rytmická automatická kontrakce vysoce odolná vůči únavě, tvoří střední vrstvu stěny srdce (myokard).",
+      "right_term": "Kosterní svalovina (rhabdomyocyt)",
+      "right_desc": "Nevětvená mnohojaderná vlákna bez interkalárních disků, kontrakce vyvolaná nervovým podnětem na nervosvalové ploténce, unavitelnost závisí na typu vláken a zátěži.",
+      "key_difference": "Obě jsou příčně pruhované (mají sarkomery), ale srdeční se skládá z větvených buněk propojených interkalárními disky a pracuje automaticky."
+    },
+    {
+      "left_term": "Začátek svalu (origo)",
+      "left_desc": "Relativně méně pohyblivé, obvykle proximální připojení svalu; vícehlavý sval má několik oddělených začátků (hlav, caput).",
+      "right_term": "Úpon svalu (insertio)",
+      "right_desc": "Relativně pohyblivější, obvykle distální připojení svalu, na které šlacha přenáší tah svalového bříška (venter).",
+      "key_difference": "Origo je stabilnější proximální kotva, insertio je pohyblivější distální bod přenosu síly."
+    },
+    {
+      "left_term": "Tendinopatie",
+      "left_desc": "Poškození z opakovaného přetížení postihující samotnou šlachu (kolagenní svazky s tenocyty; náhlá síla ji může i přetrhnout).",
+      "right_term": "Entezopatie",
+      "right_desc": "Poškození z přetížení postihující přímo místo připojení šlachy ke kosti neboli entézu (např. tenisový loket, skokanské koleno).",
+      "key_difference": "Tendinopatie se týká vlastní šlachy (tendo), entezopatie jejího úponu ke kosti (entézy)."
+    },
+    {
+      "left_term": "Zevní mezižeberní svaly",
+      "left_desc": "Pomáhají při nádechu (spolupracují s hlavním nádechovým svalem – bránicí).",
+      "right_term": "Vnitřní mezižeberní svaly",
+      "right_desc": "Podílejí se zejména na usilovném výdechu.",
+      "key_difference": "Zevní = nádech, vnitřní = usilovný výdech."
+    },
+    {
+      "left_term": "Tetanus (Clostridium tetani)",
+      "left_desc": "Spory vnikají poraněním; neurotoxin blokuje uvolňování inhibičních mediátorů v CNS → svalová ztuhlost a bolestivé křeče (trismus, opistotonus); hlavní prevencí je očkování.",
+      "right_term": "Botulismus (Clostridium botulinum)",
+      "right_desc": "Anaerobní bakterie (toxin je termolabilní, ale spory jsou vůči teplu velmi odolné); botulotoxin blokuje uvolňování ACh na nervosvalové ploténce → symetrická sestupná chabá obrna.",
+      "key_difference": "Tetanus vyvolává křeče blokádou inhibice v CNS, botulismus chabou obrnu blokádou ACh na nervosvalové ploténce; oba hrozí respiračním selháním."
+    }
+  ],
+  "must_know_numbers": [
+    {
+      "metric": "Podíl kosterních svalů na hmotnosti těla",
+      "value": "asi 40 %",
+      "context": "Celková hmotnost kosterní svaloviny u dospělého člověka"
+    },
+    {
+      "metric": "Chemické složení svalové buňky",
+      "value": "75 % H₂O, 20 % organické látky",
+      "context": "Organické = aktin, myosin, troponin, tropomyosin, myoglobin, glykogen; zbytek ionty K⁺, Na⁺, Ca²⁺"
+    },
+    {
+      "metric": "Počet svalů v lidském těle",
+      "value": "více než 450 samostatných, celkem přes 600",
+      "context": "Většina svalů je uspořádána párově"
+    },
+    {
+      "metric": "Délka a průměr kosterního svalového vlákna",
+      "value": "délka až 40 cm, ⌀ 25–100 μm",
+      "context": "Srovnání: leiomyocyt ⌀ 3–10 μm, kardiomyocyt ⌀ 15 μm"
+    },
+    {
+      "metric": "Počet žvýkacích a okohybných svalů",
+      "value": "4 párové žvýkací; 6 okohybných (4 přímé + 2 šikmé)",
+      "context": "4 přímé okohybné začínají ve společném šlachovém prstenci na hrotu očnice"
+    },
+    {
+      "metric": "Tloušťka bránice",
+      "value": "3–5 mm",
+      "context": "Kupolovitě vyklenutá svalo-šlachová blána oddělující hrudní a břišní dutinu"
+    },
+    {
+      "metric": "Inkubační doba tetanu",
+      "value": "3–21 dní",
+      "context": "Období od vniknutí spor Clostridium tetani poraněním do rozvoje příznaků"
+    }
+  ],
+  "traps": [
+    "Zkracování filament vs. sarkomery: Špatná odpověď tvrdí, že se při stahu zkracují samotná vlákna aktinu a myosinu — ta ale jen kloužou po sobě a zkracuje se sarkomera.",
+    "Hladká svalovina „bez aktinu a myosinu“: Chyták zaměňuje chybějící příčné pruhování za absenci kontraktilních bílkovin; hladká svalovina aktin i myosin má, jen netvoří myofibrily a sarkomery.",
+    "Kruhový sval ústní jako žvýkací sval: Ač se podílí na příjmu potravy, patří mezi svaly mimické (do kůže), nikoli mezi 4 párové žvýkací svaly.",
+    "Autonomní nervy „spouštějí“ srdeční tep: Sympatikus a parasympatikus srdeční činnost jen zrychlují či zpomalují; základní rytmus vytváří převodní myokard zcela automaticky.",
+    "Prohození tetanu a botulismu nebo mezižeberních svalů: Tetanus = křeče (blokáda inhibice v CNS), botulismus = chabá obrna (blokáda ACh na ploténce); nádechu pomáhají zevní a výdechu vnitřní mezižeberní svaly."
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "question": "Co přesně se děje na molekulární úrovni při kontrakci kosterního svalu?",
+      "options": {
+        "A": "Tenká vlákna myosinu se aktivně zkracují a přitahují silnější vlákna aktinu směrem k Z-liniím.",
+        "B": "Tenká vlákna aktinu a tlustá vlákna myosinu po sobě kloužou, aniž by měnila svou vlastní délku.",
+        "C": "Vlákna aktinu i myosinu se pomocí energie ATP chemicky zkracují, čímž se prodlužuje celá sarkomera.",
+        "D": "Tlustá vlákna aktinu se zasouvají mezi tenká vlákna myosinu a zkracují tak délku jednotlivých filament."
+      },
+      "correct": "B",
+      "explanation": "Správně je B: základními myofilamenty jsou tenký aktin a tlustý myosin, která se sama nezkracují, ale kloužou po sobě a zkracují sarkomeru. Chyták v A, C a D spočívá v prohození tloušťky filament nebo tvrzení, že se zkracují samotná vlákna.",
+      "is_warning_topic": true
+    },
+    {
+      "id": 2,
+      "question": "Které z následujících tvrzení o hladké (útrobní) svalové tkáni NEPLATÍ?",
+      "options": {
+        "A": "Tvoří ji vřetenovité buňky zvané leiomyocyty s jedním centrálně uloženým tyčinkovitým jádrem.",
+        "B": "Obsahuje aktin a myosin, které v buňce vytvářejí mřížovitou strukturu upnutou na denzní tělíska.",
+        "C": "Její myofilamenta jsou pravidelně uspořádána do myofibril a sarkomer, avšak bez příčného pruhování.",
+        "D": "Její kontrakce je mimovolní, pomalá, dlouhotrvající a může být ovlivněna i hormonálními podněty."
+      },
+      "correct": "C",
+      "explanation": "Správně je C, protože právě toto tvrzení neplatí: myofilamenta hladké svaloviny NEJSOU uspořádána do myofibril a sarkomer (proto nemá příčné pruhování). Možnost B je naopak pravdivá — aktin i myosin v hladkém svalu přítomny jsou.",
+      "is_warning_topic": true
+    },
+    {
+      "id": 3,
+      "question": "Který pojem označuje jednu mnohojadernou buňku (syncytium) kosterní svalové tkáně?",
+      "options": {
+        "A": "Svalové vlákno neboli rhabdomyocyt.",
+        "B": "Svalový snopec obalený perimysiem.",
+        "C": "Myofibrila ohraničená dvěma Z-liniemi.",
+        "D": "Vlastní sval neboli musculus jako orgán."
+      },
+      "correct": "A",
+      "explanation": "Správně je A: buňkou kosterní svaloviny je mnohojaderné svalové vlákno (rhabdomyocyt, syncytium). Chytákem v D je záměna buňky za celý orgán (sval = musculus tvořený svalovou tkání, vazivem, nervy a cévami).",
+      "is_warning_topic": true
+    },
+    {
+      "id": 4,
+      "question": "Jaká je role autonomních nervů a převodního systému při řízení srdeční svaloviny (myokardu)?",
+      "options": {
+        "A": "Autonomní nervy samy generují základní elektrické vzruchy a převodní myokard pouze zajišťuje obnovu buněk.",
+        "B": "Pracovní myokard generuje vzruchy nezávisle na nervech, zatímco sympatikus a parasympatikus umožňují volní řízení.",
+        "C": "Sympatikus a parasympatikus spouštějí každý srdeční stah a při jejich vyřazení se rytmická činnost srdce zastaví.",
+        "D": "Převodní myokard automaticky vytváří vzruchy nezávisle na nervech a autonomní nervy srdeční akci jen zrychlují či zpomalují."
+      },
+      "correct": "D",
+      "explanation": "Správně je D: vlastní systém vodivé svaloviny (převodní myokard) tvoří vzruchy automaticky a nezávisle, kdežto autonomní nervy (sympatikus/parasympatikus) frekvenci pouze upravují. Hlavním chytákem je C, které chybně připisuje spouštění tepu nervům.",
+      "is_warning_topic": true
+    },
+    {
+      "id": 5,
+      "question": "Které porovnání regenerační schopnosti jednotlivých typů svalové tkáně v dospělosti je správné?",
+      "options": {
+        "A": "Hladká svalovina se snadno dělí, kosterní regeneruje z kmenových buněk a srdeční se hojí vazivovou jizvou.",
+        "B": "Srdeční svalovina regeneruje nejsnadněji díky kmenovým buňkám, kdežto hladká se hojí vazivovou jizvou.",
+        "C": "Kosterní svalovina obsahuje postmitotické buňky bez obnovy, zatímco kardiomyocyty se v dospělosti aktivně dělí.",
+        "D": "Všechny tři typy svalové tkáně jsou v dospělosti výhradně postmitotické a po poranění se vždy hojí jizvou."
+      },
+      "correct": "A",
+      "explanation": "Správně je A: kardiomyocyty jsou postmitotické, takže srdeční sval má velmi omezenou regeneraci a hojí se jizvou, kosterní sval se obnovuje z kmenových (satelitních) buněk a hladké buňky se dělí snadno. Ostatní možnosti tyto mechanismy prohazují.",
+      "is_warning_topic": true
+    },
+    {
+      "id": 6,
+      "question": "Který z následujících svalů hlavy NEPATŘÍ mezi čtyři párové žvýkací svaly?",
+      "options": {
+        "A": "Spánkový sval (m. temporalis).",
+        "B": "Vlastní žvýkací sval (m. masseter).",
+        "C": "Kruhový sval ústní (m. orbicularis oris).",
+        "D": "Křídlatý sval (m. pterygoideus)."
+      },
+      "correct": "C",
+      "explanation": "Správně je C: kruhový sval ústní se upíná do kůže obličeje a patří mezi svaly mimické, nikoli žvýkací. Čtyři párové žvýkací svaly (spánkový, žvýkací a dva křídlaté) pohybují dolní čelistí v čelistním kloubu.",
+      "is_warning_topic": true
+    },
+    {
+      "id": 7,
+      "question": "Jak se odborně nazývá základní vlastnost svalové tkáně vrátit se po zatížení zpět do původního stavu?",
+      "options": {
+        "A": "Vzrušivost.",
+        "B": "Kontraktibilita.",
+        "C": "Distenzibilita.",
+        "D": "Elasticita."
+      },
+      "correct": "D",
+      "explanation": "Správně je D: elasticita znamená návrat do původního stavu po zatížení. Nejčastějším chytákem je C (distenzibilita), která označuje schopnost se prodloužit či roztáhnout.",
+      "is_warning_topic": false
+    },
+    {
+      "id": 8,
+      "question": "Které přiřazení specifického pojmu svalové buňky k obecné buněčné struktuře je správné?",
+      "options": {
+        "A": "Sarkolema představuje cytoplazmu svalové buňky obsahující glykogen a myoglobin.",
+        "B": "Sarkoplazmatické retikulum představuje endoplazmatické retikulum uchovávající ionty Ca²⁺.",
+        "C": "Sarkoplazma představuje buněčnou membránu vedoucí akční potenciál do T-tubulů.",
+        "D": "Sarkomera představuje zásobárnu vápenatých iontů potřebných ke spuštění stahu."
+      },
+      "correct": "B",
+      "explanation": "Správně je B: sarkoplazmatické retikulum odpovídá endoplazmatickému retikulu a slouží jako zásobárna Ca²⁺. Možnosti A a C záměrně prohazují sarkolemu (membránu) a sarkoplazmu (cytoplazmu), D zaměňuje sarkomeru (kontraktilní jednotku).",
+      "is_warning_topic": false
+    },
+    {
+      "id": 9,
+      "question": "Jakou přesnou úlohu plní ionty Ca²⁺ uvolněné ze sarkoplazmatického retikula při aktivaci kosterního svalu?",
+      "options": {
+        "A": "Štěpí acetylcholin v synaptické štěrbině nervosvalové ploténky a spouštějí tím relaxaci vlákna.",
+        "B": "Nahrazují molekuly ATP při samotném pohybu příčných můstků mezi aktinem a myosinem.",
+        "C": "Aktivují pumpu SERCA, která okamžitě vyčerpá sodíkové ionty z T-tubulů mimo svalové vlákno.",
+        "D": "Vážou se na troponin C, čímž tropomyosin odkryje vazebná místa na aktinu pro hlavy myosinu."
+      },
+      "correct": "D",
+      "explanation": "Správně je D: v klidu zakrývá vazebná místa aktinu tropomyosin; navázání Ca²⁺ na troponin C je odkryje a umožní vznik příčných můstků. Chyták v B zaměňuje signální roli Ca²⁺ za energetickou roli ATP.",
+      "is_warning_topic": false
+    },
+    {
+      "id": 10,
+      "question": "Které děje bezprostředně vedou k ukončení kontrakce a relaxaci kosterního svalu?",
+      "options": {
+        "A": "Acetylcholinesteráza rozloží acetylcholin a pumpa SERCA načerpá Ca²⁺ zpět do sarkoplazmatického retikula.",
+        "B": "Nikotinové receptory uvolní acetylcholin do štěrbiny a T-tubuly propustí další ionty Ca²⁺ do sarkoplazmy.",
+        "C": "Troponin C pevně zablokuje molekuly ATP a myosinová vlákna se odpojí od okrajových Z-linií sarkomery.",
+        "D": "Motorický neuron zastaví tvorbu myoglobinu a tropomyosin trvale odkryje vazebná místa na aktinu."
+      },
+      "correct": "A",
+      "explanation": "Správně je A: rozklad ACh enzymem acetylcholinesterázou zastaví podráždění a pumpa SERCA vrátí Ca²⁺ do sarkoplazmatického retikula, takže tropomyosin znovu zakryje aktin. Možnosti B a D popisují děje vedoucí naopak k aktivaci.",
+      "is_warning_topic": false
+    },
+    {
+      "id": 11,
+      "question": "Který soubor znaků jednoznačně charakterizuje srdeční svalovou tkáň?",
+      "options": {
+        "A": "Dlouhá mnohojaderná vlákna s příčným pruhováním, řízená výhradně somatickými nervy.",
+        "B": "Větvené buňky s 1–2 jádry, příčným pruhováním a interkalárními disky, vysoce odolné vůči únavě.",
+        "C": "Vřetenovité jednojaderné buňky bez sarkomer, s pomalou a vytrvalou kontrakcí ve stěnách cév.",
+        "D": "Nevětvené ploché buňky bez příčného pruhování, spojené denzními tělísky a ovladatelné vůlí."
+      },
+      "correct": "B",
+      "explanation": "Správně je B: kardiomyocyty jsou větvené buňky s 1–2 jádry, sarkomerami a interkalárními disky pro rychlý rozvod vzruchu. Možnost A popisuje kosterní a C hladkou svalovinu.",
+      "is_warning_topic": false
+    },
+    {
+      "id": 12,
+      "question": "Které pořadí přesně vystihuje hierarchii stavby kosterního svalu od největší struktury k nejmenší a správný obal svalového snopce?",
+      "options": {
+        "A": "Sval → snopec → snopeček → myofibrila → svalové vlákno → sarkomera; snopec obaluje endomysium.",
+        "B": "Sval → svalové vlákno → snopec → snopeček → myofibrila → sarkomera; snopec obaluje fascie.",
+        "C": "Sval → snopec → snopeček → svalové vlákno → myofibrila → sarkomera; snopec obaluje perimysium.",
+        "D": "Sval → snopec → svalové vlákno → snopeček → myofibrila → sarkomera; snopec obaluje epimysium."
+      },
+      "correct": "C",
+      "explanation": "Správně je C: sval se dělí na snopce (obalené perimysiem), snopečky, svalová vlákna (obalená endomysiem), myofibrily a sarkomery. Chyták v A a D prohazuje vazivové obaly (epimysium kryje celý vlastní sval).",
+      "is_warning_topic": false
+    },
+    {
+      "id": 13,
+      "question": "Jaký je přesný rozdíl mezi tendinopatií a entezopatií?",
+      "options": {
+        "A": "Tendinopatie postihuje samotnou šlachu, zatímco entezopatie postihuje místo jejího připojení ke kosti (entézu).",
+        "B": "Tendinopatie postihuje připojení šlachy ke kosti, zatímco entezopatie postihuje vlastní svalové bříško.",
+        "C": "Tendinopatie je zánět šlachové pochvy se synoviální tekutinou, zatímco entezopatie je úplné přetržení svalu.",
+        "D": "Tendinopatie vzniká pouze u hladké svaloviny orgánů, zatímco entezopatie postihuje výhradně vazivové fascie."
+      },
+      "correct": "A",
+      "explanation": "Správně je A: obě poruchy vznikají opakovaným přetížením, přičemž tendinopatie postihuje vlastní šlachu (tendo) a entezopatie její kostní úpon (entézu). Hlavním chytákem je prohození pojmů v B.",
+      "is_warning_topic": false
+    },
+    {
+      "id": 14,
+      "question": "Čím se funkčně a anatomicky vyznačují zpeřené svaly (jedno-, dvoj- a mnohozpeřené)?",
+      "options": {
+        "A": "Vlákna probíhají vždy rovnoběžně s osou svalu, což maximalizuje rozsah zkrácení za cenu nižší síly.",
+        "B": "Obsahují pouze hladkou svalovou tkáň bez šlach, takže dosahují pomalé kontrakce s velkou výdrží.",
+        "C": "Jejich vlákna jsou rozprostřena výhradně do tenké plochy a uzavírají tělesné dutiny jako břišní lis.",
+        "D": "Snopce se upínají šikmo ke šlaše, což soustředí více vláken pro větší sílu za cenu menšího rozsahu zkrácení."
+      },
+      "correct": "D",
+      "explanation": "Správně je D: šikmé uspořádání snopců u zpeřených svalů umožňuje vtěsnat více vláken a vyvinout větší sílu, ale zkracují se na menší dráze. Chyták v A popisuje opačný kompromis dlouhých rovnoběžných svalů.",
+      "is_warning_topic": false
+    },
+    {
+      "id": 15,
+      "question": "Které z následujících přiřazení funkčního pojmu ve svalové soustavě NEPLATÍ?",
+      "options": {
+        "A": "Synergisté jsou svaly, které se společně podílejí na vykonání daného pohybu.",
+        "B": "Pronátory jsou vnější rotátory, zatímco supinátory představují vnitřní rotátory.",
+        "C": "Agonista a antagonista tvoří dvojici svalů provádějících vzájemně protichůdný pohyb.",
+        "D": "Neutralizační svaly ruší nežádoucí směry pohybu vyvolávané kloubními a pomocnými svaly."
+      },
+      "correct": "B",
+      "explanation": "Správně je B, protože dvojice je prohozená: vnitřní rotátory jsou pronátory a vnější rotátory jsou supinátory. Ostatní definice funkčních rolí svalů přesně odpovídají přednášce.",
+      "is_warning_topic": false
+    },
+    {
+      "id": 16,
+      "question": "Který soubor údajů o lidské kosterní svalové soustavě je správný?",
+      "options": {
+        "A": "Svaly tvoří asi 20 % hmotnosti těla, samostatných svalů je kolem 200 a mění teplo na chemickou energii.",
+        "B": "Svaly tvoří asi 65 % hmotnosti těla, samostatných svalů je přes 800 a mění kinetickou energii na chemickou.",
+        "C": "Svaly tvoří asi 40 % hmotnosti těla, samostatných je přes 450 (celkem přes 600) a mění chemickou energii v pohyb a teplo.",
+        "D": "Svaly tvoří asi 40 % hmotnosti těla, většina je uspořádána nepárově a organické látky v buňce převažují nad vodou."
+      },
+      "correct": "C",
+      "explanation": "Správně je C: kosterní svaly představují zhruba 40 % tělesné hmotnosti, je jich přes 450 samostatných (celkem přes 600, převážně párových) a přeměňují chemickou energii živin v kinetickou energii a teplo. Chyták v D obrací párovost i složení buňky (75 % tvoří voda).",
+      "is_warning_topic": false
+    },
+    {
+      "id": 17,
+      "question": "Jak se na dýchání podílejí bránice a mezižeberní svaly?",
+      "options": {
+        "A": "Hlavním nádechovým svalem jsou vnitřní mezižeberní svaly, zatímco bránice zajišťuje především usilovný výdech.",
+        "B": "Hlavním nádechovým svalem je bránice, zevní mezižeberní svaly pomáhají nádechu a vnitřní zejména usilovnému výdechu.",
+        "C": "Bránice odděluje hrudní a břišní dutinu bez účasti na dechu, nádech i výdech zajišťují výhradně prsní svaly.",
+        "D": "Zevní mezižeberní svaly zajišťují usilovný výdech, kdežto vnitřní mezižeberní svaly a bránice fungují jako břišní lis."
+      },
+      "correct": "B",
+      "explanation": "Správně je B: bránice je hlavní nádechový sval, zevní mezižeberní svaly nádechu napomáhají a vnitřní mezižeberní svaly se uplatňují zejména při usilovném výdechu. Chytáky v A a D prohazují funkci zevních a vnitřních mezižeberních svalů.",
+      "is_warning_topic": false
+    },
+    {
+      "id": 18,
+      "question": "Které tvrzení o svalech ramenního kloubu a paže je správné?",
+      "options": {
+        "A": "Hlavním abduktorem paže je trojhlavý sval pažní, nadhřebenový sval paži addukuje a biceps pronuje předloktí.",
+        "B": "Rotátorová manžeta zajišťuje především extenzi předloktí a deltový sval fixuje lopatku k hrudní kosti.",
+        "C": "Zadní skupinu paže tvoří především dvojhlavý sval pažní, který zajišťuje silnou extenzi v loketním kloubu.",
+        "D": "Abdukci paže zahajuje nadhřebenový sval, hlavním abduktorem je deltový sval a biceps kromě flexe supinuje předloktí."
+      },
+      "correct": "D",
+      "explanation": "Správně je D: nadhřebenový sval abdukci spouští, deltový je jejím hlavním vykonavatelem a m. biceps brachii je flexor lokte a zároveň supinátor předloktí. Chyták v C prohazuje polohu a funkci bicepsu a tricepsu.",
+      "is_warning_topic": false
+    },
+    {
+      "id": 19,
+      "question": "Které z následujících tvrzení o svalech trupu a dolní končetiny NEPLATÍ?",
+      "options": {
+        "A": "Čtyřhlavý stehenní sval ohýbá kolenní kloub a všechny jeho čtyři hlavy se podílejí na extenzi kyčle.",
+        "B": "Přímé břišní svaly jsou ve střední čáře spojeny vazivovou lineou albou a podílejí se na břišním lisu.",
+        "C": "Velký sval hýžďový (m. gluteus maximus) je především extenzorem stehna a umožňuje zanožení při chůzi.",
+        "D": "Trojhlavý lýtkový sval leží na povrchu zadní strany bérce a Achillovou šlachou se upíná k patní kosti."
+      },
+      "correct": "A",
+      "explanation": "Správně je A, protože je dvakrát chybné: čtyřhlavý stehenní sval koleno NATAHUJE (je hlavní extenzor kolene) a kyčel ohýbá pouze jediná jeho hlava (m. rectus femoris). Možnosti B, C i D jsou přesná fakta ze slidů.",
+      "is_warning_topic": false
+    },
+    {
+      "id": 20,
+      "question": "Jak se liší mechanismus účinku a klinický projev tetanu (Clostridium tetani) a botulismu (Clostridium botulinum)?",
+      "options": {
+        "A": "Tetanus blokuje uvolňování acetylcholinu na ploténce a vyvolává chabou obrnu; botulismus způsobuje křeče v CNS.",
+        "B": "Obě onemocnění blokují uvolňování inhibičních mediátorů v CNS a projevují se křečovitým prohnutím těla (opistotonus).",
+        "C": "Tetanus blokuje inhibiční mediátory v CNS a vede ke křečím; botulotoxin blokuje uvolňování acetylcholinu a vede k chabé obrně.",
+        "D": "Botulotoxin je extrémně odolný vůči teplu a vyvolává trismus, zatímco spory tetanu jsou termolabilní a ničí se mírným ohřevem."
+      },
+      "correct": "C",
+      "explanation": "Správně je C: tetanický toxin blokuje inhibici v CNS (výsledkem jsou křeče – trismus, opistotonus), kdežto botulotoxin blokuje uvolňování ACh na nervosvalové ploténce (sestupná chabá obrna). Chyták v D navíc obrací tepelnou odolnost — sám botulotoxin je termolabilní, odolné jsou spory bakterie.",
+      "is_warning_topic": false
+    }
+  ]
+}

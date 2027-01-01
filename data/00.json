@@ -1,0 +1,123 @@
+{
+  "deck_id": "00",
+  "title": "Pozor na zkoušku (Přehled varování)",
+  "exam_alerts": [
+    {
+      "topic": "[01 – Úvod] Histologie (+ cytologie) a morfologické vědy",
+      "detail": "Histologie (histos = tkáň) zkoumá mikroskopickou stavbu tkání (podobor cytologie = stavba buněk). Patří mezi morfologické vědy, jejichž základní pracovní metodou je pitva."
+    },
+    {
+      "topic": "[04 – Kosti] Osifikace (kostnatění), kostní buňky a růst kosti",
+      "detail": "Přeměna vaziva či chrupavky v kost: desmogenní (z vaziva – ploché kosti lebeční klenby, klíční kost) × chondrogenní (z hyalinní chrupavky – většina kostí těla, dlouhé kosti). Buňky: osteoblasty (tvoří kost), osteoklasty (odbourávají/modelují kost), osteocyty (zralé kostní buňky). Růst: do délky v růstových (epifyzárních) chrupavkách, do šířky z okostice (periostu)."
+    },
+    {
+      "topic": "[06 – Krev] Krevní elementy (~45 % krve; plazma ~55 %)",
+      "detail": "Erytrocyty (červené krvinky) – bezjaderné, obsahují hemoglobin, přenos O₂ a CO₂. Leukocyty (bílé krvinky) – imunita, diapedéza a fagocytóza; granulocyty (neutrofilní, eozinofilní, bazofilní) a agranulocyty (lymfocyty T/B, monocyty). Trombocyty (krevní destičky) – bezjaderné úlomky buněk zajišťující srážení krve (hemokoagulaci)."
+    },
+    {
+      "topic": "[06 – Krev] Prvky a ionty v plazmě a krvi",
+      "detail": "Sodík (Na) a draslík (K) udržují rovnováhu tekutin; vápník (Ca) a hořčík (Mg) se podílejí na svalových stazích; chlor (Cl) a fosfor (P) pomáhají udržovat stálé pH krve; železo (Fe) je nedílnou součástí hemoglobinu."
+    },
+    {
+      "topic": "[06 – Krev] Glykémie v krvi × glukóza v moči (glykosurie)",
+      "detail": "Norma glykémie v krvi je 3,3–5,8 mmol/l (regulace: inzulín ↓, glukagon ↑). V definitivní moči je glukóza normálně 0; do moči přechází až při překročení ledvinného prahu (~10 mmol/l) → glykosurie (např. diabetes mellitus)."
+    },
+    {
+      "topic": "[07 – KVS] Řada cév směrem od srdce",
+      "detail": "tepna (artérie) → tepénka (arteriola) → vlásečnice (kapilára – výměna látek a plynů) → žilka (venula) → žíla (véna)."
+    },
+    {
+      "topic": "[10 – Trávicí] Žluč, žlučník a cholesterol",
+      "detail": "Žluč se tvoří v játrech (žlučník je jen rezervoár a zahušťuje ji); neobsahuje trávicí enzymy, ale emulguje tuky. Přebytečný cholesterol játra přeměňují na žlučové kyseliny a část vylučují přímo do žluči → při jeho nadbytku mohou vznikat žlučové kameny."
+    },
+    {
+      "topic": "[10 – Trávicí] Dvojí funkce slinivky břišní (pancreas)",
+      "detail": "Zevně sekreční funkce: trávicí enzymy (amyláza, lipáza, trypsinogen) vývodem do dvanáctníku. Vnitřně sekreční funkce: hormony inzulín, glukagon a somatostatin do krve."
+    },
+    {
+      "topic": "[10 – Trávicí] Tři oddíly tenkého střeva",
+      "detail": "Hlavní místo trávení a vstřebávání živin díky klkům a mikroklkům. Pořadí: duodenum (dvanáctník) → jejunum (lačník) → ileum (kyčelník)."
+    }
+  ],
+  "core_facts": [],
+  "vs_pairs": [
+    {
+      "left_term": "[01] Andreas Vesalius (1514–1564)",
+      "left_desc": "Vlámský lékař působící v italské Padově; systematické pitvy lidských těl, dílo De humani corporis fabrica.",
+      "right_term": "[01] Jan Jessenius (1566–1621)",
+      "right_desc": "Provedl v roce 1600 v Praze první veřejnou pitvu v českých zemích.",
+      "key_difference": "Vesalius = zakladatel moderní anatomie (Evropa, Padova) × Jessenius = 1. veřejná pitva v českých zemích (1600, Praha)."
+    },
+    {
+      "left_term": "[02] Mitóza (nepřímé dělení)",
+      "left_desc": "Tělní (somatické) buňky → 2 geneticky shodné diploidní buňky se zachováním počtu chromozomů.",
+      "right_term": "[02] Meióza (redukční dělení)",
+      "right_desc": "Pohlavní buňky (gamety) → 4 haploidní buňky s polovičním počtem chromozomů, probíhá crossing-over.",
+      "key_difference": "Mitóza zachovává diploidní sadu (2 buňky), meióza redukuje chromozomy na polovinu a míchá geny (4 haploidní buňky)."
+    },
+    {
+      "left_term": "[07] Tepny (artérie)",
+      "left_desc": "Vedou krev vždy OD srdce.",
+      "right_term": "[07] Žíly (vény)",
+      "right_desc": "Vedou krev vždy K srdci.",
+      "key_difference": "Pravidlo „tepny = okysličená, žíly = odkysličená“ platí JEN ve velkém tělním oběhu – v malém (plicním) oběhu je to přesně naopak."
+    },
+    {
+      "left_term": "[09] Respirační epitel (alveoly)",
+      "left_desc": "Velmi tenký epitel v plicních sklípcích tvořený plochými pneumocyty I. typu.",
+      "right_term": "[09] Epitel dýchacích cest",
+      "right_desc": "Cylindrický řasinkový epitel s hlenem vystýlající dýchací cesty.",
+      "key_difference": "Respirační epitel slouží k výměně plynů (O₂, CO₂), kdežto epitel dýchacích cest k čištění a ochraně (mukociliární transport)."
+    },
+    {
+      "left_term": "[09] Hyperventilace (zrychlené dýchání)",
+      "left_desc": "Odvede více CO₂ → pH krve stoupá → alkalóza.",
+      "right_term": "[09] Hypoventilace (zpomalené dýchání)",
+      "right_desc": "Hromadí se CO₂ → pH krve klesá → acidóza.",
+      "key_difference": "Dýchání rychle reguluje pH krve (~7,4; 7,36–7,44) odvětráváním CO₂: více dechu = vyšší pH, méně dechu = nižší pH."
+    },
+    {
+      "left_term": "[11] Nefron",
+      "left_desc": "Základní funkční jednotka ledviny (tělísko + tubuly v kůře a dřeni).",
+      "right_term": "[11] Neuron",
+      "right_desc": "Základní stavební a funkční jednotka nervové tkáně (nervová buňka).",
+      "key_difference": "Foneticky podobný pár: nefron patří do ledvin, neuron do nervové soustavy."
+    },
+    {
+      "left_term": "[11] Vas afferens",
+      "left_desc": "Přívodná tepénka (arteriola), která vede krev DO glomerulu (klubka vlásečnic pro filtraci primární moči).",
+      "right_term": "[11] Vas efferens",
+      "right_desc": "Odvodná tepénka (arteriola), která odvádí krev Z glomerulu; je užší a vytváří filtrační tlak.",
+      "key_difference": "Obě jsou tepénky (arterioly), nikoli žíly – afferens přivádí, užší efferens odvádí a udržuje filtrační tlak."
+    }
+  ],
+  "must_know_numbers": [
+    {
+      "metric": "[01] Klíčové letopočty",
+      "value": "Vesalius 1514–1564 | Jessenius 1600",
+      "context": "První veřejná pitva v českých zemích (Praha, 1600; Jessenius žil 1566–1621)"
+    },
+    {
+      "metric": "[06] Poměr složek krve",
+      "value": "~45 % elementy | ~55 % plazma",
+      "context": "Objemový podíl krevních elementů (erytrocyty, leukocyty, trombocyty) vs. plazmy"
+    },
+    {
+      "metric": "[06] Glykémie a ledvinný práh",
+      "value": "3,3–5,8 mmol/l | práh ~10 mmol/l",
+      "context": "V definitivní moči je glukóza normálně 0; nad ~10 mmol/l vzniká glykosurie"
+    },
+    {
+      "metric": "[09] Fyziologické pH krve",
+      "value": "~7,4 (7,36–7,44)",
+      "context": "Acidobazická rovnováha rychle regulovaná dýcháním (odvětráváním CO₂)"
+    },
+    {
+      "metric": "[11] Diuréza, oligurie a anurie",
+      "value": "1–1,5 l | < 500 ml | < 100 ml / 24 hod",
+      "context": "Norma 1–1,5 l/24 hod; oligurie < 500 ml (snížená); anurie < 100 ml (zástava tvorby moči)"
+    }
+  ],
+  "traps": [],
+  "questions": []
+}
