@@ -1,0 +1,2383 @@
+<!DOCTYPE html>
+<html lang="cs" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Somatologie · Zkouškový trenažér</title>
+  <style>
+    :root {
+      --bg: #0d1117;
+      --bg-sidebar: #131820;
+      --bg-card: #161b22;
+      --bg-elevated: #1e242e;
+      --bg-hover: #242b36;
+      --border: #2d3542;
+      --border-strong: #3d4757;
+      --text: #e6edf3;
+      --text-muted: #8b949e;
+      --text-dim: #656e7a;
+      --accent: #58a6ff;
+      --accent-soft: rgba(88, 166, 255, 0.14);
+      --green: #3fb950;
+      --green-soft: rgba(63, 185, 80, 0.15);
+      --red: #f85149;
+      --red-soft: rgba(248, 81, 73, 0.14);
+      --amber: #d29922;
+      --amber-soft: rgba(210, 153, 34, 0.15);
+      --purple: #a371f7;
+      --purple-soft: rgba(163, 113, 247, 0.14);
+      --shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+      --radius: 12px;
+      --radius-sm: 8px;
+      --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      --mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+    }
+
+    [data-theme="light"] {
+      --bg: #f6f8fa;
+      --bg-sidebar: #ffffff;
+      --bg-card: #ffffff;
+      --bg-elevated: #f0f3f7;
+      --bg-hover: #e9eef4;
+      --border: #d8dee4;
+      --border-strong: #bcc5cf;
+      --text: #1f2328;
+      --text-muted: #59636e;
+      --text-dim: #818b98;
+      --accent: #0969da;
+      --accent-soft: rgba(9, 105, 218, 0.1);
+      --green: #1a7f37;
+      --green-soft: rgba(26, 127, 55, 0.12);
+      --red: #cf222e;
+      --red-soft: rgba(207, 34, 46, 0.1);
+      --amber: #9a6700;
+      --amber-soft: rgba(154, 103, 0, 0.12);
+      --purple: #8250df;
+      --purple-soft: rgba(130, 80, 223, 0.1);
+      --shadow: 0 6px 20px rgba(31, 35, 40, 0.08);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: var(--font);
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+      min-height: 100vh;
+      display: flex;
+      overflow-x: hidden;
+    }
+
+    button {
+      font-family: inherit;
+      cursor: pointer;
+      border: none;
+      background: none;
+      color: inherit;
+    }
+
+    /* Layout */
+    .sidebar {
+      width: 300px;
+      min-width: 300px;
+      background: var(--bg-sidebar);
+      border-right: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      height: 100vh;
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      transition: transform 0.22s ease;
+    }
+
+    .sidebar-header {
+      padding: 18px 16px 14px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .brand-title {
+      font-size: 1.05rem;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .brand-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--accent);
+      box-shadow: 0 0 10px var(--accent);
+    }
+
+    .global-stats {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 10px 12px;
+      font-size: 0.82rem;
+    }
+
+    .stat-row {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 6px;
+      color: var(--text-muted);
+    }
+
+    .stat-row strong { color: var(--text); }
+
+    .progress-track {
+      height: 6px;
+      background: var(--border);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .progress-fill {
+      height: 100%;
+      background: linear-gradient(90deg, var(--accent), var(--green));
+      border-radius: 999px;
+      transition: width 0.25s ease;
+    }
+
+    .sidebar-actions {
+      padding: 12px 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 9px 14px;
+      border-radius: var(--radius-sm);
+      font-size: 0.88rem;
+      font-weight: 600;
+      transition: background 0.15s, border-color 0.15s, transform 0.08s;
+      border: 1px solid var(--border);
+      background: var(--bg-elevated);
+      color: var(--text);
+    }
+
+    .btn:hover:not(:disabled) {
+      background: var(--bg-hover);
+      border-color: var(--border-strong);
+    }
+
+    .btn:active:not(:disabled) { transform: translateY(1px); }
+    .btn:disabled { opacity: 0.45; cursor: not-allowed; }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #fff;
+      border-color: transparent;
+    }
+
+    .btn-primary:hover:not(:disabled) {
+      background: #4093f5;
+      border-color: transparent;
+    }
+
+    .btn-danger-soft {
+      background: var(--red-soft);
+      color: var(--red);
+      border-color: rgba(248, 81, 73, 0.35);
+    }
+
+    .btn-danger-soft:hover:not(:disabled) {
+      background: rgba(248, 81, 73, 0.22);
+    }
+
+    .btn-green {
+      background: var(--green);
+      color: #fff;
+      border-color: transparent;
+    }
+
+    .btn-green:hover:not(:disabled) { background: #34a846; }
+
+    .btn-sm {
+      padding: 6px 10px;
+      font-size: 0.8rem;
+    }
+
+    .deck-list {
+      flex: 1;
+      overflow-y: auto;
+      padding: 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .deck-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      padding: 9px 10px;
+      border-radius: var(--radius-sm);
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: background 0.14s, border-color 0.14s;
+    }
+
+    .deck-item:hover { background: var(--bg-elevated); }
+
+    .deck-item.active {
+      background: var(--accent-soft);
+      border-color: rgba(88, 166, 255, 0.45);
+    }
+
+    .deck-item.done .deck-item-title {
+      color: var(--text-muted);
+      text-decoration: line-through;
+    }
+
+    .deck-check {
+      margin-top: 3px;
+      width: 17px;
+      height: 17px;
+      accent-color: var(--green);
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+
+    .deck-info { flex: 1; min-width: 0; }
+
+    .deck-top {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      margin-bottom: 3px;
+    }
+
+    .deck-num {
+      font-family: var(--mono);
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 1px 6px;
+      border-radius: 5px;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      color: var(--accent);
+      flex-shrink: 0;
+    }
+
+    .deck-item-title {
+      font-size: 0.87rem;
+      font-weight: 600;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .deck-meta {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.74rem;
+      color: var(--text-muted);
+    }
+
+    .deck-mini-bar {
+      flex: 1;
+      height: 4px;
+      background: var(--border);
+      border-radius: 99px;
+      overflow: hidden;
+    }
+
+    .deck-mini-bar > div {
+      height: 100%;
+      background: var(--green);
+      transition: width 0.2s;
+    }
+
+    .score-pill {
+      font-family: var(--mono);
+      font-size: 0.7rem;
+      padding: 1px 5px;
+      border-radius: 4px;
+      background: var(--green-soft);
+      color: var(--green);
+      font-weight: 600;
+    }
+
+    .score-pill.mid { background: var(--amber-soft); color: var(--amber); }
+    .score-pill.low { background: var(--red-soft); color: var(--red); }
+
+    .sidebar-footer {
+      padding: 12px 14px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .sidebar-footer-row {
+      display: flex;
+      gap: 8px;
+    }
+
+    .sidebar-footer-row .btn { flex: 1; }
+
+    /* Main Area */
+    .main {
+      flex: 1;
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      background: var(--bg);
+      border-bottom: 1px solid var(--border);
+      padding: 12px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .topbar-left {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+    }
+
+    .mobile-menu-btn {
+      display: none;
+      padding: 6px 10px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      background: var(--bg-elevated);
+      font-size: 1rem;
+    }
+
+    .topbar-title {
+      font-size: 1.12rem;
+      font-weight: 700;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .topbar-right {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .tabs {
+      display: inline-flex;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 3px;
+      gap: 3px;
+    }
+
+    .tab-btn {
+      padding: 6px 13px;
+      border-radius: 6px;
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      transition: background 0.14s, color 0.14s;
+    }
+
+    .tab-btn.active {
+      background: var(--bg-card);
+      color: var(--text);
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.25);
+    }
+
+    .content {
+      max-width: 960px;
+      width: 100%;
+      margin: 0 auto;
+      padding: 24px;
+      flex: 1;
+    }
+
+    /* Kill-sheet */
+    .ks-toolbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 20px;
+      padding: 12px 16px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+    }
+
+    .ks-toolbar-left {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      flex-wrap: wrap;
+      font-size: 0.88rem;
+    }
+
+    .toggle-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 0.84rem;
+      color: var(--text-muted);
+      cursor: pointer;
+      user-select: none;
+    }
+
+    .toggle-label input { accent-color: var(--accent); cursor: pointer; }
+
+    .section {
+      margin-bottom: 26px;
+    }
+
+    .section-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 12px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-title {
+      font-size: 0.96rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .section-title.red { color: var(--red); }
+    .section-title.blue { color: var(--accent); }
+    .section-title.purple { color: var(--purple); }
+    .section-title.green { color: var(--green); }
+    .section-title.amber { color: var(--amber); }
+
+    .section-count {
+      font-family: var(--mono);
+      font-size: 0.78rem;
+      color: var(--text-muted);
+    }
+
+    .card-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .topic-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 13px 15px;
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      transition: border-color 0.14s, opacity 0.15s;
+    }
+
+    .topic-card:hover { border-color: var(--border-strong); }
+
+    .topic-card.alert-card {
+      border-left: 4px solid var(--red);
+      background: linear-gradient(90deg, var(--red-soft), var(--bg-card) 30%);
+    }
+
+    .topic-card.trap-card {
+      border-left: 4px solid var(--amber);
+    }
+
+    .topic-card.checked {
+      opacity: 0.56;
+    }
+
+    .topic-card.checked .topic-heading {
+      text-decoration: line-through;
+    }
+
+    .topic-checkbox {
+      margin-top: 3px;
+      width: 18px;
+      height: 18px;
+      accent-color: var(--green);
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+
+    .topic-body { flex: 1; min-width: 0; }
+
+    .topic-heading {
+      font-size: 0.98rem;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+
+    .topic-text {
+      font-size: 0.92rem;
+      color: var(--text);
+    }
+
+    .hook-box {
+      margin-top: 8px;
+      padding: 8px 11px;
+      border-radius: var(--radius-sm);
+      background: var(--purple-soft);
+      border: 1px solid rgba(163, 113, 247, 0.28);
+      font-size: 0.85rem;
+      color: var(--text);
+    }
+
+    .hook-tag {
+      font-weight: 700;
+      color: var(--purple);
+      margin-right: 6px;
+    }
+
+    /* VS Pair Cards */
+    .vs-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-bottom: 8px;
+    }
+
+    .vs-side {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 9px 11px;
+    }
+
+    .vs-term {
+      font-weight: 700;
+      font-size: 0.92rem;
+      color: var(--accent);
+      margin-bottom: 3px;
+    }
+
+    .vs-desc {
+      font-size: 0.86rem;
+      color: var(--text-muted);
+    }
+
+    .vs-diff {
+      font-size: 0.86rem;
+      padding: 7px 10px;
+      border-radius: var(--radius-sm);
+      background: var(--green-soft);
+      border: 1px solid rgba(63, 185, 80, 0.28);
+    }
+
+    .vs-diff strong { color: var(--green); }
+
+    /* Numbers Grid */
+    .num-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+      gap: 10px;
+    }
+
+    .num-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 12px 14px;
+      display: flex;
+      gap: 10px;
+      align-items: flex-start;
+    }
+
+    .num-card.checked { opacity: 0.55; }
+
+    .num-val {
+      font-family: var(--mono);
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--green);
+      margin: 2px 0;
+    }
+
+    .num-metric { font-size: 0.86rem; font-weight: 600; }
+    .num-ctx { font-size: 0.8rem; color: var(--text-muted); }
+
+    /* Quiz / Drill UI */
+    .quiz-wrap {
+      max-width: 760px;
+      margin: 0 auto;
+    }
+
+    .quiz-header-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    .quiz-badges {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+    }
+
+    .pill.red { background: var(--red-soft); color: var(--red); border-color: rgba(248, 81, 73, 0.35); }
+    .pill.amber { background: var(--amber-soft); color: var(--amber); border-color: rgba(210, 153, 34, 0.35); }
+    .pill.green { background: var(--green-soft); color: var(--green); border-color: rgba(63, 185, 80, 0.35); }
+    .pill.blue { background: var(--accent-soft); color: var(--accent); border-color: rgba(88, 166, 255, 0.35); }
+
+    .question-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px;
+      box-shadow: var(--shadow);
+    }
+
+    .question-text {
+      font-size: 1.12rem;
+      font-weight: 600;
+      margin-bottom: 18px;
+      line-height: 1.48;
+    }
+
+    .options-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .option-btn {
+      width: 100%;
+      text-align: left;
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 13px 15px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      background: var(--bg-elevated);
+      font-size: 0.95rem;
+      line-height: 1.45;
+      transition: border-color 0.14s, background 0.14s;
+    }
+
+    .option-btn:hover:not(:disabled) {
+      border-color: var(--accent);
+      background: var(--accent-soft);
+    }
+
+    .option-btn:disabled { cursor: default; }
+
+    .option-key {
+      font-family: var(--mono);
+      font-size: 0.82rem;
+      font-weight: 700;
+      width: 26px;
+      height: 26px;
+      border-radius: 6px;
+      background: var(--bg-card);
+      border: 1px solid var(--border-strong);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .option-btn.selected {
+      border-color: var(--accent);
+      background: var(--accent-soft);
+    }
+
+    .option-btn.correct {
+      border-color: var(--green);
+      background: var(--green-soft);
+    }
+
+    .option-btn.correct .option-key {
+      background: var(--green);
+      color: #fff;
+      border-color: var(--green);
+    }
+
+    .option-btn.wrong {
+      border-color: var(--red);
+      background: var(--red-soft);
+    }
+
+    .option-btn.wrong .option-key {
+      background: var(--red);
+      color: #fff;
+      border-color: var(--red);
+    }
+
+    .explanation-box {
+      margin-top: 16px;
+      padding: 14px 16px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      background: var(--bg-elevated);
+      font-size: 0.92rem;
+    }
+
+    .explanation-box.is-correct {
+      border-color: rgba(63, 185, 80, 0.45);
+      background: var(--green-soft);
+    }
+
+    .explanation-box.is-wrong {
+      border-color: rgba(248, 81, 73, 0.45);
+      background: var(--red-soft);
+    }
+
+    .explanation-title {
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+
+    .quiz-footer {
+      margin-top: 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .kbd-hint {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+    }
+
+    kbd {
+      font-family: var(--mono);
+      font-size: 0.74rem;
+      padding: 2px 5px;
+      border-radius: 4px;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border-strong);
+      color: var(--text);
+    }
+
+    /* Summary Screen */
+    .summary-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px 24px;
+      text-align: center;
+      box-shadow: var(--shadow);
+    }
+
+    .summary-score {
+      font-family: var(--mono);
+      font-size: 3rem;
+      font-weight: 800;
+      line-height: 1.1;
+      margin: 10px 0 6px;
+    }
+
+    .summary-score.good { color: var(--green); }
+    .summary-score.mid { color: var(--amber); }
+    .summary-score.bad { color: var(--red); }
+
+    .summary-actions {
+      margin-top: 20px;
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .review-list {
+      margin-top: 22px;
+      text-align: left;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .review-item {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--red);
+      border-radius: var(--radius-sm);
+      padding: 13px 15px;
+      font-size: 0.89rem;
+    }
+
+    .review-item.ok { border-left-color: var(--green); }
+
+    /* Empty / Drop State */
+    .empty-state {
+      max-width: 640px;
+      margin: 40px auto;
+      background: var(--bg-card);
+      border: 2px dashed var(--border-strong);
+      border-radius: 16px;
+      padding: 36px 28px;
+      text-align: center;
+    }
+
+    .empty-state h2 { font-size: 1.3rem; margin-bottom: 10px; }
+    .empty-state p { color: var(--text-muted); font-size: 0.93rem; margin-bottom: 14px; }
+
+    .code-snippet {
+      font-family: var(--mono);
+      font-size: 0.82rem;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 10px 14px;
+      text-align: left;
+      color: var(--accent);
+      margin: 14px 0 20px;
+      overflow-x: auto;
+    }
+
+    /* Drag Overlay */
+    .drop-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(13, 17, 23, 0.82);
+      z-index: 100;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      pointer-events: none;
+    }
+
+    .drop-overlay.visible { display: flex; }
+
+    .drop-box {
+      padding: 36px 48px;
+      border: 3px dashed var(--accent);
+      border-radius: 18px;
+      background: var(--bg-card);
+      text-align: center;
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: var(--accent);
+    }
+
+    /* Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.65);
+      z-index: 80;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+
+    .modal-backdrop.open { display: flex; }
+
+    .modal {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      max-width: 560px;
+      width: 100%;
+      padding: 20px 22px;
+      box-shadow: var(--shadow);
+    }
+
+    .modal-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+    }
+
+    .modal textarea {
+      width: 100%;
+      height: 220px;
+      background: var(--bg-elevated);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 10px;
+      font-family: var(--mono);
+      font-size: 0.82rem;
+      resize: vertical;
+    }
+
+    .toast {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border-strong);
+      color: var(--text);
+      padding: 10px 16px;
+      border-radius: var(--radius-sm);
+      box-shadow: var(--shadow);
+      font-size: 0.86rem;
+      font-weight: 600;
+      z-index: 90;
+      opacity: 0;
+      transform: translateY(8px);
+      transition: opacity 0.2s, transform 0.2s;
+      pointer-events: none;
+    }
+
+    .toast.show { opacity: 1; transform: translateY(0); }
+
+    .sidebar-backdrop {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.55);
+      z-index: 35;
+    }
+
+    @media (max-width: 860px) {
+      .sidebar {
+        position: fixed;
+        left: 0;
+        top: 0;
+        transform: translateX(-100%);
+      }
+      .sidebar.open { transform: translateX(0); }
+      .sidebar-backdrop.open { display: block; }
+      .mobile-menu-btn { display: inline-flex; }
+      .topbar { padding: 10px 14px; }
+      .content { padding: 16px; }
+      .vs-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-header">
+      <div class="brand">
+        <div class="brand-title"><span class="brand-dot"></span>Somatologie</div>
+        <button class="btn btn-sm" id="themeBtn" title="Přepnout motiv">☀️</button>
+      </div>
+      <div class="global-stats">
+        <div class="stat-row">
+          <span>Hotové kapitoly</span>
+          <strong id="statDecks">0 / 0</strong>
+        </div>
+        <div class="stat-row">
+          <span>Splněná témata</span>
+          <strong id="statTopics">0 %</strong>
+        </div>
+        <div class="progress-track">
+          <div class="progress-fill" id="globalProgressFill" style="width: 0%"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="sidebar-actions">
+      <button class="btn btn-primary" id="btnMockExam" disabled>🎯 Zkušební test (20 otázek)</button>
+      <button class="btn btn-danger-soft" id="btnWarningDrill" disabled>⚠️ Dril jen varovných témat</button>
+    </div>
+
+    <div class="deck-list" id="deckList"></div>
+
+    <div class="sidebar-footer">
+      <input type="file" id="fileInput" accept=".json,application/json" multiple hidden />
+      <div class="sidebar-footer-row">
+        <button class="btn btn-sm" id="btnLoadFiles" title="Načíst .json soubory z disku">📂 Nahrát JSON</button>
+        <button class="btn btn-sm" id="btnPasteJson" title="Vložit JSON přímo ze schránky">📋 Vložit JSON</button>
+      </div>
+      <button class="btn btn-sm" id="btnResetProgress" style="color: var(--text-muted);">↺ Resetovat postup</button>
+    </div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <div class="topbar-left">
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu">☰</button>
+        <h1 class="topbar-title" id="topbarTitle">Načítám kapitoly…</h1>
+      </div>
+      <div class="topbar-right" id="topbarControls"></div>
+    </header>
+
+    <div class="content" id="content"></div>
+  </main>
+
+  <div class="drop-overlay" id="dropOverlay">
+    <div class="drop-box">📥 Pusť .json soubory pro okamžité načtení</div>
+  </div>
+
+  <!-- Paste JSON Modal -->
+  <div class="modal-backdrop" id="pasteModal">
+    <div class="modal">
+      <div class="modal-header">
+        <h3>Vložit JSON kapitoly</h3>
+        <button class="btn btn-sm" id="closePasteModal">✕</button>
+      </div>
+      <p style="font-size: 0.84rem; color: var(--text-muted); margin-bottom: 10px;">
+        Vlož výstup z AI Studio (může obsahovat i obalující <code>```json ... ```</code>). Kapitola se okamžitě načte pro vyzkoušení.
+      </p>
+      <textarea id="pasteTextarea" placeholder='{"deck_id": "04", "title": "Kosti", ...}'></textarea>
+      <div style="display:flex; justify-content:flex-end; gap:8px; margin-top:12px;">
+        <button class="btn btn-sm" id="cancelPasteBtn">Zrušit</button>
+        <button class="btn btn-sm btn-primary" id="confirmPasteBtn">Načíst kapitolu</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Shortcuts Modal -->
+  <div class="modal-backdrop" id="helpModal">
+    <div class="modal">
+      <div class="modal-header">
+        <h3>Klávesové zkratky</h3>
+        <button class="btn btn-sm" id="closeHelpModal">✕</button>
+      </div>
+      <div style="display:flex; flex-direction:column; gap:10px; font-size:0.9rem;">
+        <div style="display:flex; justify-content:space-between;"><span>Zvolit odpověď A / B / C / D</span><span><kbd>A</kbd> <kbd>B</kbd> <kbd>C</kbd> <kbd>D</kbd> nebo <kbd>1</kbd>–<kbd>4</kbd></span></div>
+        <div style="display:flex; justify-content:space-between;"><span>Další otázka po zodpovězení</span><span><kbd>Enter</kbd> nebo <kbd>Mezerník</kbd></span></div>
+        <div style="display:flex; justify-content:space-between;"><span>Zopakovat jen chyby (na souhrnu)</span><span><kbd>R</kbd></span></div>
+        <div style="display:flex; justify-content:space-between;"><span>Zavřít okno / nápovědu</span><span><kbd>Esc</kbd></span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script>
+    (() => {
+      const STORAGE_KEY = 'somatologie_trainer_v1';
+      const THEME_KEY = 'somatologie_theme_v1';
+      const AUTO_IDS = ['00','01','02','03','04','05','06','07','08','09','10','11','12','13','14'];
+
+      // State
+      const state = {
+        decks: [], // array of normalized deck objects
+        activeDeckId: null,
+        view: 'killsheet', // 'killsheet' | 'drill' | 'mock' | 'warnings'
+        hideCompleted: false,
+        progress: loadProgress(),
+        quiz: null, // active quiz session
+        timerInterval: null,
+        localFileMode: window.location.protocol === 'file:'
+      };
+
+      function loadProgress() {
+        try {
+          const raw = localStorage.getItem(STORAGE_KEY);
+          if (raw) {
+            const parsed = JSON.parse(raw);
+            return {
+              decksDone: parsed.decksDone || {},
+              topicsDone: parsed.topicsDone || {},
+              bestScores: parsed.bestScores || {}
+            };
+          }
+        } catch (e) {}
+        return { decksDone: {}, topicsDone: {}, bestScores: {} };
+      }
+
+      function saveProgress() {
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(state.progress));
+        } catch (e) {}
+      }
+
+      // Theme
+      function initTheme() {
+        const saved = localStorage.getItem(THEME_KEY) || 'dark';
+        applyTheme(saved);
+      }
+
+      function applyTheme(theme) {
+        document.documentElement.setAttribute('data-theme', theme);
+        localStorage.setItem(THEME_KEY, theme);
+        document.getElementById('themeBtn').textContent = theme === 'dark' ? '☀️' : '🌙';
+        document.getElementById('themeBtn').title = theme === 'dark' ? 'Přepnout na světlý režim' : 'Přepnout na tmavý režim';
+      }
+
+      // Toast
+      let toastTimer = null;
+      function showToast(msg) {
+        const el = document.getElementById('toast');
+        el.textContent = msg;
+        el.classList.add('show');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => el.classList.remove('show'), 2600);
+      }
+
+      // Normalize incoming JSON deck
+      function normalizeDeck(raw, sourceLabel = 'data') {
+        if (!raw || typeof raw !== 'object') throw new Error('Neplatný JSON objekt');
+        let id = raw.deck_id != null ? String(raw.deck_id).trim() : '';
+        if (!id) id = String(state.decks.length + 1).padStart(2, '0');
+        if (/^\d$/.test(id)) id = '0' + id;
+
+        const questions = Array.isArray(raw.questions)
+          ? raw.questions
+              .filter(q => q && q.question && q.options && q.correct)
+              .map((q, idx) => ({
+                id: q.id != null ? q.id : idx + 1,
+                question: String(q.question),
+                options: {
+                  A: String(q.options.A || ''),
+                  B: String(q.options.B || ''),
+                  C: String(q.options.C || ''),
+                  D: String(q.options.D || '')
+                },
+                correct: String(q.correct).trim().toUpperCase(),
+                explanation: String(q.explanation || ''),
+                is_warning_topic: Boolean(q.is_warning_topic),
+                deck_id: id,
+                deck_title: String(raw.title || `Kapitola ${id}`)
+              }))
+          : [];
+
+        return {
+          deck_id: id,
+          title: String(raw.title || `Kapitola ${id}`),
+          source: sourceLabel,
+          exam_alerts: Array.isArray(raw.exam_alerts) ? raw.exam_alerts : [],
+          core_facts: Array.isArray(raw.core_facts) ? raw.core_facts : [],
+          vs_pairs: Array.isArray(raw.vs_pairs) ? raw.vs_pairs : [],
+          must_know_numbers: Array.isArray(raw.must_know_numbers) ? raw.must_know_numbers : [],
+          traps: Array.isArray(raw.traps) ? raw.traps : [],
+          questions
+        };
+      }
+
+      function upsertDeck(deck) {
+        const idx = state.decks.findIndex(d => d.deck_id === deck.deck_id);
+        if (idx >= 0) state.decks[idx] = deck;
+        else state.decks.push(deck);
+        state.decks.sort((a, b) => a.deck_id.localeCompare(b.deck_id, 'cs', { numeric: true }));
+      }
+
+      function getTopicKeys(deck) {
+        const keys = [];
+        deck.exam_alerts.forEach((_, i) => keys.push(`${deck.deck_id}:alert:${i}`));
+        deck.core_facts.forEach((_, i) => keys.push(`${deck.deck_id}:fact:${i}`));
+        deck.vs_pairs.forEach((_, i) => keys.push(`${deck.deck_id}:vs:${i}`));
+        deck.must_know_numbers.forEach((_, i) => keys.push(`${deck.deck_id}:num:${i}`));
+        deck.traps.forEach((_, i) => keys.push(`${deck.deck_id}:trap:${i}`));
+        return keys;
+      }
+
+      function getDeckTopicStats(deck) {
+        const keys = getTopicKeys(deck);
+        const done = keys.filter(k => state.progress.topicsDone[k]).length;
+        return { done, total: keys.length, pct: keys.length ? Math.round((done / keys.length) * 100) : 0 };
+      }
+
+      // Auto-fetch data/00.json .. data/14.json
+      async function loadFromDataFolder() {
+        if (state.localFileMode) {
+          renderAll();
+          return;
+        }
+        const results = await Promise.allSettled(
+          AUTO_IDS.map(async id => {
+            const res = await fetch(`./data/${id}.json`, { cache: 'no-cache' });
+            if (!res.ok) return null;
+            const json = await res.json();
+            return normalizeDeck(json, 'repo');
+          })
+        );
+        let loaded = 0;
+        results.forEach(r => {
+          if (r.status === 'fulfilled' && r.value) {
+            upsertDeck(r.value);
+            loaded++;
+          }
+        });
+        if (loaded > 0 && !state.activeDeckId) {
+          state.activeDeckId = state.decks[0].deck_id;
+        }
+        renderAll();
+      }
+
+      // Parse text that may have markdown ```json fences
+      function parseLooseJson(text) {
+        let cleaned = text.trim();
+        const fenceMatch = cleaned.match(/```(?:json)?\s*([\s\S]*?)```/i);
+        if (fenceMatch) cleaned = fenceMatch[1].trim();
+        return JSON.parse(cleaned);
+      }
+
+      async function handleFiles(fileList) {
+        let count = 0;
+        let lastId = null;
+        for (const file of fileList) {
+          if (!file.name.toLowerCase().endsWith('.json')) continue;
+          try {
+            const text = await file.text();
+            const parsed = parseLooseJson(text);
+            const deck = normalizeDeck(parsed, 'lokální');
+            upsertDeck(deck);
+            lastId = deck.deck_id;
+            count++;
+          } catch (err) {
+            showToast(`Chyba v souboru ${file.name}: ${err.message}`);
+          }
+        }
+        if (count > 0) {
+          if (!state.activeDeckId || count === 1) state.activeDeckId = lastId;
+          if (state.view !== 'killsheet' && state.view !== 'drill') state.view = 'killsheet';
+          showToast(count === 1 ? `Načtena kapitola ${lastId}` : `Načteno ${count} kapitol`);
+          renderAll();
+        }
+      }
+
+      function escapeHtml(str) {
+        return String(str)
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;')
+          .replace(/'/g, '&#39;');
+      }
+
+      function shuffle(arr) {
+        const copy = arr.slice();
+        for (let i = copy.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          [copy[i], copy[j]] = [copy[j], copy[i]];
+        }
+        return copy;
+      }
+
+      function stopTimer() {
+        if (state.timerInterval) {
+          clearInterval(state.timerInterval);
+          state.timerInterval = null;
+        }
+      }
+
+      function formatTime(sec) {
+        const m = Math.floor(sec / 60);
+        const s = sec % 60;
+        return `${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`;
+      }
+
+      // Sidebar & Global Stats
+      function renderSidebar() {
+        const totalDecks = state.decks.length;
+        const doneDecks = state.decks.filter(d => state.progress.decksDone[d.deck_id]).length;
+
+        let totalTopics = 0;
+        let doneTopics = 0;
+        let totalQuestions = 0;
+        let totalWarnings = 0;
+
+        state.decks.forEach(d => {
+          const st = getDeckTopicStats(d);
+          totalTopics += st.total;
+          doneTopics += st.done;
+          totalQuestions += d.questions.length;
+          totalWarnings += d.questions.filter(q => q.is_warning_topic).length;
+        });
+
+        const topicPct = totalTopics ? Math.round((doneTopics / totalTopics) * 100) : 0;
+
+        document.getElementById('statDecks').textContent = `${doneDecks} / ${totalDecks}`;
+        document.getElementById('statTopics').textContent = `${topicPct} % (${doneTopics}/${totalTopics})`;
+        document.getElementById('globalProgressFill').style.width = `${topicPct}%`;
+
+        const btnMock = document.getElementById('btnMockExam');
+        btnMock.disabled = totalQuestions === 0;
+        btnMock.textContent = totalQuestions >= 20
+          ? '🎯 Zkušební test (20 otázek)'
+          : `🎯 Zkušební test (${totalQuestions} ot.)`;
+
+        const btnWarn = document.getElementById('btnWarningDrill');
+        btnWarn.disabled = totalWarnings === 0;
+        btnWarn.textContent = `⚠️ Dril varovných témat (${totalWarnings})`;
+
+        const list = document.getElementById('deckList');
+        if (!state.decks.length) {
+          list.innerHTML = `<div style="padding:16px 10px; font-size:0.83rem; color:var(--text-muted); text-align:center;">Zatím nejsou načteny žádné kapitoly.</div>`;
+          return;
+        }
+
+        list.innerHTML = state.decks.map(d => {
+          const isDone = Boolean(state.progress.decksDone[d.deck_id]);
+          const isActive = (state.view === 'killsheet' || state.view === 'drill') && state.activeDeckId === d.deck_id;
+          const st = getDeckTopicStats(d);
+          const best = state.progress.bestScores[d.deck_id];
+          let scoreBadge = '';
+          if (best != null) {
+            const cls = best >= 80 ? '' : best >= 60 ? 'mid' : 'low';
+            scoreBadge = `<span class="score-pill ${cls}" title="Nejlepší výsledek z drilu">${best}%</span>`;
+          }
+          return `
+            <div class="deck-item ${isActive ? 'active' : ''} ${isDone ? 'done' : ''}" data-deck-id="${escapeHtml(d.deck_id)}">
+              <input type="checkbox" class="deck-check" data-toggle-deck="${escapeHtml(d.deck_id)}" ${isDone ? 'checked' : ''} title="Označit kapitolu jako hotovou" />
+              <div class="deck-info">
+                <div class="deck-top">
+                  <span class="deck-num">${escapeHtml(d.deck_id)}</span>
+                  <span class="deck-item-title" title="${escapeHtml(d.title)}">${escapeHtml(d.title)}</span>
+                </div>
+                <div class="deck-meta">
+                  <div class="deck-mini-bar"><div style="width:${st.pct}%"></div></div>
+                  <span>${st.done}/${st.total}</span>
+                  ${scoreBadge}
+                </div>
+              </div>
+            </div>
+          `;
+        }).join('');
+
+        list.querySelectorAll('.deck-item').forEach(el => {
+          el.addEventListener('click', e => {
+            if (e.target.matches('input[type="checkbox"]')) return;
+            stopTimer();
+            state.activeDeckId = el.dataset.deckId;
+            state.view = 'killsheet';
+            state.quiz = null;
+            closeMobileSidebar();
+            renderAll();
+          });
+        });
+
+        list.querySelectorAll('.deck-check').forEach(cb => {
+          cb.addEventListener('change', e => {
+            e.stopPropagation();
+            const id = cb.dataset.toggleDeck;
+            state.progress.decksDone[id] = cb.checked;
+            saveProgress();
+            renderAll();
+          });
+        });
+      }
+
+      // Topbar
+      function renderTopbar() {
+        const titleEl = document.getElementById('topbarTitle');
+        const ctrlEl = document.getElementById('topbarControls');
+
+        if (!state.decks.length) {
+          titleEl.textContent = 'Somatologie · Zkouškový trenažér';
+          ctrlEl.innerHTML = `<button class="btn btn-sm" id="btnHelp">⌨️ Zkratky</button>`;
+          attachHelpBtn();
+          return;
+        }
+
+        if (state.view === 'mock') {
+          titleEl.textContent = '🎯 Zkušební test (20 otázek)';
+          ctrlEl.innerHTML = `
+            <button class="btn btn-sm" id="btnHelp">⌨️ Zkratky</button>
+            <button class="btn btn-sm" id="btnBackToDeck">← Zpět na kapitolu</button>
+          `;
+          attachHelpBtn();
+          document.getElementById('btnBackToDeck').onclick = () => {
+            stopTimer();
+            state.view = 'killsheet';
+            state.quiz = null;
+            renderAll();
+          };
+          return;
+        }
+
+        if (state.view === 'warnings') {
+          titleEl.textContent = '⚠️ Dril varovných témat (Pozor na zkoušku)';
+          ctrlEl.innerHTML = `
+            <button class="btn btn-sm" id="btnHelp">⌨️ Zkratky</button>
+            <button class="btn btn-sm" id="btnBackToDeck">← Zpět na kapitolu</button>
+          `;
+          attachHelpBtn();
+          document.getElementById('btnBackToDeck').onclick = () => {
+            stopTimer();
+            state.view = 'killsheet';
+            state.quiz = null;
+            renderAll();
+          };
+          return;
+        }
+
+        const deck = state.decks.find(d => d.deck_id === state.activeDeckId) || state.decks[0];
+        if (!deck) return;
+        state.activeDeckId = deck.deck_id;
+        const isDone = Boolean(state.progress.decksDone[deck.deck_id]);
+
+        titleEl.textContent = `${deck.deck_id} · ${deck.title}`;
+        ctrlEl.innerHTML = `
+          <div class="tabs">
+            <button class="tab-btn ${state.view === 'killsheet' ? 'active' : ''}" id="tabKillSheet">📄 Kill-Sheet</button>
+            <button class="tab-btn ${state.view === 'drill' ? 'active' : ''}" id="tabDrill">⚡ Dril (${deck.questions.length})</button>
+          </div>
+          <button class="btn btn-sm ${isDone ? 'btn-green' : ''}" id="btnToggleDeckDone">
+            ${isDone ? '✓ Hotovo' : '○ Označit hotovo'}
+          </button>
+          <button class="btn btn-sm" id="btnHelp" title="Klávesové zkratky">⌨️</button>
+        `;
+
+        document.getElementById('tabKillSheet').onclick = () => {
+          stopTimer();
+          state.view = 'killsheet';
+          state.quiz = null;
+          renderAll();
+        };
+        document.getElementById('tabDrill').onclick = () => {
+          state.view = 'drill';
+          startDeckDrill(deck, false);
+        };
+        document.getElementById('btnToggleDeckDone').onclick = () => {
+          state.progress.decksDone[deck.deck_id] = !state.progress.decksDone[deck.deck_id];
+          saveProgress();
+          showToast(state.progress.decksDone[deck.deck_id] ? `Kapitola ${deck.deck_id} označena jako hotová` : `Kapitola ${deck.deck_id} odznačena`);
+          renderAll();
+        };
+        attachHelpBtn();
+      }
+
+      function attachHelpBtn() {
+        const b = document.getElementById('btnHelp');
+        if (b) b.onclick = () => document.getElementById('helpModal').classList.add('open');
+      }
+
+      // Empty State
+      function renderEmptyState() {
+        const content = document.getElementById('content');
+        const fileNotice = state.localFileMode
+          ? `<p style="color:var(--amber);"><strong>Otevřeno lokálně (file://):</strong> prohlížeč blokuje automatické načítání složky <code>data/</code>. Přetáhni své <code>.json</code> soubory přímo do okna, nebo nasaď web na GitHub Pages.</p>`
+          : `<p>Ve složce <code>data/</code> zatím nebyly nalezeny žádné soubory <code>01.json</code> – <code>14.json</code>.</p>`;
+
+        content.innerHTML = `
+          <div class="empty-state">
+            <h2>Připraveno na tvé kapitoly</h2>
+            ${fileNotice}
+            <div class="code-snippet">repo/<br>├── index.html<br>└── data/<br>    ├── 01.json<br>    ├── 02.json<br>    └── ... až 14.json</div>
+            <p>Stačí přidat nové <code>XX.json</code> soubory z AI Studia do složky <code>data/</code> a provést <code>git push</code>. Můžeš je také okamžitě přetáhnout myší do tohoto okna.</p>
+            <div style="display:flex; justify-content:center; gap:10px; flex-wrap:wrap; margin-top:16px;">
+              <button class="btn btn-primary" id="emptyLoadBtn">📂 Vybrat JSON soubory</button>
+              <button class="btn" id="emptyPasteBtn">📋 Vložit JSON ze schránky</button>
+              <button class="btn" id="emptyDemoBtn">🧪 Vyzkoušet ukázkovou kapitolu</button>
+            </div>
+          </div>
+        `;
+
+        document.getElementById('emptyLoadBtn').onclick = () => document.getElementById('fileInput').click();
+        document.getElementById('emptyPasteBtn').onclick = () => openPasteModal();
+        document.getElementById('emptyDemoBtn').onclick = () => loadDemoDeck();
+      }
+
+      // Kill-Sheet View
+      function renderKillSheet(deck) {
+        const content = document.getElementById('content');
+        const stats = getDeckTopicStats(deck);
+        const hide = state.hideCompleted;
+
+        const isChecked = (key) => Boolean(state.progress.topicsDone[key]);
+
+        const renderSection = (title, colorClass, icon, items, keyPrefix, renderItem) => {
+          if (!items.length) return '';
+          const visible = items
+            .map((item, idx) => ({ item, idx, key: `${deck.deck_id}:${keyPrefix}:${idx}` }))
+            .filter(x => !hide || !isChecked(x.key));
+          const doneCnt = items.filter((_, idx) => isChecked(`${deck.deck_id}:${keyPrefix}:${idx}`)).length;
+
+          const bodyHtml = visible.length
+            ? visible.map(x => renderItem(x.item, x.key, isChecked(x.key))).join('')
+            : `<div style="font-size:0.85rem; color:var(--text-muted); padding:8px 4px;">Všechna témata v této sekci jsou splněna ✓</div>`;
+
+          const wrapperClass = keyPrefix === 'num' ? 'num-grid' : 'card-stack';
+          return `
+            <section class="section">
+              <div class="section-header">
+                <h2 class="section-title ${colorClass}">${icon} ${title}</h2>
+                <span class="section-count">${doneCnt} / ${items.length}</span>
+              </div>
+              <div class="${wrapperClass}">${bodyHtml}</div>
+            </section>
+          `;
+        };
+
+        const alertsHtml = renderSection('Pozor na zkoušku', 'red', '⚠️', deck.exam_alerts, 'alert', (a, key, chk) => `
+          <label class="topic-card alert-card ${chk ? 'checked' : ''}">
+            <input type="checkbox" class="topic-checkbox" data-topic-key="${escapeHtml(key)}" ${chk ? 'checked' : ''} />
+            <div class="topic-body">
+              <div class="topic-heading">${escapeHtml(a.topic || '')}</div>
+              <div class="topic-text">${escapeHtml(a.detail || '')}</div>
+            </div>
+          </label>
+        `);
+
+        const factsHtml = renderSection('Klíčové pojmy a mechanismy', 'blue', '🧠', deck.core_facts, 'fact', (f, key, chk) => `
+          <label class="topic-card ${chk ? 'checked' : ''}">
+            <input type="checkbox" class="topic-checkbox" data-topic-key="${escapeHtml(key)}" ${chk ? 'checked' : ''} />
+            <div class="topic-body">
+              <div class="topic-heading">${escapeHtml(f.concept || '')}</div>
+              <div class="topic-text">${escapeHtml(f.what_to_know || '')}</div>
+              ${f.cs_hook_or_mnemonic ? `<div class="hook-box"><span class="hook-tag">💡 Analogie / Mnemo:</span>${escapeHtml(f.cs_hook_or_mnemonic)}</div>` : ''}
+            </div>
+          </label>
+        `);
+
+        const vsHtml = renderSection('Srovnání X vs. Y', 'purple', '⚖️', deck.vs_pairs, 'vs', (v, key, chk) => `
+          <label class="topic-card ${chk ? 'checked' : ''}">
+            <input type="checkbox" class="topic-checkbox" data-topic-key="${escapeHtml(key)}" ${chk ? 'checked' : ''} />
+            <div class="topic-body">
+              <div class="vs-grid">
+                <div class="vs-side">
+                  <div class="vs-term">${escapeHtml(v.left_term || '')}</div>
+                  <div class="vs-desc">${escapeHtml(v.left_desc || '')}</div>
+                </div>
+                <div class="vs-side">
+                  <div class="vs-term">${escapeHtml(v.right_term || '')}</div>
+                  <div class="vs-desc">${escapeHtml(v.right_desc || '')}</div>
+                </div>
+              </div>
+              ${v.key_difference ? `<div class="vs-diff"><strong>Klíčový rozdíl:</strong> ${escapeHtml(v.key_difference)}</div>` : ''}
+            </div>
+          </label>
+        `);
+
+        const numsHtml = renderSection('Čísla a hodnoty na zkoušku', 'green', '🔢', deck.must_know_numbers, 'num', (n, key, chk) => `
+          <label class="num-card ${chk ? 'checked' : ''}">
+            <input type="checkbox" class="topic-checkbox" data-topic-key="${escapeHtml(key)}" ${chk ? 'checked' : ''} />
+            <div class="topic-body">
+              <div class="num-metric">${escapeHtml(n.metric || '')}</div>
+              <div class="num-val">${escapeHtml(n.value || '')}</div>
+              ${n.context ? `<div class="num-ctx">${escapeHtml(n.context)}</div>` : ''}
+            </div>
+          </label>
+        `);
+
+        const trapsHtml = renderSection('Typické testové chytáky', 'amber', '🪤', deck.traps, 'trap', (t, key, chk) => `
+          <label class="topic-card trap-card ${chk ? 'checked' : ''}">
+            <input type="checkbox" class="topic-checkbox" data-topic-key="${escapeHtml(key)}" ${chk ? 'checked' : ''} />
+            <div class="topic-body">
+              <div class="topic-text">${escapeHtml(typeof t === 'string' ? t : (t.detail || JSON.stringify(t)))}</div>
+            </div>
+          </label>
+        `);
+
+        content.innerHTML = `
+          <div class="ks-toolbar">
+            <div class="ks-toolbar-left">
+              <span>Probráno: <strong>${stats.done} / ${stats.total}</strong> (${stats.pct} %)</span>
+              <label class="toggle-label">
+                <input type="checkbox" id="toggleHideCompleted" ${hide ? 'checked' : ''} />
+                Skrýt hotové položky
+              </label>
+            </div>
+            <div style="display:flex; gap:8px; flex-wrap:wrap;">
+              <button class="btn btn-sm" id="btnCheckAll">✓ Zaškrtnout vše</button>
+              <button class="btn btn-sm" id="btnUncheckAll">○ Odznačit vše</button>
+              <button class="btn btn-sm btn-primary" id="btnStartDrillTop" ${deck.questions.length ? '' : 'disabled'}>⚡ Spustit dril (${deck.questions.length})</button>
+            </div>
+          </div>
+
+          ${alertsHtml}
+          ${factsHtml}
+          ${vsHtml}
+          ${numsHtml}
+          ${trapsHtml}
+
+          ${deck.questions.length ? `
+            <div style="display:flex; justify-content:center; margin: 28px 0 12px;">
+              <button class="btn btn-primary" id="btnStartDrillBottom" style="padding:12px 24px; font-size:0.96rem;">
+                ⚡ Přejít na dril otázek (${deck.questions.length} otázek) →
+              </button>
+            </div>
+          ` : ''}
+        `;
+
+        document.getElementById('toggleHideCompleted').onchange = e => {
+          state.hideCompleted = e.target.checked;
+          renderKillSheet(deck);
+        };
+
+        document.getElementById('btnCheckAll').onclick = () => {
+          getTopicKeys(deck).forEach(k => { state.progress.topicsDone[k] = true; });
+          saveProgress();
+          renderAll();
+        };
+
+        document.getElementById('btnUncheckAll').onclick = () => {
+          getTopicKeys(deck).forEach(k => { delete state.progress.topicsDone[k]; });
+          saveProgress();
+          renderAll();
+        };
+
+        const goDrill = () => {
+          state.view = 'drill';
+          startDeckDrill(deck, false);
+        };
+        const topBtn = document.getElementById('btnStartDrillTop');
+        const botBtn = document.getElementById('btnStartDrillBottom');
+        if (topBtn) topBtn.onclick = goDrill;
+        if (botBtn) botBtn.onclick = goDrill;
+
+        content.querySelectorAll('.topic-checkbox').forEach(cb => {
+          cb.addEventListener('change', () => {
+            const key = cb.dataset.topicKey;
+            if (cb.checked) state.progress.topicsDone[key] = true;
+            else delete state.progress.topicsDone[key];
+            saveProgress();
+            renderSidebar();
+            renderKillSheet(deck);
+          });
+        });
+      }
+
+      // Quiz Engine (shared by Per-Deck Drill, Mock Exam, and Warning Drill)
+      function startQuizSession({ mode, deckId = null, title, questions, instantFeedback = true, round = 1, isFullDeckRun = false, useTimer = false }) {
+        stopTimer();
+        state.quiz = {
+          mode,
+          deckId,
+          title,
+          questions: shuffle(questions),
+          index: 0,
+          answers: {}, // idx -> chosen option key
+          missed: [],
+          correctCount: 0,
+          wrongCount: 0,
+          instantFeedback,
+          round,
+          isFullDeckRun,
+          finished: false,
+          elapsedSec: 0,
+          useTimer
+        };
+        if (useTimer) {
+          state.timerInterval = setInterval(() => {
+            if (state.quiz && !state.quiz.finished) {
+              state.quiz.elapsedSec++;
+              const tEl = document.getElementById('quizTimer');
+              if (tEl) tEl.textContent = `⏱ ${formatTime(state.quiz.elapsedSec)}`;
+            }
+          }, 1000);
+        }
+        renderAll();
+      }
+
+      function startDeckDrill(deck, onlyWarnings = false) {
+        const pool = onlyWarnings
+          ? deck.questions.filter(q => q.is_warning_topic)
+          : deck.questions;
+        if (!pool.length) {
+          showToast('V této kapitole nejsou žádné odpovídající otázky.');
+          renderAll();
+          return;
+        }
+        startQuizSession({
+          mode: 'drill',
+          deckId: deck.deck_id,
+          title: deck.title,
+          questions: pool,
+          instantFeedback: true,
+          round: 1,
+          isFullDeckRun: !onlyWarnings,
+          useTimer: false
+        });
+      }
+
+      function buildMockQuestions(targetCount = 20) {
+        const decksWithQ = state.decks.filter(d => d.questions.length > 0);
+        if (!decksWithQ.length) return [];
+
+        const pools = decksWithQ.map(d => shuffle(d.questions));
+        const selected = [];
+
+        // Stratified round-robin: 1 question per deck first, then 2nd round, etc.
+        let added = true;
+        while (selected.length < targetCount && added) {
+          added = false;
+          const order = shuffle(pools);
+          for (const pool of order) {
+            if (selected.length >= targetCount) break;
+            if (pool.length > 0) {
+              selected.push(pool.pop());
+              added = true;
+            }
+          }
+        }
+        return shuffle(selected);
+      }
+
+      function startMockExam(instantFeedback = true) {
+        const qs = buildMockQuestions(20);
+        if (!qs.length) return;
+        state.view = 'mock';
+        startQuizSession({
+          mode: 'mock',
+          title: 'Zkušební test (20 otázek)',
+          questions: qs,
+          instantFeedback,
+          round: 1,
+          isFullDeckRun: false,
+          useTimer: true
+        });
+      }
+
+      function startWarningDrill() {
+        const qs = state.decks.flatMap(d => d.questions.filter(q => q.is_warning_topic));
+        if (!qs.length) {
+          showToast('Žádná varovná témata k procvičení.');
+          return;
+        }
+        state.view = 'warnings';
+        startQuizSession({
+          mode: 'warnings',
+          title: 'Dril varovných témat',
+          questions: qs,
+          instantFeedback: true,
+          round: 1,
+          isFullDeckRun: false,
+          useTimer: false
+        });
+      }
+
+      function selectOption(optKey) {
+        const qz = state.quiz;
+        if (!qz || qz.finished) return;
+        if (qz.instantFeedback && qz.answers[qz.index]) return;
+
+        const q = qz.questions[qz.index];
+        qz.answers[qz.index] = optKey;
+
+        if (qz.instantFeedback) {
+          if (optKey === q.correct) {
+            qz.correctCount++;
+          } else {
+            qz.wrongCount++;
+            qz.missed.push(q);
+          }
+          renderQuiz();
+        } else {
+          // Deferred feedback mode (optional mock exam mode): advance immediately or allow changing
+          renderQuiz();
+        }
+      }
+
+      function nextQuestion() {
+        const qz = state.quiz;
+        if (!qz || qz.finished) return;
+        if (!qz.answers[qz.index]) return;
+
+        if (qz.index + 1 < qz.questions.length) {
+          qz.index++;
+          renderQuiz();
+        } else {
+          finishQuiz();
+        }
+      }
+
+      function finishQuiz() {
+        const qz = state.quiz;
+        if (!qz) return;
+        stopTimer();
+
+        if (!qz.instantFeedback) {
+          qz.correctCount = 0;
+          qz.wrongCount = 0;
+          qz.missed = [];
+          qz.questions.forEach((q, i) => {
+            if (qz.answers[i] === q.correct) qz.correctCount++;
+            else {
+              qz.wrongCount++;
+              qz.missed.push(q);
+            }
+          });
+        }
+
+        qz.finished = true;
+
+        // Save best score for full first-round deck drill
+        if (qz.mode === 'drill' && qz.isFullDeckRun && qz.round === 1 && qz.deckId) {
+          const pct = Math.round((qz.correctCount / qz.questions.length) * 100);
+          const prev = state.progress.bestScores[qz.deckId] || 0;
+          if (pct >= prev) {
+            state.progress.bestScores[qz.deckId] = pct;
+            saveProgress();
+          }
+        }
+
+        renderSidebar();
+        renderQuiz();
+      }
+
+      function retryMissed() {
+        const qz = state.quiz;
+        if (!qz || !qz.missed.length) return;
+        startQuizSession({
+          mode: qz.mode,
+          deckId: qz.deckId,
+          title: qz.title,
+          questions: qz.missed,
+          instantFeedback: true,
+          round: qz.round + 1,
+          isFullDeckRun: false,
+          useTimer: qz.useTimer
+        });
+      }
+
+      function renderQuiz() {
+        const content = document.getElementById('content');
+        const qz = state.quiz;
+        if (!qz) return;
+
+        if (qz.finished) {
+          renderQuizSummary();
+          return;
+        }
+
+        const q = qz.questions[qz.index];
+        const chosen = qz.answers[qz.index];
+        const answered = Boolean(chosen);
+        const isCorrect = chosen === q.correct;
+        const pctProgress = Math.round(((qz.index + (answered ? 1 : 0)) / qz.questions.length) * 100);
+
+        // Mode controls
+        let modeControlsHtml = '';
+        if (qz.mode === 'mock') {
+          modeControlsHtml = `
+            <label class="toggle-label" title="Přepne okamžité zobrazení správné odpovědi vs. vyhodnocení až na konci testu">
+              <input type="checkbox" id="toggleMockInstant" ${qz.instantFeedback ? 'checked' : ''} />
+              Okamžitá zpětná vazba
+            </label>
+          `;
+        } else if (qz.mode === 'drill') {
+          const deck = state.decks.find(d => d.deck_id === qz.deckId);
+          const warnCnt = deck ? deck.questions.filter(x => x.is_warning_topic).length : 0;
+          if (warnCnt > 0 && qz.round === 1) {
+            modeControlsHtml = `
+              <button class="btn btn-sm ${qz.isFullDeckRun ? '' : 'btn-danger-soft'}" id="btnFilterWarnDeck">
+                ${qz.isFullDeckRun ? `⚠️ Jen varování (${warnCnt})` : `Všechny otázky (${deck.questions.length})`}
+              </button>
+            `;
+          }
+        }
+
+        const optionsHtml = ['A', 'B', 'C', 'D'].map(key => {
+          let cls = '';
+          if (answered) {
+            if (qz.instantFeedback) {
+              if (key === q.correct) cls = 'correct';
+              else if (key === chosen) cls = 'wrong';
+            } else if (key === chosen) {
+              cls = 'selected';
+            }
+          }
+          return `
+            <button class="option-btn ${cls}" data-opt="${key}" ${answered && qz.instantFeedback ? 'disabled' : ''}>
+              <span class="option-key">${key}</span>
+              <span>${escapeHtml(q.options[key])}</span>
+            </button>
+          `;
+        }).join('');
+
+        let feedbackHtml = '';
+        if (answered && qz.instantFeedback) {
+          const deckTag = (qz.mode === 'mock' || qz.mode === 'warnings')
+            ? `<div style="font-size:0.78rem; color:var(--text-muted); margin-top:6px;">Zdroj: Kapitola ${escapeHtml(q.deck_id)} – ${escapeHtml(q.deck_title)}</div>`
+            : '';
+          feedbackHtml = `
+            <div class="explanation-box ${isCorrect ? 'is-correct' : 'is-wrong'}">
+              <div class="explanation-title">${isCorrect ? '✓ Správně!' : `✕ Chybně — správná odpověď je ${q.correct}`}</div>
+              <div>${escapeHtml(q.explanation || 'Bez doplňujícího vysvětlení.')}</div>
+              ${deckTag}
+            </div>
+          `;
+        }
+
+        content.innerHTML = `
+          <div class="quiz-wrap">
+            <div class="quiz-header-bar">
+              <div class="quiz-badges">
+                <span class="pill blue">Otázka ${qz.index + 1} / ${qz.questions.length}</span>
+                ${qz.round > 1 ? `<span class="pill amber">🔁 Kolo ${qz.round} · Oprava chyb</span>` : ''}
+                ${q.is_warning_topic ? `<span class="pill red">⚠️ Pozor na zkoušku</span>` : ''}
+                ${qz.instantFeedback ? `<span class="pill green">✓ ${qz.correctCount}</span><span class="pill red">✕ ${qz.wrongCount}</span>` : ''}
+                ${qz.useTimer ? `<span class="pill" id="quizTimer">⏱ ${formatTime(qz.elapsedSec)}</span>` : ''}
+              </div>
+              <div style="display:flex; align-items:center; gap:8px;">
+                ${modeControlsHtml}
+                <button class="btn btn-sm" id="btnRestartQuiz">↺ Znovu</button>
+              </div>
+            </div>
+
+            <div class="progress-track" style="margin-bottom:16px; height:7px;">
+              <div class="progress-fill" style="width:${pctProgress}%"></div>
+            </div>
+
+            <div class="question-card">
+              <div class="question-text">${escapeHtml(q.question)}</div>
+              <div class="options-list">${optionsHtml}</div>
+              ${feedbackHtml}
+              <div class="quiz-footer">
+                <span class="kbd-hint">Zkratky: <kbd>A</kbd>–<kbd>D</kbd> / <kbd>1</kbd>–<kbd>4</kbd> volba · <kbd>Enter</kbd> / <kbd>Mezerník</kbd> další</span>
+                <button class="btn btn-primary" id="btnNextQ" ${answered ? '' : 'disabled'}>
+                  ${qz.index + 1 === qz.questions.length ? 'Vyhodnotit →' : 'Další otázka →'}
+                </button>
+              </div>
+            </div>
+          </div>
+        `;
+
+        content.querySelectorAll('.option-btn').forEach(btn => {
+          btn.onclick = () => selectOption(btn.dataset.opt);
+        });
+
+        document.getElementById('btnNextQ').onclick = () => nextQuestion();
+
+        document.getElementById('btnRestartQuiz').onclick = () => {
+          if (qz.mode === 'mock') startMockExam(qz.instantFeedback);
+          else if (qz.mode === 'warnings') startWarningDrill();
+          else {
+            const deck = state.decks.find(d => d.deck_id === qz.deckId);
+            if (deck) startDeckDrill(deck, !qz.isFullDeckRun);
+          }
+        };
+
+        const toggleMock = document.getElementById('toggleMockInstant');
+        if (toggleMock) {
+          toggleMock.onchange = e => {
+            startMockExam(e.target.checked);
+            showToast(e.target.checked ? 'Zkušební test: okamžitá zpětná vazba' : 'Zkušební test: vyhodnocení až na konci');
+          };
+        }
+
+        const btnFilterWarn = document.getElementById('btnFilterWarnDeck');
+        if (btnFilterWarn) {
+          btnFilterWarn.onclick = () => {
+            const deck = state.decks.find(d => d.deck_id === qz.deckId);
+            if (deck) startDeckDrill(deck, qz.isFullDeckRun);
+          };
+        }
+      }
+
+      function renderQuizSummary() {
+        const content = document.getElementById('content');
+        const qz = state.quiz;
+        const total = qz.questions.length;
+        const pct = total ? Math.round((qz.correctCount / total) * 100) : 0;
+        const scoreCls = pct >= 80 ? 'good' : pct >= 60 ? 'mid' : 'bad';
+
+        const headline = qz.missed.length === 0
+          ? '🎉 100 % bez jediné chyby!'
+          : pct >= 75
+            ? 'Solidní výsledek — pojď dorazit chyby'
+            : 'Chce to ještě jedno kolo na chyby';
+
+        // Per-deck breakdown for mock exam
+        let breakdownHtml = '';
+        if (qz.mode === 'mock' || qz.mode === 'warnings') {
+          const map = {};
+          qz.questions.forEach((q, i) => {
+            const key = `${q.deck_id} · ${q.deck_title}`;
+            if (!map[key]) map[key] = { ok: 0, total: 0 };
+            map[key].total++;
+            if (qz.answers[i] === q.correct) map[key].ok++;
+          });
+          const rows = Object.entries(map)
+            .sort((a, b) => a[0].localeCompare(b[0], 'cs', { numeric: true }))
+            .map(([label, s]) => {
+              const bad = s.ok < s.total;
+              return `<div style="display:flex; justify-content:space-between; padding:6px 10px; border-bottom:1px solid var(--border); font-size:0.86rem;">
+                <span>${escapeHtml(label)}</span>
+                <strong style="color:${bad ? 'var(--red)' : 'var(--green)'};">${s.ok} / ${s.total}</strong>
+              </div>`;
+            }).join('');
+          breakdownHtml = `
+            <div style="margin-top:20px; text-align:left; background:var(--bg-elevated); border:1px solid var(--border); border-radius:var(--radius-sm); overflow:hidden;">
+              <div style="padding:8px 10px; font-weight:700; font-size:0.82rem; text-transform:uppercase; color:var(--text-muted); border-bottom:1px solid var(--border);">Přehled podle kapitol</div>
+              ${rows}
+            </div>
+          `;
+        }
+
+        const missedReviewHtml = qz.missed.length ? `
+          <div class="review-list">
+            <h3 style="font-size:0.95rem; color:var(--red);">Chybně zodpovězené otázky (${qz.missed.length}):</h3>
+            ${qz.questions.map((q, i) => {
+              const chosen = qz.answers[i];
+              if (chosen === q.correct) return '';
+              return `
+                <div class="review-item">
+                  <div style="font-weight:700; margin-bottom:5px;">${escapeHtml(q.question)}</div>
+                  <div style="color:var(--red); margin-bottom:2px;">Tvoje odpověď (${escapeHtml(chosen)}): ${escapeHtml(q.options[chosen] || '')}</div>
+                  <div style="color:var(--green); margin-bottom:6px;">Správně (${escapeHtml(q.correct)}): ${escapeHtml(q.options[q.correct] || '')}</div>
+                  <div style="color:var(--text-muted); font-size:0.84rem;">${escapeHtml(q.explanation)}</div>
+                </div>
+              `;
+            }).join('')}
+          </div>
+        ` : '';
+
+        const canMarkDone = qz.mode === 'drill' && qz.deckId && !state.progress.decksDone[qz.deckId] && qz.missed.length === 0;
+
+        content.innerHTML = `
+          <div class="quiz-wrap">
+            <div class="summary-card">
+              <div class="pill ${scoreCls === 'good' ? 'green' : scoreCls === 'mid' ? 'amber' : 'red'}">
+                ${qz.round > 1 ? `Kolo ${qz.round} dokončeno` : 'Dokončeno'} ${qz.useTimer ? `· ⏱ ${formatTime(qz.elapsedSec)}` : ''}
+              </div>
+              <div class="summary-score ${scoreCls}">${pct} %</div>
+              <h2 style="font-size:1.15rem; margin-bottom:4px;">${headline}</h2>
+              <p style="color:var(--text-muted); font-size:0.92rem;">Správně: <strong>${qz.correctCount}</strong> z ${total} · Chybně: <strong>${qz.wrongCount}</strong></p>
+
+              <div class="summary-actions">
+                ${qz.missed.length > 0 ? `<button class="btn btn-primary" id="btnRetryMissed">🔁 Zopakovat jen chyby (${qz.missed.length}) <kbd style="margin-left:4px;">R</kbd></button>` : ''}
+                ${canMarkDone ? `<button class="btn btn-green" id="btnMarkDoneFinish">✓ Označit kapitolu jako hotovou</button>` : ''}
+                <button class="btn" id="btnRestartAll">↺ Celý test znovu</button>
+                ${qz.mode === 'drill' ? `<button class="btn" id="btnBackKS">📄 Zpět na Kill-Sheet</button>` : ''}
+              </div>
+
+              ${breakdownHtml}
+              ${missedReviewHtml}
+            </div>
+          </div>
+        `;
+
+        const btnRetry = document.getElementById('btnRetryMissed');
+        if (btnRetry) btnRetry.onclick = () => retryMissed();
+
+        const btnMark = document.getElementById('btnMarkDoneFinish');
+        if (btnMark) {
+          btnMark.onclick = () => {
+            state.progress.decksDone[qz.deckId] = true;
+            saveProgress();
+            showToast(`Kapitola ${qz.deckId} označena jako hotová!`);
+            renderAll();
+          };
+        }
+
+        document.getElementById('btnRestartAll').onclick = () => {
+          if (qz.mode === 'mock') startMockExam(qz.instantFeedback);
+          else if (qz.mode === 'warnings') startWarningDrill();
+          else {
+            const deck = state.decks.find(d => d.deck_id === qz.deckId);
+            if (deck) startDeckDrill(deck, false);
+          }
+        };
+
+        const btnKS = document.getElementById('btnBackKS');
+        if (btnKS) {
+          btnKS.onclick = () => {
+            state.view = 'killsheet';
+            state.quiz = null;
+            renderAll();
+          };
+        }
+      }
+
+      // Main render dispatcher
+      function renderAll() {
+        renderSidebar();
+        renderTopbar();
+
+        if (!state.decks.length) {
+          renderEmptyState();
+          return;
+        }
+
+        if (state.view === 'killsheet') {
+          const deck = state.decks.find(d => d.deck_id === state.activeDeckId) || state.decks[0];
+          renderKillSheet(deck);
+        } else {
+          renderQuiz();
+        }
+      }
+
+      // Built-in demo deck so user can test immediately before adding files
+      function loadDemoDeck() {
+        const demo = {
+          deck_id: '11',
+          title: 'Vylučovací soustava (Ukázka)',
+          exam_alerts: [
+            {
+              topic: 'Nefron × Neuron',
+              detail: 'Nefron je základní funkční jednotka ledviny (tělísko + tubuly), zatímco neuron je nervová buňka.'
+            },
+            {
+              topic: 'Vas afferens × Vas efferens',
+              detail: 'Obě jsou tepénky (arterioly) u glomerulu: vas afferens je přívodná, vas efferens je odvodná a užší (tvoří filtrační tlak).'
+            },
+            {
+              topic: 'Oligurie × Anurie',
+              detail: 'Normální diuréza je 1–1,5 l/24 h. Oligurie < 500 ml/24 h, anurie < 100 ml/24 h.'
+            }
+          ],
+          core_facts: [
+            {
+              concept: 'Sběrný kanálek NENÍ součástí nefronu',
+              what_to_know: 'Nefron tvoří pouze Malpigiho tělísko + proximální tubulus + Henleova klička + distální tubulus. Do jednoho sběrného kanálku ústí 5–10 nefronů.',
+              cs_hook_or_mnemonic: 'Nefron = lokální worker node; sběrný kanálek = sdílená sběrnice (bus) pro více workerů.'
+            },
+            {
+              concept: 'Systém RAAS (Renin–Angiotenzin–Aldosteron)',
+              what_to_know: 'Při poklesu TK uvolní juxtaglomerulární aparát renin → angiotenzin I → ACE → angiotenzin II (vazokonstrikce + aldosteron + ADH → retence Na⁺ a vody → vzestup TK).',
+              cs_hook_or_mnemonic: 'Klasický záporný feedback controller (PID loop), který drží systémový tlak nad minimálním prahem.'
+            },
+            {
+              concept: 'Glomerulární filtrace vs. tubulární resorpce',
+              what_to_know: 'Denně vznikne ~180 l primární moči (bez bílkovin a buněk), 99 % se vstřebá zpět (75 % v proximálním tubulu) → 1–1,5 l definitivní moči.',
+              cs_hook_or_mnemonic: 'Hloupý full-dump filtr (vyhodí vše pod určitou velikost) následovaný selektivním whitelistem zpět do krve.'
+            }
+          ],
+          vs_pairs: [
+            {
+              left_term: 'ADH (antidiuretický hormon)',
+              left_desc: 'Ze zadního laloku hypofýzy; působí ve sběrném kanálku a distálním tubulu.',
+              right_term: 'Aldosteron',
+              right_desc: 'Z kůry nadledvin; reguluje minerály v distálním tubulu.',
+              key_difference: 'ADH řídí čistě zpětnou resorpci VODY; Aldosteron zvyšuje resorpci Na⁺ (a vylučování K⁺).'
+            }
+          ],
+          must_know_numbers: [
+            { metric: 'Primární moč (GF)', value: '150–200 l / den', context: 'cca 180 l/den, plazma bez proteinů' },
+            { metric: 'Definitivní moč (diuréza)', value: '1–1,5 l / 24 h', context: '99 % filtrátu se vstřebá zpět' },
+            { metric: 'Ledvinný práh pro glukózu', value: '~10 mmol/l', context: 'nad tuto hodnotu vzniká glykosurie' },
+            { metric: 'Fyziologická kapacita měchýře', value: '200–300 ml', context: 'první nucení na močení (celková 500–700 ml)' }
+          ],
+          traps: [
+            'V definitivní moči se normálně nevyskytuje ani glukóza, ani bílkoviny (obojí = 0 %).',
+            'Oba pojmy vas afferens a vas efferens jsou tepénky (arterioly), NE tepna a žíla.',
+            'Zevní svěrač močové trubice je z příčně pruhované svaloviny (ovládaný vůlí), vnitřní z hladké.'
+          ],
+          questions: [
+            {
+              id: 1,
+              question: 'Které tvrzení o cévách glomerulu (vas afferens a vas efferens) je správné?',
+              options: {
+                A: 'Vas afferens je přívodná tepénka a vas efferens je odvodná žilka.',
+                B: 'Obě jsou tepénky; vas afferens krev přivádí a vas efferens odvádí.',
+                C: 'Obě jsou odvodné tepénky regulující filtrační tlak.',
+                D: 'Vas afferens krev z glomerulu odvádí a vas efferens ji přivádí.'
+              },
+              correct: 'B',
+              explanation: 'Obě cévy u glomerulu jsou tepénky (arterioly): vas afferens je přívodná, vas efferens odvodná (užší → vytváří filtrační tlak).',
+              is_warning_topic: true
+            },
+            {
+              id: 2,
+              question: 'Která struktura NEPATŘÍ přímo do stavby nefronu?',
+              options: {
+                A: 'Proximální stočený kanálek',
+                B: 'Henleova klička',
+                C: 'Sběrný kanálek (tubulus colligens)',
+                D: 'Bowmanovo pouzdro'
+              },
+              correct: 'C',
+              explanation: 'Sběrný kanálek není součástí nefronu — tvoří začátek nitroledvinných odvodných cest a ústí do něj 5–10 nefronů.',
+              is_warning_topic: false
+            },
+            {
+              id: 3,
+              question: 'Jaká hodnota diurézy odpovídá definici anurie?',
+              options: {
+                A: 'Méně než 500 ml / hod',
+                B: 'Méně než 500 ml / 24 hod',
+                C: 'Méně než 100 ml / 24 hod',
+                D: 'Méně než 1 000 ml / 24 hod'
+              },
+              correct: 'C',
+              explanation: 'Anurie je zástava tvorby moči pod 100 ml za 24 hodin. Hodnota pod 500 ml / 24 hod je oligurie.',
+              is_warning_topic: true
+            }
+          ]
+        };
+        const normalized = normalizeDeck(demo, 'ukázka');
+        upsertDeck(normalized);
+        state.activeDeckId = normalized.deck_id;
+        state.view = 'killsheet';
+        showToast('Načtena ukázková kapitola 11');
+        renderAll();
+      }
+
+      // Modals & Mobile Sidebar
+      function openPasteModal() {
+        document.getElementById('pasteTextarea').value = '';
+        document.getElementById('pasteModal').classList.add('open');
+        setTimeout(() => document.getElementById('pasteTextarea').focus(), 50);
+      }
+
+      function closeModals() {
+        document.getElementById('pasteModal').classList.remove('open');
+        document.getElementById('helpModal').classList.remove('open');
+      }
+
+      function closeMobileSidebar() {
+        document.getElementById('sidebar').classList.remove('open');
+        document.getElementById('sidebarBackdrop').classList.remove('open');
+      }
+
+      // Event Listeners
+      document.getElementById('themeBtn').onclick = () => {
+        const cur = document.documentElement.getAttribute('data-theme');
+        applyTheme(cur === 'dark' ? 'light' : 'dark');
+      };
+
+      document.getElementById('mobileMenuBtn').onclick = () => {
+        document.getElementById('sidebar').classList.toggle('open');
+        document.getElementById('sidebarBackdrop').classList.toggle('open');
+      };
+      document.getElementById('sidebarBackdrop').onclick = closeMobileSidebar;
+
+      document.getElementById('btnLoadFiles').onclick = () => document.getElementById('fileInput').click();
+      document.getElementById('fileInput').onchange = e => {
+        if (e.target.files.length) handleFiles(e.target.files);
+        e.target.value = '';
+      };
+
+      document.getElementById('btnPasteJson').onclick = openPasteModal;
+      document.getElementById('closePasteModal').onclick = closeModals;
+      document.getElementById('cancelPasteBtn').onclick = closeModals;
+      document.getElementById('closeHelpModal').onclick = closeModals;
+
+      document.getElementById('confirmPasteBtn').onclick = () => {
+        const text = document.getElementById('pasteTextarea').value;
+        if (!text.trim()) return;
+        try {
+          const parsed = parseLooseJson(text);
+          const deck = normalizeDeck(parsed, 'vloženo');
+          upsertDeck(deck);
+          state.activeDeckId = deck.deck_id;
+          state.view = 'killsheet';
+          state.quiz = null;
+          closeModals();
+          showToast(`Načtena kapitola ${deck.deck_id} – ${deck.title}`);
+          renderAll();
+        } catch (err) {
+          showToast(`Neplatný JSON: ${err.message}`);
+        }
+      };
+
+      document.getElementById('btnMockExam').onclick = () => {
+        closeMobileSidebar();
+        startMockExam(true);
+      };
+
+      document.getElementById('btnWarningDrill').onclick = () => {
+        closeMobileSidebar();
+        startWarningDrill();
+      };
+
+      document.getElementById('btnResetProgress').onclick = () => {
+        if (!confirm('Opravdu chceš smazat všechny odškrtnuté kapitoly, témata a nejlepší výsledky?')) return;
+        state.progress = { decksDone: {}, topicsDone: {}, bestScores: {} };
+        saveProgress();
+        showToast('Postup byl resetován');
+        renderAll();
+      };
+
+      // Drag and drop anywhere
+      let dragDepth = 0;
+      const overlay = document.getElementById('dropOverlay');
+      window.addEventListener('dragenter', e => {
+        e.preventDefault();
+        dragDepth++;
+        overlay.classList.add('visible');
+      });
+      window.addEventListener('dragover', e => e.preventDefault());
+      window.addEventListener('dragleave', () => {
+        dragDepth--;
+        if (dragDepth <= 0) {
+          dragDepth = 0;
+          overlay.classList.remove('visible');
+        }
+      });
+      window.addEventListener('drop', e => {
+        e.preventDefault();
+        dragDepth = 0;
+        overlay.classList.remove('visible');
+        if (e.dataTransfer && e.dataTransfer.files.length) {
+          handleFiles(e.dataTransfer.files);
+        }
+      });
+
+      // Keyboard shortcuts
+      window.addEventListener('keydown', e => {
+        const tag = (e.target && e.target.tagName || '').toLowerCase();
+        if (tag === 'textarea' || tag === 'input') {
+          if (e.key === 'Escape') closeModals();
+          return;
+        }
+        if (e.key === 'Escape') {
+          closeModals();
+          closeMobileSidebar();
+          return;
+        }
+
+        const qz = state.quiz;
+        if (!qz) return;
+
+        if (qz.finished) {
+          if (e.key.toLowerCase() === 'r' && qz.missed.length > 0) {
+            e.preventDefault();
+            retryMissed();
+          }
+          return;
+        }
+
+        const keyMap = { '1': 'A', '2': 'B', '3': 'C', '4': 'D', 'a': 'A', 'b': 'B', 'c': 'C', 'd': 'D' };
+        const mapped = keyMap[e.key.toLowerCase()];
+        if (mapped) {
+          e.preventDefault();
+          selectOption(mapped);
+          return;
+        }
+
+        if (e.key === 'Enter' || e.key === ' ') {
+          if (qz.answers[qz.index]) {
+            e.preventDefault();
+            nextQuestion();
+          }
+        }
+      });
+
+      // Init
+      initTheme();
+      loadFromDataFolder();
+    })();
+  </script>
+</body>
+</html>
