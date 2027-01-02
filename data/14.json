@@ -4,149 +4,239 @@
   "exam_alerts": [
     {
       "topic": "Mozkomíšní pleny a mozkomíšní mok",
-      "detail": "CNS kryjí zevnitř ven pia mater (cévnatá, vniká do brázd), arachnoidea (nesleduje záhyby, hlavní místo vstřebávání moku) a dura mater (tvrdá plena, v páteři durální vak po S2). Mezi arachnoideou a pia mater leží subarachnoidální prostor vyplněný mokem, který se tvoří v plexus chorioideus všech čtyř komor."
+      "detail": [
+        "**3 pleny `CNS` (zevnitř ven)**:",
+        "\t**`Pia mater`**: cévnatá, vniká do brázd",
+        "\t**`Arachnoidea`**: nesleduje záhyby, **hlavní místo vstřebávání moku**",
+        "\t**`Dura mater`**: tvrdá plena (v páteři durální vak po **`S2`**)",
+        "**Subarachnoidální prostor** (mezi `arachnoideou` a `pia mater`): vyplněn **mozkomíšním mokem**, který se tvoří v **`plexus chorioideus`** všech čtyř komor"
+      ]
     },
     {
       "topic": "Složení mozkového kmene a retikulární formace (RF)",
-      "detail": "Mozkový kmen tvoří výhradně prodloužená mícha, Varolův most a střední mozek (nikoli mozeček ani mezimozek). Celým kmenem prochází retikulární formace řídící bdění/spánek, svalový tonus, dýchání a oběh; její neurony produkují serotonin, dopamin, noradrenalin a adrenalin."
+      "detail": [
+        "**Mozkový kmen**: výhradně **prodloužená mícha, Varolův most a střední mozek** (**nikoli mozeček ani mezimozek**)",
+        "**Retikulární formace (`RF`)**: prochází celým kmenem → řídí **bdění/spánek, svalový tonus, dýchání a oběh**",
+        "\tJejí neurony produkují **serotonin, dopamin, noradrenalin a adrenalin**"
+      ]
     },
     {
       "topic": "Zakončení míchy (L1–L2), cauda equina a 31 párů míšních nervů",
-      "detail": "Mícha hřbetní končí u dospělého už v úrovni L1–L2 jako conus medullaris a níže sestupují jen míšní kořeny (cauda equina), proto se lumbální punkce provádí bezpečně v L3/L4 nebo L4/L5. Z míchy vystupuje 31 párů smíšených nervů (8 krčních, 12 hrudních, 5 bederních, 5 křížových, 1 kostrční) s motorickými, senzitivními i autonomními vlákny."
+      "detail": [
+        "**Zakončení míchy** u dospělého: už v úrovni **`L1–L2`** jako **`conus medullaris`** → níže sestupují jen míšní kořeny (**`cauda equina`**)",
+        "\tProto se **lumbální punkce** provádí bezpečně v **`L3/L4` nebo `L4/L5`**",
+        "**31 párů smíšených míšních nervů** (**8 krčních, 12 hrudních, 5 bederních, 5 křížových, 1 kostrční**): obsahují motorická, senzitivní i autonomní vlákna"
+      ]
     },
     {
       "topic": "Laloky koncového mozku, chuťová kůra a jazyková dominance",
-      "detail": "Čelní lalok řídí motoriku, myšlení a řeč (Brocovo centrum), temenní somatosenzoriku (kůže, propriocepce), spánkový sluch a čich, týlní zrak. Pozor: primární chuťová kůra leží zejména v inzule (hluboko v sulcus lateralis) a frontálním operkulu, a řeč bývá dominantní v levé hemisféře u většiny praváků i leváků."
+      "detail": [
+        "**Laloky**: **čelní** (motorika, myšlení, řeč – Brocovo centrum), **temenní** (somatosenzorika – kůže, propriocepce), **spánkový** (sluch, čich), **týlní** (zrak)",
+        "**Primární chuťová kůra**: leží zejména v **inzule** (hluboko v `sulcus lateralis`) a **frontálním operkulu**",
+        "**Jazyková dominance**: řeč bývá dominantní v **levé hemisféře u většiny praváků i leváků**"
+      ]
     },
     {
       "topic": "Výjimka II. hlavového nervu a klíčové choroby NS",
-      "detail": "Z 12 párů hlavových nervů (I.–XII.) je zrakový nerv (II.) anatomicky součástí CNS a spolu s čichovým (I.) se připojuje k přednímu mozku. Z chorob rozliš: roztroušená skleróza = imunitně zprostředkovaná demyelinizace CNS; epilepsie = trvalá dispozice k záchvatům (dle ILAE za určitých podmínek už po jednom nevyprovokovaném záchvatu)."
+      "detail": [
+        "Z **12 párů hlavových nervů (`I.–XII.`)** je **zrakový nerv (`II.`)** anatomicky **součástí `CNS`** a spolu s **čichovým (`I.`)** se připojuje k **přednímu mozku**",
+        "**Roztroušená skleróza**: imunitně zprostředkovaná **demyelinizace `CNS`**",
+        "**Epilepsie**: trvalá dispozice k záchvatům (dle `ILAE` za určitých podmínek už po **jednom nevyprovokovaném záchvatu**)"
+      ]
     }
   ],
   "core_facts": [
     {
       "concept": "Architektura a základní funkce nervové soustavy",
-      "what_to_know": "NS koordinuje kosterní svalstvo, vnitřní orgány i vyšší nervové funkce (učení, paměť, řeč, vědomí). Dělí se na CNS (mozek v dutině lební + mícha v páteřním kanálu) a PNS (mozkové, míšní a autonomní nervy); její činnost tvoří 3 kroky: příjem signálu → vedení vzruchu → zpracování informace a vytvoření odpovědi.",
-      "cs_hook_or_mnemonic": "Klasická I/O pipeline: senzory (receptory) → sběrnice (aferentní dráhy) → CPU (CNS) → aktuátory (efektory)."
+      "what_to_know": [
+        "Koordinuje kosterní svalstvo, vnitřní orgány i vyšší nervové funkce (učení, paměť, řeč, vědomí)",
+        "**Členění**: **`CNS`** (mozek v dutině lební + mícha v páteřním kanálu) a **`PNS`** (mozkové, míšní a autonomní nervy)",
+        "**3 kroky činnosti**: příjem signálu → vedení vzruchu → zpracování informace a vytvoření odpovědi"
+      ],
+      "cs_hook_or_mnemonic": "Klasická I/O pipeline: **senzory** (receptory) → **sběrnice** (aferentní dráhy) → **CPU** (`CNS`) → **aktuátory** (efektory)."
     },
     {
       "concept": "Míšní dráhy a Brownův–Séquardův syndrom",
-      "what_to_know": "Bílá hmota míchy tvoří přední (motorika šíje a trupu), postranní (mj. volní hybnost) a zadní provazce (diskriminační dotyk, vibrace, vědomá propriocepce); bolest a teplotu vede hlavně anterolaterální systém. Při postižení jedné poloviny míchy (Brownův–Séquardův syndrom) vypadává pod lézí na postižené straně hybnost, vibrace a polohocit, zatímco na protilehlé straně čití bolesti a teploty.",
-      "cs_hook_or_mnemonic": "Zadní provazce a motorika běží v míše stejnostranně, bolest a teplota se kříží hned dole → při půlení míchy má bolest výpadek naproti."
+      "what_to_know": [
+        "**Provazce bílé hmoty míchy**: **přední** (motorika šíje a trupu), **postranní** (mj. volní hybnost), **zadní** (diskriminační dotyk, vibrace, vědomá propriocepce); **bolest a teplotu** vede hlavně **anterolaterální systém**",
+        "**Brownův–Séquardův syndrom** (postižení jedné poloviny míchy pod lézí):",
+        "\t**Postižená strana**: výpadek **hybnosti, vibrací a polohocitu**",
+        "\t**Protilehlá strana**: výpadek **čití bolesti a teploty**"
+      ],
+      "cs_hook_or_mnemonic": "Zadní provazce a motorika běží v míše **stejnostranně**, bolest a teplota se **kříží hned dole** → při půlení míchy má bolest výpadek naproti."
     },
     {
       "concept": "Reflexní oblouk a míšní šok",
-      "what_to_know": "Mícha je komunikační dálnice, ústředí nepodmíněných reflexů (receptor → aferentní dráha → centrum → eferentní dráha → efektor) a center pro vyprazdňování měchýře, konečníku a pocení. Po akutním poškození míchy nastává míšní šok (dny až týdny): pod lézí mizí reflexy a klesá tonus; postupně se reflexy vracejí (až hyperreflexie a spasticita), ale ztracené spojení s mozkem se samo neobnoví.",
-      "cs_hook_or_mnemonic": "Míšní reflex je lokální hardwarové přerušení (IRQ) vyřízené bez čekání na hlavní CPU v mozkové kůře."
+      "what_to_know": [
+        "**Mícha**: komunikační dálnice, ústředí **nepodmíněných reflexů** (receptor → aferentní dráha → centrum → eferentní dráha → efektor) a center pro vyprazdňování měchýře, konečníku a pocení",
+        "**Míšní šok** po akutním poškození míchy (dny až týdny): pod lézí mizí reflexy a klesá tonus",
+        "\tPostupně se reflexy vracejí (až **hyperreflexie a spasticita**), ale **ztracené spojení s mozkem se samo neobnoví**"
+      ],
+      "cs_hook_or_mnemonic": "**Míšní reflex** je lokální hardwarové přerušení (`IRQ`) vyřízené bez čekání na hlavní CPU v mozkové kůře."
     },
     {
       "concept": "Funkce jednotlivých oddílů mozkového kmene",
-      "what_to_know": "Prodloužená mícha řídí dýchání (vdechové a výdechové centrum), srdce/oběh a obranné reflexy: kašel (aferentace n. vagus), kýchání (n. trigeminus), polykání a zvracení (periferní z trávicí trubice vs. centrální přes chemorecepční spouštěcí oblast). Varolův most propojuje kůru s mozečkem a integruje rohovkový reflex i mimiku (n. facialis); střední mozek (nejmenší oddíl) obsahuje aquaeductus mesencephali a čtverohrbolí (přední pár = zrakové orientační reflexy, zadní = sluchové).",
-      "cs_hook_or_mnemonic": "Mozkový kmen = BIOS/firmware pro přežití: jeho výpadek shodí dýchání a oběh (poruchy prodloužené míchy: decerebrační rigidita, Cheyneovo–Stokesovo dýchání)."
+      "what_to_know": [
+        "**Prodloužená mícha**: řídí **dýchání** (vdechové a výdechové centrum), **srdce/oběh** a obranné reflexy:",
+        "\t**Kašel** (aferentace `n. vagus`), **kýchání** (`n. trigeminus`), **polykání** a **zvracení** (periferní z trávicí trubice vs. centrální přes chemorecepční spouštěcí oblast)",
+        "**Varolův most**: propojuje kůru s mozečkem a integruje **rohovkový reflex** i **mimiku (`n. facialis`)**",
+        "**Střední mozek** (nejmenší oddíl): **`aquaeductus mesencephali`** + **čtverohrbolí** (přední pár = zrakové orientační reflexy, zadní = sluchové)"
+      ],
+      "cs_hook_or_mnemonic": "**Mozkový kmen = BIOS/firmware pro přežití**: jeho výpadek shodí dýchání a oběh (poruchy prodloužené míchy: decerebrační rigidita, Cheyneovo–Stokesovo dýchání)."
     },
     {
       "concept": "Mozeček, bazální ganglia a limbický systém",
-      "what_to_know": "Mozeček (2 hemisféry spojené červem, kůra s Purkyňovými buňkami, uvnitř bílá hmota jako „strom života“) řídí rovnováhu, postoj a přesnou koordinaci pohybů (ochromuje ho alkohol). Bazální ganglia (striatum = ncl. caudatus + putamen; ncl. lentiformis = putamen + globus pallidus; funkčně subtalamické jádro a substantia nigra) ladí svalový tonus, plánování pohybů a návyky. Limbický systém (hippocampus, amygdala, cingulární kůra) řídí emoce, paměť a sexuální chování.",
-      "cs_hook_or_mnemonic": "Mozeček = PID regulátor plynulosti a rovnováhy v reálném čase; bazální ganglia = motorický plánovač a knihovna naučených maker."
+      "what_to_know": [
+        "**Mozeček**: 2 hemisféry spojené **červem**, kůra s **Purkyňovými buňkami**, uvnitř bílá hmota jako **„strom života“** → řídí **rovnováhu, postoj a přesnou koordinaci pohybů** (ochromuje ho alkohol)",
+        "**Bazální ganglia**: `striatum` (`ncl. caudatus` + `putamen`), `ncl. lentiformis` (`putamen` + `globus pallidus`), funkčně **subtalamické jádro** a **`substantia nigra`** → ladí **svalový tonus, plánování pohybů a návyky**",
+        "**Limbický systém** (`hippocampus`, `amygdala`, cingulární kůra): řídí **emoce, paměť a sexuální chování**"
+      ],
+      "cs_hook_or_mnemonic": "**Mozeček** = PID regulátor plynulosti a rovnováhy v reálném čase\n**Bazální ganglia** = motorický plánovač a knihovna naučených maker"
     },
     {
       "concept": "Komorový systém a cévní zásobení CNS",
-      "what_to_know": "Komory vznikají z embryonální neurální trubice a navzájem komunikují: I. a II. postranní komora (v hemisférách) → III. komora (v mezimozku) → aquaeductus mesencephali (střední mozek) → IV. komora (u prodloužené míchy, mostu a mozečku) → centrální kanálek míchy; porucha toku či vstřebávání moku vede k hydrocefalu. Mozek vyživují vnitřní krkavice a vertebrální tepny, míchu přední a zadní míšní tepny.",
-      "cs_hook_or_mnemonic": "Tok komorami shora dolů: I+II (hemisféry) → III (mezimozek) → akvadukt (střední mozek) → IV (kmen) → kanálek (mícha)."
+      "what_to_know": [
+        "**Komory** (z embryonální neurální trubice, navzájem komunikují):",
+        "\t**`I.` a `II.` postranní komora** (hemisféry) → **`III.` komora** (mezimozek) → **`aquaeductus mesencephali`** (střední mozek) → **`IV.` komora** (u prodloužené míchy, mostu a mozečku) → **centrální kanálek míchy**",
+        "\tPorucha toku či vstřebávání moku vede k **hydrocefalu**",
+        "**Cévní zásobení**: **mozek** = **vnitřní krkavice a vertebrální tepny**; **mícha** = **přední a zadní míšní tepny**"
+      ],
+      "cs_hook_or_mnemonic": "**Tok komorami shora dolů**: `I+II` (hemisféry) → `III` (mezimozek) → akvadukt (střední mozek) → `IV` (kmen) → kanálek (mícha)."
     },
     {
       "concept": "Míšní pleteně a klíčové hlavové nervy",
-      "what_to_know": "Krční pleteň vydává n. phrenicus pro bránici (vdech); pažní (C5–T1) zásobuje horní končetinu (n. axillaris pro m. deltoideus – léze oslabuje abdukci 15°–90°, n. radialis pro extenzory, n. medianus a n. ulnaris pro flexory a ruku); bederní (L1–L4) dává n. femoralis (přední stehno); nejsilnější křížová pleteň (L4–S4) dává nejsilnější nerv těla n. ischiadicus. Z hlavových nervů vynikají V. (trigeminus – 3 větve obličeje), VII. (facialis – mimika), VIII. (vestibulocochlearis – sluch a rovnováha), X. (vagus – orgány krku, hrudníku a břicha) a XII. (hypoglossus – svaly jazyka).",
-      "cs_hook_or_mnemonic": "Pleteně = síťové patch panely; „Frenikus = fuk bránicí (vdech), Ischiadikus = nejsilnější kabel těla“."
+      "what_to_know": [
+        "**Míšní pleteně**:",
+        "\t**Krční**: **`n. phrenicus`** pro bránici (vdech)",
+        "\t**Pažní (`C5–T1`)**: horní končetina – `n. axillaris` (`m. deltoideus`, léze oslabuje abdukci `15°–90°`), `n. radialis` (extenzory), `n. medianus` a `n. ulnaris` (flexory a ruka)",
+        "\t**Bederní (`L1–L4`)**: `n. femoralis` (přední stehno)",
+        "\t**Křížová (`L4–S4`, nejsilnější)**: nejsilnější nerv těla **`n. ischiadicus`**",
+        "**Klíčové hlavové nervy**: `V.` (`trigeminus` – 3 větve obličeje), `VII.` (`facialis` – mimika), `VIII.` (`vestibulocochlearis` – sluch a rovnováha), `X.` (`vagus` – orgány krku, hrudníku a břicha), `XII.` (`hypoglossus` – svaly jazyka)"
+      ],
+      "cs_hook_or_mnemonic": "Pleteně = síťové patch panely\n„**Frenikus** = fuk bránicí (vdech), **Ischiadikus** = nejsilnější kabel těla“"
     }
   ],
   "vs_pairs": [
     {
       "left_term": "Šedá hmota",
-      "left_desc": "Těla neuronů, dendrity, nemyelinizované úseky axonů, synapse a glie (v míše uvnitř jako motýlí křídla, v mozku na povrchu jako kůra a v jádrech).",
+      "left_desc": [
+        "**Těla neuronů**, dendrity, nemyelinizované úseky axonů, synapse a glie",
+        "V **míše uvnitř** (motýlí křídla), v **mozku na povrchu** (kůra) a v jádrech"
+      ],
       "right_term": "Bílá hmota",
-      "right_desc": "Převážně myelinizované axony a glie tvořící dráhy a spoje (v míše na povrchu jako 3 provazce, v mozku uvnitř vč. kalózního tělesa).",
-      "key_difference": "Šedá hmota slouží ke zpracování a přepojování signálů, bílá k jejich rychlému vedení; v míše a mozkové kůře mají přesně obrácené prostorové uložení."
+      "right_desc": [
+        "Převážně **myelinizované axony** a glie tvořící dráhy a spoje",
+        "V **míše na povrchu** (3 provazce), v **mozku uvnitř** (vč. kalózního tělesa)"
+      ],
+      "key_difference": "**Šedá hmota** slouží ke **zpracování a přepojování** signálů, **bílá** k jejich **rychlému vedení**; v míše a mozkové kůře mají přesně obrácené prostorové uložení."
     },
     {
       "left_term": "Přední roh a kořen míšní",
-      "left_desc": "Přední roh obsahuje motoneurony; předním kořenem vystupují z míchy odstředivá (motorická) vlákna.",
+      "left_desc": [
+        "Přední roh obsahuje **motoneurony**",
+        "Předním kořenem vystupují z míchy **odstředivá (motorická) vlákna**"
+      ],
       "right_term": "Zadní roh a kořen míšní",
-      "right_desc": "Zadním kořenem vstupují dostředivá (senzitivní) vlákna; leží na něm míšní ganglion s těly pseudounipolárních neuronů bez synapsí.",
-      "key_difference": "Přední dráha je výstupní (motorická), zadní je vstupní (senzitivní); teprve jejich spojením vzniká smíšený míšní nerv."
+      "right_desc": [
+        "Zadním kořenem vstupují **dostředivá (senzitivní) vlákna**",
+        "Leží na něm **míšní ganglion** s těly pseudounipolárních neuronů **bez synapsí**"
+      ],
+      "key_difference": "**Přední** dráha je výstupní (**motorická**), **zadní** je vstupní (**senzitivní**); teprve jejich spojením vzniká smíšený míšní nerv."
     },
     {
       "left_term": "Napínací (myotatický) reflex",
-      "left_desc": "Monosynaptický: aferentní vlákno Ia ze svalového vřeténka přímo aktivuje α-motoneuron téhož svalu (př. patelární reflex, zesílitelný Jendrassikovým manévrem).",
+      "left_desc": [
+        "**Monosynaptický**: aferentní vlákno **`Ia`** ze svalového vřeténka přímo aktivuje **`α`-motoneuron** téhož svalu",
+        "Př. **patelární reflex** (zesílitelný Jendrassikovým manévrem)"
+      ],
       "right_term": "Kožní (obranný/únikový) reflex",
-      "right_desc": "Polysynaptický (zapojeny interneurony): př. povrchový břišní reflex nebo únikový reflex po bolesti (ohyb končetiny + zkřížený extenzorový reflex pro oporu).",
-      "key_difference": "Napínací reflex má jedinou synapsi a brání náhlému protažení svalu, zatímco kožní reflexy mají více synapsí a koordinují více svalových skupin."
+      "right_desc": [
+        "**Polysynaptický** (zapojeny interneurony)",
+        "Př. povrchový břišní reflex nebo únikový reflex po bolesti (ohyb končetiny + **zkřížený extenzorový reflex** pro oporu)"
+      ],
+      "key_difference": "**Napínací reflex** má jedinou synapsi a brání náhlému protažení svalu, zatímco **kožní reflexy** mají více synapsí a koordinují více svalových skupin."
     },
     {
       "left_term": "Thalamus (hrbol mezimozkový)",
-      "left_desc": "Boční stěny mezimozku; „brána vědomí“ převádějící do mozkové kůry většinu smyslových drah s hlavní výjimkou čichové dráhy.",
+      "left_desc": [
+        "**Boční stěny** mezimozku",
+        "**„Brána vědomí“** převádějící do mozkové kůry většinu smyslových drah s **hlavní výjimkou čichové dráhy**"
+      ],
       "right_term": "Hypothalamus (podhrbolí)",
-      "right_desc": "Spodní stěna mezimozku; nejvyšší vegetativní centrum (homeostáza, termoregulace, hlad/sytost, TK, cirkadiánní rytmus v suprachiasmatickém jádru) nadřazené prodloužené míše a řídící hypofýzu.",
-      "key_difference": "Thalamus třídí a směruje senzoriku do kůry (kromě čichu), kdežto hypothalamus řídí vnitřní prostředí a propojuje nervovou soustavu s endokrinní."
+      "right_desc": [
+        "**Spodní stěna** mezimozku; **nejvyšší vegetativní centrum** nadřazené prodloužené míše a řídící **hypofýzu**",
+        "Homeostáza, termoregulace, hlad/sytost, `TK`, cirkadiánní rytmus v **suprachiasmatickém jádru**"
+      ],
+      "key_difference": "**Thalamus** třídí a směruje senzoriku do kůry (**kromě čichu**), kdežto **hypothalamus** řídí vnitřní prostředí a propojuje nervovou soustavu s endokrinní."
     },
     {
       "left_term": "Brocovo centrum",
-      "left_desc": "Motorická oblast řeči v čelním laloku – řídí jemné a přesné pohyby mluvidel při řeči.",
+      "left_desc": [
+        "**Motorická oblast řeči** v čelním laloku",
+        "Řídí jemné a přesné pohyby mluvidel při řeči"
+      ],
       "right_term": "Wernickeova oblast",
-      "right_desc": "Senzitivní (asociační) centrum řeči – slouží k porozumění mluvené, psané i symbolické řeči.",
-      "key_difference": "Léze Brocova centra působí motorickou afázii (neschopnost vyjádřit myšlenky řečí), léze Wernickeovy oblasti poruchu porozumění."
+      "right_desc": [
+        "**Senzitivní (asociační) centrum řeči**",
+        "Slouží k **porozumění** mluvené, psané i symbolické řeči"
+      ],
+      "key_difference": "Léze **Brocova centra** působí **motorickou afázii** (neschopnost vyjádřit myšlenky řečí), léze **Wernickeovy oblasti** poruchu **porozumění**."
     },
     {
       "left_term": "Paraplegie",
-      "left_desc": "Ochrnutí dolní poloviny těla vznikající při přerušení hrudní části míchy.",
+      "left_desc": [
+        "Ochrnutí **dolní poloviny těla** vznikající při přerušení **hrudní části míchy**"
+      ],
       "right_term": "Kvadruplegie",
-      "right_desc": "Ochrnutí všech čtyř končetin vznikající při přerušení krční části míchy.",
-      "key_difference": "Rozsah ochrnutí určuje výška léze – poškození krční míchy nad úrovní pažní pleteně vyřadí i horní končetiny."
+      "right_desc": [
+        "Ochrnutí **všech čtyř končetin** vznikající při přerušení **krční části míchy**"
+      ],
+      "key_difference": "Rozsah ochrnutí určuje **výška léze** – poškození krční míchy nad úrovní pažní pleteně vyřadí i horní končetiny."
     }
   ],
   "must_know_numbers": [
     {
       "metric": "Počet párů míšních nervů",
       "value": "31 párů",
-      "context": "8 krčních (přestože je 7 krčních obratlů), 12 hrudních, 5 bederních, 5 křížových, 1 kostrční"
+      "context": "**8 krčních** (přestože je 7 krčních obratlů), **12 hrudních, 5 bederních, 5 křížových, 1 kostrční**"
     },
     {
       "metric": "Počet párů hlavových nervů",
       "value": "12 párů (I.–XII.)",
-      "context": "Standardní číslování; variabilní n. terminalis (nerv 0) se neřadí jako plnohodnotný 13. pár"
+      "context": "Standardní číslování; variabilní `n. terminalis` (**nerv 0**) se neřadí jako plnohodnotný 13. pár"
     },
     {
       "metric": "Konec míchy vs. lumbální punkce",
       "value": "L1–L2 vs. L3/L4 nebo L4/L5",
-      "context": "Mícha dospělého končí v L1–L2 (conus medullaris), durální vak sahá k S2 → bezpečný odběr pod L2"
+      "context": "Mícha dospělého končí v **`L1–L2`** (`conus medullaris`), durální vak sahá k **`S2`** → bezpečný odběr pod `L2`"
     },
     {
       "metric": "Mozkomíšní mok – tvorba, náplň, glukóza",
       "value": "cca 500 ml/den; náplň cca 150 ml; glukóza 60–70 %",
-      "context": "Denní tvorba v plexus chorioideus, stálý objem v CNS, glukóza vztažena k plazmatické hodnotě"
+      "context": "Denní tvorba v `plexus chorioideus`, stálý objem v `CNS`, glukóza vztažena k plazmatické hodnotě"
     },
     {
       "metric": "Hmotnost a počet neuronů mozku",
       "value": "1 300–1 400 g; cca 86 miliard neuronů",
-      "context": "Dospělý mozek tvoří asi 2 % tělesné hmotnosti (u novorozence cca 400 g)"
+      "context": "Dospělý mozek tvoří asi **2 % tělesné hmotnosti** (u novorozence cca **400 g**)"
     },
     {
       "metric": "Klidová spotřeba kyslíku mozkem",
       "value": "cca 20 % (pětina)",
-      "context": "Podíl z celkové spotřeby O₂ organismu v klidu při nepřetržité potřebě glukózy"
+      "context": "Podíl z celkové spotřeby `O₂` organismu v klidu při nepřetržité potřebě **glukózy**"
     },
     {
       "metric": "Rozměry míchy hřbetní",
       "value": "délka 40–45 cm; hmotnost 30–50 g",
-      "context": "Průměr klesá z 13 mm na 6,4 mm se zesílením v krční a bederní oblasti pro končetiny"
+      "context": "Průměr klesá z **13 mm na 6,4 mm** se zesílením v krční a bederní oblasti pro končetiny"
     }
   ],
   "traps": [
-    "Čichová dráha obchází thalamus – tvrzení, že všechny smyslové informace jdou do mozkové kůry přes thalamus, je klasický testový chyták.",
-    "Mozeček ani mezimozek nepatří do mozkového kmene – do kmene patří pouze prodloužená mícha, Varolův most a střední mozek.",
-    "Počet krčních obratlů (7) se nerovná počtu krčních párů míšních nervů (8) – nerv C1 vychází nad obratlem C1 a C8 pod obratlem C7.",
-    "Zrakový nerv (II.) není klasický periferní nerv, ale anatomicky součást CNS a spolu s I. nervem se pojí k přednímu mozku, nikoli ke kmeni.",
-    "Leváci nemají řeč automaticky v pravé hemisféře – u většiny praváků i většiny leváků jsou jazykové funkce dominantně v levé hemisféře."
+    "**Čichová dráha obchází thalamus**: tvrzení, že všechny smyslové informace jdou do mozkové kůry přes thalamus, je klasický testový chyták.",
+    "**Složení mozkového kmene**: **mozeček ani mezimozek nepatří do mozkového kmene** – do kmene patří pouze **prodloužená mícha, Varolův most a střední mozek**.",
+    "**Počet krčních obratlů vs. nervů**: počet krčních obratlů (**7**) se nerovná počtu krčních párů míšních nervů (**8**) – nerv `C1` vychází nad obratlem `C1` a `C8` pod obratlem `C7`.",
+    "**Zrakový nerv (`II.`) a přední mozek**: zrakový nerv (`II.`) není klasický periferní nerv, ale anatomicky **součást `CNS`** a spolu s `I.` nervem se pojí k **přednímu mozku**, nikoli ke kmeni.",
+    "**Řečová dominance u leváků**: leváci nemají řeč automaticky v pravé hemisféře – u **většiny praváků i většiny leváků** jsou jazykové funkce dominantně v **levé hemisféře**."
   ],
   "questions": [
     {

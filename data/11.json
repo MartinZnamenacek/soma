@@ -4,154 +4,243 @@
   "exam_alerts": [
     {
       "topic": "Nefron × neuron",
-      "detail": "Nefron je základní stavební a funkční jednotka ledviny (ledvinné tělísko + systém kanálků v kůře a dřeni). Neuron je nervová buňka – na testu si tyto dva foneticky podobné pojmy nesmíš splést."
+      "detail": [
+        "**Nefron**: základní stavební a funkční jednotka **ledviny** (ledvinné tělísko + systém kanálků v kůře a dřeni)",
+        "**Neuron**: **nervová buňka** – na testu si tyto dva foneticky podobné pojmy nesmíš splést"
+      ]
     },
     {
       "topic": "Vas afferens × vas efferens",
-      "detail": "Obě cévy u glomerulu jsou tepénky (arterioly), nikoli žíly. Vas afferens krev do glomerulu přivádí, zatímco užší vas efferens ji odvádí, čímž vytváří potřebný filtrační tlak."
+      "detail": [
+        "Obě cévy u glomerulu jsou **tepénky (`arterioly`)**, nikoli žíly",
+        "**`Vas afferens`**: krev do glomerulu **přivádí**",
+        "**`Vas efferens`**: je **užší** a krev **odvádí** → vytváří potřebný **filtrační tlak**"
+      ]
     },
     {
       "topic": "Diuréza, oligurie a anurie",
-      "detail": "Normální denní množství definitivní moči (diuréza) je 1–1,5 l/24 hod. Pokles pod 500 ml/24 hod se označuje jako oligurie a pod 100 ml/24 hod jako anurie (zástava tvorby moči)."
+      "detail": [
+        "**Normální diuréza** (denní množství definitivní moči): **1–1,5 l / 24 hod**",
+        "**Oligurie**: pokles pod **500 ml / 24 hod**",
+        "**Anurie**: pokles pod **100 ml / 24 hod** (zástava tvorby moči)"
+      ]
     },
     {
       "topic": "Sběrací kanálek NENÍ součástí nefronu",
-      "detail": "Do každého sběracího kanálku ústí 5–10 nefronů, ale samotný sběrací kanálek (tubulus colligens) do nefronu nepatří – tvoří až začátek nitroledvinných odvodných cest močových."
+      "detail": [
+        "Do každého sběracího kanálku ústí **5–10 nefronů**",
+        "Samotný **sběrací kanálek (`tubulus colligens`)** do nefronu **nepatří** – tvoří až začátek **nitroledvinných odvodných cest močových**"
+      ]
     },
     {
       "topic": "Nula bílkovin a glukózy v moči + ledvinný práh",
-      "detail": "Zdravá definitivní moč neobsahuje bílkoviny ani glukózu (glukóza se zcela vstřebá v proximálním tubulu). Při hladině krevního cukru nad 10 mmol/l je překročen ledvinný práh a cukr přechází do moči (glykosurie, např. při diabetes mellitus)."
+      "detail": [
+        "Zdravá definitivní moč **neobsahuje bílkoviny ani glukózu** (glukóza se zcela vstřebá v **proximálním tubulu**)",
+        "Při hladině krevního cukru **nad 10 mmol/l** je překročen **ledvinný práh** → cukr přechází do moči (**glykosurie**, např. u `diabetes mellitus`)"
+      ]
     }
   ],
   "core_facts": [
     {
       "concept": "Exkrety, homeostáza a exkreční orgány",
-      "what_to_know": "Ledviny jsou primárně exkreční orgány s největším podílem na udržení homeostázy: vylučují ve vodě rozpustné dusíkaté metabolity (močovina, kyselina močová, kreatinin), toxiny, léky a kyseliny (pH moči cca 6,0). Sekundárně exkreční orgány jsou dýchací a trávicí soustava a kůže; k životu stačí 1 zdravá ledvina (kompenzačně hypertrofuje).",
+      "what_to_know": [
+        "**Ledviny**: **primárně exkreční orgány** s největším podílem na udržení **homeostázy**",
+        "\tVylučují ve vodě rozpustné dusíkaté metabolity (**močovina, kyselina močová, kreatinin**), toxiny, léky a kyseliny (**pH moči cca 6,0**)",
+        "**Sekundárně exkreční orgány**: dýchací a trávicí soustava, kůže",
+        "K životu stačí **1 zdravá ledvina** (kompenzačně hypertrofuje)"
+      ],
       "cs_hook_or_mnemonic": "Garbage collector pro vodorozpustný odpad s failover redundancí: systém běží na 2 nodech, ale přežije i na 1 (škáluje hypertrofií)."
     },
     {
       "concept": "Anatomické uložení a fixace ledvin (ren, nefros)",
-      "what_to_know": "Párový fazolovitý orgán v retroperitoneálním prostoru po stranách páteře (Th12–L2/L3); pravá ledvina leží níže kvůli játrům. V brance ledvinné (hilum renale, výše L1) vstupují cévy, nervy a vystupuje pánvička; na horní póly nasedají nadledvinky. Fixaci zajišťuje tukové pouzdro (capsula adiposa – při ztrátě hrozí pokles ledviny), vazivové listy (fasciae renales) a částečně aa. renales; přímo na povrchu je elastická capsula fibrosa.",
-      "cs_hook_or_mnemonic": "Pravá ledvina je NÍŽE kvůli JÁTRŮM (těžký soused vpravo nahoře ji tlačí dolů); retroperitoneálně = schované za pobřišnicí u zadní stěny."
+      "what_to_know": [
+        "Párový fazolovitý orgán v **retroperitoneálním prostoru** po stranách páteře (**`Th12–L2/L3`**); **pravá ledvina leží níže** kvůli játrům",
+        "**Branka ledvinná (`hilum renale`, výše `L1`)**: vstupují cévy a nervy, vystupuje pánvička; na horní póly nasedají **nadledvinky**",
+        "**Fixace a obaly**: tukové pouzdro (`capsula adiposa` – při ztrátě hrozí pokles ledviny), vazivové listy (`fasciae renales`) a částečně `aa. renales`; přímo na povrchu elastická `capsula fibrosa`"
+      ],
+      "cs_hook_or_mnemonic": "**Pravá ledvina je NÍŽE kvůli JÁTRŮM** (těžký soused vpravo nahoře ji tlačí dolů)\n**Retroperitoneálně** = schované za pobřišnicí u zadní stěny"
     },
     {
       "concept": "Stavba nefronu a cévní okruh ledviny",
-      "what_to_know": "Nefron tvoří Malpigiho (ledvinné) tělísko v kůře (glomerulus + dvojité Bowmanovo pouzdro s plochými podocyty na vnitřním listu) a systém kanálků: proximální stočený kanálek → Henleova klička (ve dřeni) → distální stočený kanálek (zpět v kůře). Krev teče: a. renalis → vas afferens → glomerulus → vas efferens → kapilární sítě kolem kanálků → v. renalis → dolní dutá žíla.",
-      "cs_hook_or_mnemonic": "Unikátní dvě kapilární sítě v sérii: arteriola → glomerulární kapiláry (filtrace) → arteriola → peritubulární kapiláry (zpětné vstřebávání)."
+      "what_to_know": [
+        "**Nefron**:",
+        "\t**Malpigiho (ledvinné) tělísko** v kůře: **glomerulus** + dvojité **Bowmanovo pouzdro** (ploché **podocyty** na vnitřním listu)",
+        "\t**Systém kanálků**: **proximální stočený kanálek** → **Henleova klička** (ve dřeni) → **distální stočený kanálek** (zpět v kůře)",
+        "**Cévní okruh**: `a. renalis` → `vas afferens` → **glomerulus** → `vas efferens` → kapilární sítě kolem kanálků → `v. renalis` → dolní dutá žíla"
+      ],
+      "cs_hook_or_mnemonic": "**Unikátní dvě kapilární sítě v sérii**: arteriola → glomerulární kapiláry (filtrace) → arteriola → peritubulární kapiláry (zpětné vstřebávání)."
     },
     {
       "concept": "Kaskáda tvorby moči a procenta resorpce",
-      "what_to_know": "Glomerulární filtrace závisí na filtračním tlaku (a tedy na celkovém TK – při velkém poklesu TK v šoku se tvorba moči zastaví). Z filtrátu se 99 % vstřebá zpět: proximální tubulus 75 % (voda, ionty, živiny, pinocytóza ~300 mg bílkovin), Henleova klička 15 %, distální tubulus 5 % (výměna Na⁺ za K⁺ a H⁺ → zásadní okyselení moči), sběrací kanálek 4 %. Voda se vstřebává pasivně osmózou (~140 l/den), ionty a živiny aktivně; opačným směrem (sekrecí) se vylučují cizorodé látky (penicilin, barviva, H⁺, K⁺).",
-      "cs_hook_or_mnemonic": "Architektura „vše odfiltrovat a 99 % vrátit přes whitelist“: zapamatuj si sestupnou řadu 75 – 15 – 5 – 4 % (součet = 99 %)."
+      "what_to_know": [
+        "**Glomerulární filtrace**: závisí na filtračním tlaku (a tedy na celkovém `TK` – při velkém poklesu `TK` v šoku se tvorba moči **zastaví**)",
+        "**Zpětná resorpce (99 % filtrátu)**:",
+        "\t**Proximální tubulus (75 %)**: voda, ionty, živiny, pinocytóza **~300 mg** bílkovin",
+        "\t**Henleova klička (15 %)**",
+        "\t**Distální tubulus (5 %)**: výměna `Na⁺` za `K⁺` a `H⁺` → **zásadní okyselení moči**",
+        "\t**Sběrací kanálek (4 %)**",
+        "**Transport**: voda **pasivně osmózou (~140 l/den)**, ionty a živiny **aktivně**; opačně (**sekrecí**) se vylučují cizorodé látky (penicilin, barviva, `H⁺`, `K⁺`)"
+      ],
+      "cs_hook_or_mnemonic": "Architektura „vše odfiltrovat a 99 % vrátit přes whitelist“:\n\tZapamatuj si sestupnou řadu **75 – 15 – 5 – 4 %** (součet = **99 %**)."
     },
     {
       "concept": "Osa RAAS (renin–angiotenzin–aldosteron)",
-      "what_to_know": "Hlavní neurohumorální regulátor krevního tlaku, solí a objemu tekutin. Při poklesu TK, nízkém průtoku aferentní arteriolou, snížení NaCl v distálním tubulu nebo aktivaci β₁-receptorů uvolní juxtaglomerulární aparát (JA) renin → štěpí jaterní angiotenzinogen na angiotenzin I → enzym ACE (v cévách plic) jej přemění na angiotenzin II → silná vazokonstrikce arteriol + stimulace aldosteronu, ADH, žízně a sympatiku → růst TK a Na⁺ zpětnou vazbou tlumí renin.",
-      "cs_hook_or_mnemonic": "Klasická negativní zpětnovazebná smyčka: senzor nízkého tlaku spustí kaskádu Ledvina (renin) + Játra (angiotenzinogen) + Plíce (ACE) → zvedne tlak a vypne trigger."
+      "what_to_know": [
+        "Hlavní neurohumorální regulátor **krevního tlaku, solí a objemu tekutin**",
+        "**Spouštěče**: pokles `TK`, nízký průtok aferentní arteriolou, snížení `NaCl` v distálním tubulu nebo aktivace `β₁`-receptorů",
+        "**Kaskáda**: **juxtaglomerulární aparát (`JA`)** uvolní **renin** → štěpí jaterní **angiotenzinogen** na **angiotenzin I** → enzym **`ACE`** (v cévách plic) jej mění na **angiotenzin II** → silná **vazokonstrikce arteriol** + stimulace **aldosteronu, `ADH`, žízně a sympatiku**",
+        "Růst `TK` a `Na⁺` zpětnou vazbou **tlumí renin**"
+      ],
+      "cs_hook_or_mnemonic": "**Negativní zpětnovazební smyčka**: senzor nízkého tlaku spustí kaskádu **Ledvina** (renin) + **Játra** (angiotenzinogen) + **Plíce** (`ACE`) → zvedne tlak a vypne trigger."
     },
     {
       "concept": "Endokrinní a metabolické funkce ledvin",
-      "what_to_know": "Kromě reninu produkují ledviny hormon erytropoetin (stimuluje kostní dřeň k erytropoéze) a aktivní formu vitaminu D (1,25-dihydroxycholekalciferol) nezbytnou pro hospodaření s minerály a metabolismus kostí. Genetická porucha zpětného vychytávání fosfátů v ledvinách vede k renální křivici.",
-      "cs_hook_or_mnemonic": "Mnemotechnika RED: Renin (krevní tlak), Erytropoetin (červené krvinky), D-vitamin (aktivní forma pro kosti)."
+      "what_to_know": [
+        "Kromě **reninu** ledviny produkují:",
+        "\t**Erytropoetin**: stimuluje kostní dřeň k **erytropoéze**",
+        "\t**Aktivní forma vitaminu D** (`1,25-dihydroxycholekalciferol`): nezbytná pro hospodaření s minerály a metabolismus kostí",
+        "Genetická porucha zpětného vychytávání fosfátů v ledvinách vede k **renální křivici**"
+      ],
+      "cs_hook_or_mnemonic": "Mnemotechnika **`RED`**:\n\t**R**enin (krevní tlak), **E**rytropoetin (červené krvinky), **D**-vitamin (aktivní forma pro kosti)"
     },
     {
       "concept": "Vývodné cesty močové a řízení mikce",
-      "what_to_know": "Kalichy → pánvička (peristaltika od náplně ~2 ml, 1–5 stahů/min) → močovody (25–30 cm, 3 zúžená místa: výstup z pánvičky, křížení vasa iliaca, vstup do měchýře; šikmý vstup tvoří slizniční záklopku proti refluxu; posun v močovém vřeténku) → měchýř (za stydkou sponou) → močová trubice. Stěnu vystýlá mnohovrstevný přechodný epitel (odolný proti moči) a 3 vrstvy hladké svaloviny (m. detrusor). Centrum mikce leží v křížové míše (S2–S4) pod vlivem mozkové kůry (volní kontrola do 3 let); při vyřazení vyššího CNS je vyprazdňování reflexní (automatické), při přerušení míšního centra autonomní.",
-      "cs_hook_or_mnemonic": "Slizniční záklopka = hardwarová zpětná klapka proti refluxu. Mikce je 3-vrstvý řídicí stack: kůra (volní override) → S2–S4 (reflexní řadič) → stěna měchýře (autonomní nouzový režim)."
+      "what_to_know": [
+        "**Dráha**: kalichy → **pánvička** (peristaltika od náplně **~2 ml**, **1–5 stahů/min**) → **močovody** (**25–30 cm**, **3 zúžení**: výstup z pánvičky, křížení `vasa iliaca`, vstup do měchýře; šikmý vstup tvoří **slizniční záklopku** proti refluxu; posun v **močovém vřeténku**) → **měchýř** (za stydkou sponou) → **močová trubice**",
+        "**Stěna**: **mnohovrstevný přechodný epitel** (odolný proti moči) + 3 vrstvy hladké svaloviny (`m. detrusor`)",
+        "**Řízení mikce**: centrum v **křížové míše (`S2–S4`)** pod vlivem mozkové kůry (volní kontrola do **3 let**)",
+        "\tVyřazení vyššího `CNS` → **reflexní (automatické)** vyprazdňování; přerušení míšního centra → **autonomní**"
+      ],
+      "cs_hook_or_mnemonic": "**Slizniční záklopka** = hardwarová zpětná klapka proti refluxu\n**Mikce = 3-vrstvý řídicí stack**: kůra (volní override) → `S2–S4` (reflexní řadič) → stěna měchýře (autonomní nouzový režim)"
     }
   ],
   "vs_pairs": [
     {
       "left_term": "Primární moč (glomerulární filtrát)",
-      "left_desc": "Vzniká filtrací v glomerulu; objem 150–200 l/den (cca 180 l/den); složením jako krevní plazma bez bílkovin a buněk (obsahuje glukózu a aminokyseliny).",
+      "left_desc": [
+        "Vzniká **filtrací v glomerulu**; objem **150–200 l/den** (cca **180 l/den**)",
+        "Složením jako **krevní plazma bez bílkovin a buněk** (**obsahuje glukózu a aminokyseliny**)"
+      ],
       "right_term": "Definitivní moč",
-      "right_desc": "Vzniká úpravou a zpětným vstřebáním 99 % filtrátu v kanálcích; objem 1–1,5 l/den; obsahuje vodu a 3 % dusíkatých látek, 0 % glukózy a 0 % bílkovin.",
-      "key_difference": "Primární moč má obrovský objem a obsahuje živiny (glukózu), definitivní moč je 100× zahuštěná a bez cukru i bílkovin."
+      "right_desc": [
+        "Vzniká úpravou a zpětným vstřebáním **99 % filtrátu** v kanálcích; objem **1–1,5 l/den**",
+        "Obsahuje vodu a **3 % dusíkatých látek**, **0 % glukózy** a **0 % bílkovin**"
+      ],
+      "key_difference": "**Primární moč** má obrovský objem a obsahuje živiny (glukózu), **definitivní moč** je 100× zahuštěná a bez cukru i bílkovin."
     },
     {
       "left_term": "Kůra ledviny (cortex renalis)",
-      "left_desc": "Světlejší povrchová vrstva pod vazivovým pouzdrem, vybíhá mezi pyramidy jako sloupce (columnae renales); obsahuje Malpigiho tělíska a stočené kanálky.",
+      "left_desc": [
+        "**Světlejší povrchová vrstva** pod vazivovým pouzdrem; vybíhá mezi pyramidy jako sloupce (`columnae renales`)",
+        "Obsahuje **Malpigiho tělíska** a **stočené kanálky**"
+      ],
       "right_term": "Dřeň ledviny (medulla renalis)",
-      "right_desc": "Tmavší žíhaná vrstva tvořená 15–18 ledvinovými pyramidami (vrcholy = papily s otvůrky area cribrosa do kalichů); obsahuje Henleovy kličky a sběrné kanálky.",
-      "key_difference": "Kůra je světlejší a hostí filtrační Malpigiho tělíska, dřeň je tmavší, pyramidová a odvádí moč papilami do kalichů."
+      "right_desc": [
+        "**Tmavší žíhaná vrstva** tvořená **15–18 ledvinovými pyramidami** (vrcholy = papily s otvůrky `area cribrosa` do kalichů)",
+        "Obsahuje **Henleovy kličky** a **sběrné kanálky**"
+      ],
+      "key_difference": "**Kůra** je světlejší a hostí filtrační Malpigiho tělíska, **dřeň** je tmavší, pyramidová a odvádí moč papilami do kalichů."
     },
     {
       "left_term": "ADH (antidiuretický hormon)",
-      "left_desc": "Tvořen buňkami mezimozku a uvolňován ze zadního laloku hypofýzy; působí na distální tubulus a sběrací kanálek, kde zvyšuje zpětnou resorpci vody.",
+      "left_desc": [
+        "Tvořen buňkami **mezimozku** a uvolňován ze **zadního laloku hypofýzy**",
+        "Působí na **distální tubulus a sběrací kanálek**, kde zvyšuje **zpětnou resorpci vody**"
+      ],
       "right_term": "Aldosteron",
-      "right_desc": "Steroidní hormon tvořený v kůře nadledvin; v nefronech zvyšuje zpětnou resorpci Na⁺ (a tím i zadržování vody) a zvyšuje sekreci K⁺.",
-      "key_difference": "ADH z hypofýzy reguluje přímo resorpci vody, aldosteron z kůry nadledvin řídí výměnu iontů (Na⁺ dovnitř, K⁺ ven)."
+      "right_desc": [
+        "Steroidní hormon tvořený v **kůře nadledvin**",
+        "V nefronech zvyšuje **zpětnou resorpci `Na⁺`** (a tím i zadržování vody) a zvyšuje **sekreci `K⁺`**"
+      ],
+      "key_difference": "**`ADH`** z hypofýzy reguluje přímo resorpci **vody**, **aldosteron** z kůry nadledvin řídí výměnu **iontů** (`Na⁺` dovnitř, `K⁺` ven)."
     },
     {
       "left_term": "Zevní svěrač močové trubice",
-      "left_desc": "Tvořen příčně pruhovanou svalovinou v místě průchodu pánevním dnem; jediný svěrač ovládaný vůlí, jeho uvolnění umožňuje mikci.",
+      "left_desc": [
+        "Tvořen **příčně pruhovanou svalovinou** v místě průchodu pánevním dnem",
+        "**Jediný svěrač ovládaný vůlí**, jeho uvolnění umožňuje mikci"
+      ],
       "right_term": "Vnitřní svěrač močové trubice",
-      "right_desc": "Tvořen hladkou svalovinou dna měchýře; neovladatelný vůlí, při močení má malý význam (u muže se uplatňuje při ejakulaci).",
-      "key_difference": "Vůlí ovládáme výhradně zevní příčně pruhovaný svěrač; vnitřní hladký svěrač mikci vědomě neřídí."
+      "right_desc": [
+        "Tvořen **hladkou svalovinou** dna měchýře; **neovladatelný vůlí**",
+        "Při močení má malý význam (u muže se uplatňuje při **ejakulaci**)"
+      ],
+      "key_difference": "Vůlí ovládáme výhradně **zevní příčně pruhovaný svěrač**; **vnitřní hladký svěrač** mikci vědomě neřídí."
     },
     {
       "left_term": "Ženská močová trubice",
-      "left_desc": "Krátká (3–4 cm, šířka cca 6 mm); slouží výhradně jako vývodná cesta močová.",
+      "left_desc": [
+        "**Krátká (3–4 cm**, šířka cca **6 mm**)",
+        "Slouží **výhradně** jako vývodná cesta močová"
+      ],
       "right_term": "Mužská močová trubice",
-      "right_desc": "Dlouhá (20–22 cm); od vústění ductus ejaculatorii je současně vývodnou cestou močovou i pohlavní.",
-      "key_difference": "Výrazný rozdíl v délce a u muže zdvojená funkce močové i pohlavní cesty."
+      "right_desc": [
+        "**Dlouhá (20–22 cm)**",
+        "Od vústění `ductus ejaculatorii` je současně vývodnou cestou **močovou i pohlavní**"
+      ],
+      "key_difference": "Výrazný rozdíl v **délce** a u muže **zdvojená funkce** močové i pohlavní cesty."
     },
     {
       "left_term": "Hemodialýza (umělá ledvina)",
-      "left_desc": "Mimotělní filtrace: krev proudí z arterie přes polopropustnou membránu v lázni s dialyzátem a vrací se zpět do žíly.",
+      "left_desc": [
+        "**Mimotělní filtrace**: krev proudí z arterie přes polopropustnou membránu v lázni s dialyzátem a vrací se zpět do žíly"
+      ],
       "right_term": "Peritoneální dialýza",
-      "right_desc": "Do peritoneální (břišní) dutiny se podávají 2 litry dialyzátu s výměnou po 4 hodinách; filtrační membránou je vlastní pobřišnice.",
-      "key_difference": "Hemodialýza čistí krev mimotělně v přístroji, peritoneální dialýza využívá pobřišnici přímo uvnitř břišní dutiny."
+      "right_desc": [
+        "Do peritoneální (břišní) dutiny se podávají **2 litry dialyzátu** s výměnou po **4 hodinách**",
+        "Filtrační membránou je **vlastní pobřišnice**"
+      ],
+      "key_difference": "**Hemodialýza** čistí krev mimotělně v přístroji, **peritoneální dialýza** využívá **pobřišnici** přímo uvnitř břišní dutiny."
     }
   ],
   "must_know_numbers": [
     {
       "metric": "Denní objem primární moči",
       "value": "150–200 l/den (cca 180 l/den)",
-      "context": "Odpovídá 0,12 l filtrátu za minutu; 99 % se v kanálcích vstřebá zpět"
+      "context": "Odpovídá **0,12 l filtrátu za minutu**; **99 %** se v kanálcích vstřebá zpět"
     },
     {
       "metric": "Denní diuréza (definitivní moč) a patologické prahy",
       "value": "1–1,5 l/den (oligurie < 500 ml, anurie < 100 ml)",
-      "context": "Zkouškové varování; hodnoty za 24 hodin"
+      "context": "Zkouškové varování; hodnoty za **24 hodin**"
     },
     {
       "metric": "Průtok krve ledvinami",
       "value": "1,2–1,3 l/min",
-      "context": "Veškerá krev těla projde ledvinami za 4–5 minut"
+      "context": "Veškerá krev těla projde ledvinami za **4–5 minut**"
     },
     {
       "metric": "Ledvinný práh pro glukózu",
       "value": "10 mmol/l",
-      "context": "Při překročení přechází glukóza do definitivní moči (glykosurie)"
+      "context": "Při překročení přechází glukóza do definitivní moči (**glykosurie**)"
     },
     {
       "metric": "Podíl resorpce filtrátu v kanálcích",
       "value": "75 % – 15 % – 5 % – 4 %",
-      "context": "Proximální tubulus – Henleova klička – distální tubulus – sběrací kanálek (celkem 99 %)"
+      "context": "**Proximální tubulus** – **Henleova klička** – **distální tubulus** – **sběrací kanálek** (celkem **99 %**)"
     },
     {
       "metric": "Počet nefronů v jedné ledvině",
       "value": "cca 1 milion (0,9–1,6 mil.)",
-      "context": "Celková filtrační plocha v jedné ledvině je zhruba 1 m²"
+      "context": "Celková filtrační plocha v jedné ledvině je zhruba **1 m²**"
     },
     {
       "metric": "Fyziologická a maximální kapacita močového měchýře",
       "value": "200–300 cm³ (první nucení) / 500–700 cm³ (maximum)",
-      "context": "Uložen v pánvi za stydkou sponou"
+      "context": "Uložen v pánvi **za stydkou sponou**"
     },
     {
       "metric": "pH definitivní moči",
       "value": "obvykle cca 6,0 (rozmezí 4,5–8,0)",
-      "context": "Většina potravy a metabolitů je kyselinotvorná"
+      "context": "Většina potravy a metabolitů je **kyselinotvorná**"
     }
   ],
   "traps": [
-    "Zařazení sběracího kanálku mezi části nefronu – sběrací kanálek součástí nefronu NENÍ, tvoří až začátek odvodných cest.",
-    "Záměna vas afferens (přívodná tepénka) za vas efferens (užší odvodná tepénka) nebo mylné označení jedné z nich za žílu.",
-    "Prohození hranic oligurie (< 500 ml/24 hod) a anurie (< 100 ml/24 hod) nebo fonetická záměna nefronu za neuron.",
-    "Připsání tvorby aldosteronu ledvinám nebo hypofýze – aldosteron tvoří kůra nadledvin, zatímco ledviny tvoří renin, erytropoetin a aktivní vitamin D.",
-    "Záměna epitelu vývodných cest močových (mnohovrstevný přechodný epitel) za řasinkový nebo respirační epitel z dýchací soustavy."
+    "**Sběrací kanálek mimo nefron**: zařazení sběracího kanálku mezi části nefronu – sběrací kanálek **součástí nefronu NENÍ**, tvoří až začátek odvodných cest.",
+    "**`Vas afferens` × `vas efferens`**: záměna přívodné (`afferens`) a užší odvodné (`efferens`) tepénky nebo mylné označení jedné z nich za **žílu**.",
+    "**Oligurie/anurie a nefron/neuron**: prohození hranic **oligurie (`< 500 ml/24 hod`)** a **anurie (`< 100 ml/24 hod`)** nebo fonetická záměna **nefronu** za **neuron**.",
+    "**Místo tvorby aldosteronu**: připsání tvorby aldosteronu ledvinám nebo hypofýze – **aldosteron** tvoří **kůra nadledvin**, zatímco ledviny tvoří **renin, erytropoetin a aktivní vitamin D**.",
+    "**Epitel močových cest**: záměna epitelu vývodných cest močových (**mnohovrstevný přechodný epitel**) za řasinkový nebo respirační epitel z dýchací soustavy."
   ],
   "questions": [
     {

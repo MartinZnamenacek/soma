@@ -4,154 +4,246 @@
   "exam_alerts": [
     {
       "topic": "Složení krve a krevní elementy (~45 % vs. ~55 %)",
-      "detail": "Krev je cirkulující trofická tkáň složená z tekuté plazmy (~55 %) a krevních elementů (~45 %). Rozlišuj bezjaderné erytrocyty (hemoglobin, přenos O₂ a CO₂), jaderné leukocyty (imunita, diapedéza, fagocytóza: granulocyty – neutrofilní, eozinofilní, bazofilní; agranulocyty – T/B lymfocyty, monocyty) a bezjaderné trombocyty (úlomky megakaryocytů pro srážení krve)."
+      "detail": [
+        "**Krev**: cirkulující trofická tkáň – tekutá **plazma (~55 %)** + **krevní elementy (~45 %)**",
+        "**Erytrocyty** (bezjaderné): **hemoglobin**, přenos `O₂` a `CO₂`",
+        "**Leukocyty** (jaderné): **imunita**, **diapedéza**, **fagocytóza**",
+        "\t**Granulocyty**: neutrofilní, eozinofilní, bazofilní",
+        "\t**Agranulocyty**: `T/B` lymfocyty, monocyty",
+        "**Trombocyty** (bezjaderné): úlomky **megakaryocytů** pro **srážení krve**"
+      ]
     },
     {
       "topic": "Prvky a ionty v plazmě a krvi",
-      "detail": "Na⁺ a K⁺ udržují rovnováhu tekutin (Na⁺ je hlavní kationt ECT, K⁺ hlavní kationt ICT); Ca²⁺ a Mg²⁺ se podílejí na svalových stazích (Ca²⁺ navíc nutný pro srážení krve); Cl⁻ a fosfor (P) pomáhají udržovat stálé pH krve (7,4); železo (Fe²⁺) je nedílnou součástí hemoglobinu."
+      "detail": [
+        "**`Na⁺` a `K⁺`**: udržují **rovnováhu tekutin** (`Na⁺` hlavní kationt `ECT`, `K⁺` hlavní kationt `ICT`)",
+        "**`Ca²⁺` a `Mg²⁺`**: podílejí se na **svalových stazích** (`Ca²⁺` navíc nutný pro **srážení krve**)",
+        "**`Cl⁻` a fosfor (`P`)**: pomáhají udržovat **stálé pH krve (7,4)**",
+        "**Železo (`Fe²⁺`)**: nedílná součást **hemoglobinu**"
+      ]
     },
     {
       "topic": "Glykémie v krvi vs. glukóza v moči (glykosurie)",
-      "detail": "Normální glykémie v krvi je 3,3–5,8 mmol/l (inzulín ji snižuje ↓, glukagon zvyšuje ↑; zásobou je jaterní glykogen). V definitivní moči je glukóza normálně 0; do moči přechází až při překročení ledvinného prahu (~10 mmol/l) → glykosurie (typicky u diabetes mellitus)."
+      "detail": [
+        "**Normální glykémie v krvi**: **3,3–5,8 mmol/l**",
+        "\t**Regulace**: **inzulín** ↓, **glukagon** ↑; zásobou je **jaterní glykogen**",
+        "**Definitivní moč**: glukóza normálně **0**",
+        "\tPřechází až při překročení **ledvinného prahu (~10 mmol/l)** → **glykosurie** (typicky u `diabetes mellitus`)"
+      ]
     },
     {
       "topic": "Krevní plazma vs. krevní sérum",
-      "detail": "Krevní sérum vzniká vysrážením plné krve a odstraněním krevního koláče centrifugací. Složením odpovídá krevní plazmě, ale NEOBSAHUJE fibrinogen ani další srážecí faktory krve."
+      "detail": [
+        "**Krevní sérum**: vzniká **vysrážením plné krve** a odstraněním krevního koláče centrifugací",
+        "Složením odpovídá krevní plazmě, ale **NEOBSAHUJE fibrinogen ani další srážecí faktory krve**"
+      ]
     },
     {
       "topic": "AB0 systém a Rh inkompatibilita v těhotenství",
-      "detail": "Skupina AB má na erytrocytech antigeny A i B a v plazmě žádné protilátky; skupina 0 nemá antigeny, ale má protilátky anti-A i anti-B (skupina A má anti-B, skupina B má anti-A). U Rh faktoru (aglutinogen D) hrozí tvorba mateřských protilátek anti-D a poškození plodu v kombinaci matka Rh− a plod Rh+, hlavně od 2. těhotenství."
+      "detail": [
+        "**`AB0` systém**:",
+        "\t**`AB`**: antigeny `A` i `B`, v plazmě **žádné protilátky**",
+        "\t**`0`**: žádné antigeny, v plazmě **`anti-A` i `anti-B`**",
+        "\t**`A`**: má `anti-B`; **`B`**: má `anti-A`",
+        "**`Rh` faktor (`aglutinogen D`)**: riziko tvorby mateřských protilátek **`anti-D`** a poškození plodu v kombinaci **matka `Rh−` a plod `Rh+`** (hlavně od **2. těhotenství**)"
+      ]
     }
   ],
   "core_facts": [
     {
       "concept": "Plazmatické bílkoviny (~7 % plazmy)",
-      "what_to_know": "Albumin vzniká v játrech, váže vodu v cévách (jeho ztráta vede k otokům) a přenáší mastné kyseliny, léky, kovy a hormony. Globuliny zahrnují protilátky (imunoglobuliny 5 tříd: IgG, IgM, IgA, IgD, IgE), které tvoří lymfatická tkáň. Fibrinogen vzniká v játrech a při poranění tvoří vláknitý fibrin.",
-      "cs_hook_or_mnemonic": "5 tříd imunoglobulinů: GAMDE; Albumin = „Akvárium“ (drží vodu uvnitř cév)."
+      "what_to_know": [
+        "**Albumin**: vzniká v **játrech**, váže vodu v cévách (ztráta vede k **otokům**) a přenáší mastné kyseliny, léky, kovy a hormony",
+        "**Globuliny**: zahrnují protilátky (**imunoglobuliny 5 tříd**: `IgG`, `IgM`, `IgA`, `IgD`, `IgE`), tvoří je **lymfatická tkáň**",
+        "**Fibrinogen**: vzniká v **játrech**, při poranění tvoří vláknitý **fibrin**"
+      ],
+      "cs_hook_or_mnemonic": "5 tříd imunoglobulinů: **`GAMDE`**\n**Albumin** = „Akvárium“ (drží vodu uvnitř cév)"
     },
     {
       "concept": "Hemoglobin a přenos dýchacích plynů",
-      "what_to_know": "Molekula hemoglobinu má bílkovinu globin a 4 hemové skupiny s atomem Fe²⁺ pro vratnou vazbu O₂ (jasně červený oxyhemoglobin). Menší část CO₂ tvoří karbaminohemoglobin, ale hlavní část reaguje v erytrocytu s vodou na H⁺ a HCO₃⁻ (bikarbonát) a cestuje v plazmě.",
-      "cs_hook_or_mnemonic": "CO vytváří na Fe²⁺ pevnou vazbu (karboxyhemoglobin) – funguje jako deadlock, který trvale zablokuje přenašeč."
+      "what_to_know": [
+        "**Stavba hemoglobinu**: bílkovina **globin** + **4 hemové skupiny** s atomem **`Fe²⁺`** pro vratnou vazbu `O₂` (jasně červený **oxyhemoglobin**)",
+        "**Přenos `CO₂`**:",
+        "\tMenší část tvoří **karbaminohemoglobin**",
+        "\tHlavní část reaguje v erytrocytu s vodou na `H⁺` a **`HCO₃⁻` (bikarbonát)** a cestuje v **plazmě**"
+      ],
+      "cs_hook_or_mnemonic": "`CO` vytváří na `Fe²⁺` pevnou vazbu (**karboxyhemoglobin**) – funguje jako deadlock, který trvale zablokuje přenašeč."
     },
     {
       "concept": "Krvetvorba (hematopoéza) a životní cyklus erytrocytů",
-      "what_to_know": "Krevní elementy se samy nedělí a obnovují se v červené kostní dřeni (1,5–2 kg; 75 % bílá řada, 25 % červená řada; s věkem přechází na tukovou žlutou a u starších na šedou). Erytropoézu řídí erytropoetin a vyžaduje Fe, vitamin B₁₂ a kyselinu listovou; vyvržením jádra (enukleací) z erytroblastu vzniká funkční retikulocyt. Erytrocyty zanikají ve slezině, játrech a kostní dřeni (odpadní hem → žlučové barvivo bilirubin).",
-      "cs_hook_or_mnemonic": "Stadia dřeně: Červená (aktivní výroba) → Žlutá (tuková rezerva) → Šedá (vyčerpaná stářím)."
+      "what_to_know": [
+        "Krevní elementy se samy nedělí → obnovují se v **červené kostní dřeni** (**1,5–2 kg**; **75 % bílá řada**, **25 % červená řada**; s věkem přechází na tukovou **žlutou** a u starších na **šedou**)",
+        "**Erytropoéza**: řídí **erytropoetin**; vyžaduje **`Fe`**, **vitamin `B₁₂`** a **kyselinu listovou**",
+        "\tVyvržením jádra (**enukleací**) z erytroblastu vzniká funkční **retikulocyt**",
+        "**Zánik erytrocytů**: ve **slezině, játrech a kostní dřeni** (odpadní hem → žlučové barvivo **bilirubin**)"
+      ],
+      "cs_hook_or_mnemonic": "**Stadia dřeně**: **Červená** (aktivní výroba) → **Žlutá** (tuková rezerva) → **Šedá** (vyčerpaná stářím)."
     },
     {
       "concept": "Hemostáza a koagulační kaskáda",
-      "what_to_know": "Zástava krvácení (7–11 min): 1) vazokonstrikce (serotonin), 2) primární bílý destičkový trombus (adheze na kolagen přes von Willebrandův faktor + agregace přes fibrinogen), 3) hemokoagulace – vnitřní cesta (abnormální stěna/tok) a vnější cesta (poškození tkáně) splývají do společné dráhy: aktivátor protrombinu → protrombin na trombin → rozpustný fibrinogen na nerozpustnou síť fibrinu → definitivní trombus. Destičky uvolňují i růstový faktor PDGF pro hojení.",
-      "cs_hook_or_mnemonic": "Dva různé triggery (vnitřní/vnější event) se sbíhají do jednoho společného pipeline: Protrombin → Trombin → Fibrin."
+      "what_to_know": [
+        "**Zástava krvácení (7–11 min)** – 3 fáze:",
+        "\t1. **Vazokonstrikce** (**serotonin**)",
+        "\t2. **Primární bílý destičkový trombus**: adheze na kolagen přes **von Willebrandův faktor** + agregace přes **fibrinogen**",
+        "\t3. **Hemokoagulace**: **vnitřní cesta** (abnormální stěna/tok) a **vnější cesta** (poškození tkáně) splývají do společné dráhy:",
+        "\t\tAktivátor protrombinu → **protrombin na trombin** → rozpustný **fibrinogen na nerozpustnou síť fibrinu** → definitivní trombus",
+        "Destičky uvolňují i růstový faktor **`PDGF`** pro hojení"
+      ],
+      "cs_hook_or_mnemonic": "Dva různé triggery (vnitřní/vnější event) se sbíhají do jednoho společného pipeline:\n\t**Protrombin → Trombin → Fibrin**"
     },
     {
       "concept": "Funkční specializace leukocytů",
-      "what_to_know": "Granulocyty (75 % leukocytů): neutrofilní (nejčastější, diapedéza, obrana proti bakteriím), eozinofilní (stoupají u alergií a parazitů), bazofilní (v krvi málo, obsahují protisrážlivý heparin). Agranulocyty: lymfocyty (T a B) a monocyty (největší leukocyty s ledvinovitým jádrem; po výstupu do tkání se mění na makrofágy s účinnou nespecifickou fagocytózou).",
-      "cs_hook_or_mnemonic": "Neutrofily = Bakterie, Eozinofily = Alergie/Paraziti, Bazofily = Heparin; Monocyt v tkáni upgraduje na Makrofág."
+      "what_to_know": [
+        "**Granulocyty (75 % leukocytů)**:",
+        "\t**Neutrofilní**: nejčastější, diapedéza, obrana proti **bakteriím**",
+        "\t**Eozinofilní**: stoupají u **alergií a parazitů**",
+        "\t**Bazofilní**: v krvi málo, obsahují protisrážlivý **heparin**",
+        "**Agranulocyty**:",
+        "\t**Lymfocyty** (`T` a `B`)",
+        "\t**Monocyty**: největší leukocyty s ledvinovitým jádrem; po výstupu do tkání se mění na **makrofágy** s účinnou nespecifickou fagocytózou"
+      ],
+      "cs_hook_or_mnemonic": "**Neutrofily** = Bakterie, **Eozinofily** = Alergie/Paraziti, **Bazofily** = Heparin\n**Monocyt** v tkáni upgraduje na **Makrofág**"
     },
     {
       "concept": "Viskozita, hematokrit, sedimentace a hemolýza",
-      "what_to_know": "Viskozita krve je asi 3× vyšší než u vody, způsobují ji hlavně erytrocyty a roste přímo s hematokritem (% erytrocytů v objemu krve). Sedimentace měří rychlost poklesu erytrocytů v nesrážlivé krvi (ošetřené např. citrátem sodným) a zrychluje se při infekci či infarktu; hemolýza je rozpad erytrocytů (stoupá bilirubin, často u novorozenců).",
-      "cs_hook_or_mnemonic": "Citrát sodný „vypne“ srážení (váže Ca²⁺), aby šla změřit čistá gravitační sedimentace podle hmotnosti."
+      "what_to_know": [
+        "**Viskozita krve**: asi **3× vyšší než u vody**, způsobují ji hlavně erytrocyty a roste přímo s **hematokritem** (% erytrocytů v objemu krve)",
+        "**Sedimentace**: měří rychlost poklesu erytrocytů v **nesrážlivé krvi** (ošetřené např. **citrátem sodným**); zrychluje se při infekci či infarktu",
+        "**Hemolýza**: rozpad erytrocytů (stoupá **bilirubin**, často u novorozenců)"
+      ],
+      "cs_hook_or_mnemonic": "**Citrát sodný** „vypne“ srážení (váže `Ca²⁺`), aby šla změřit čistá gravitační sedimentace podle hmotnosti."
     },
     {
       "concept": "Onemocnění krve a zánět",
-      "what_to_know": "Anémie = snížení hemoglobinu (únava, bledost, dušnost). Leukémie = nekontrolovaná tvorba nezralých nefunkčních leukocytů (může vzniknout po ionizujícím záření). Hemofilie = dědičný (obvykle X-vázaný recesivní) nedostatek srážecího faktoru. DIC = koagulopatie s mnohočetnými sraženinami v cévách. Zánět provází fagocyty, zduření, teplota, hnis (zaniklé leukocyty, tkáňové buňky, bakterie) a horečka vyvolaná pyrogeny leukocytů v hypotalamu.",
-      "cs_hook_or_mnemonic": "Pyrogeny z leukocytů přepíší cílovou hodnotu (setpoint) termoregulačního centra v hypotalamu."
+      "what_to_know": [
+        "**Anémie**: snížení hemoglobinu (únava, bledost, dušnost)",
+        "**Leukémie**: nekontrolovaná tvorba nezralých nefunkčních leukocytů (může vzniknout po ionizujícím záření)",
+        "**Hemofilie**: dědičný (obvykle **`X`-vázaný recesivní**) nedostatek srážecího faktoru",
+        "**`DIC`**: koagulopatie s mnohočetnými sraženinami v cévách",
+        "**Zánět**: fagocyty, zduření, teplota, **hnis** (zaniklé leukocyty, tkáňové buňky, bakterie) a **horečka** vyvolaná **pyrogeny** leukocytů v **hypotalamu**"
+      ],
+      "cs_hook_or_mnemonic": "**Pyrogeny** z leukocytů přepíší cílovou hodnotu (setpoint) termoregulačního centra v hypotalamu."
     }
   ],
   "vs_pairs": [
     {
       "left_term": "Aglutinogen",
-      "left_desc": "Povrchový antigen (glykolipid A, B nebo protein D) na membráně erytrocytů.",
+      "left_desc": [
+        "Povrchový **antigen** (glykolipid `A`, `B` nebo protein `D`) na **membráně erytrocytů**"
+      ],
       "right_term": "Aglutinin",
-      "right_desc": "Protilátka (anti-A, anti-B) v krevní plazmě proti nevlastnímu antigenu.",
-      "key_difference": "Aglutinogen je značka na krvince, aglutinin je protilátka v plazmě; setkání stejného písmene (A + anti-A) vyvolá shluknutí a rozpad krvinek."
+      "right_desc": [
+        "**Protilátka** (`anti-A`, `anti-B`) v **krevní plazmě** proti nevlastnímu antigenu"
+      ],
+      "key_difference": "**Aglutinogen** je značka na krvince, **aglutinin** je protilátka v plazmě; setkání stejného písmene (`A + anti-A`) vyvolá shluknutí a rozpad krvinek."
     },
     {
       "left_term": "T-lymfocyty",
-      "left_desc": "Dozrávají v brzlíku (zejména před pubertou); vykonávají buněčnou imunitu (viry, nádory, transplantáty).",
+      "left_desc": [
+        "Dozrávají v **brzlíku** (zejména před pubertou)",
+        "Vykonávají **buněčnou imunitu** (viry, nádory, transplantáty)"
+      ],
       "right_term": "B-lymfocyty",
-      "right_desc": "Po setkání s antigenem se mění na plazmatické buňky tvořící protilátky (Ig) a paměťové buňky.",
-      "key_difference": "T-lymfocyty zajišťují buněčnou imunitu (T = Thymus/brzlík), B-lymfocyty protilátkovou imunitu a paměť pro očkování."
+      "right_desc": [
+        "Po setkání s antigenem se mění na **plazmatické buňky** tvořící **protilátky (`Ig`)** a **paměťové buňky**"
+      ],
+      "key_difference": "**`T`-lymfocyty** zajišťují **buněčnou imunitu** (`T` = Thymus/brzlík), **`B`-lymfocyty** **protilátkovou imunitu** a paměť pro očkování."
     },
     {
       "left_term": "Aktivní imunizace",
-      "left_desc": "Vlastní tvorba protilátek po prodělání choroby nebo po umělém dodání antigenu (očkování).",
+      "left_desc": [
+        "**Vlastní tvorba protilátek** po prodělání choroby nebo po umělém dodání **antigenu** (**očkování**)"
+      ],
       "right_term": "Pasivní imunizace",
-      "right_desc": "Dodání hotových protilátek (imunoglobulinů) injekčně nebo přirozeně přes placentu od matky.",
-      "key_difference": "Aktivní dodává antigen a buduje paměťové buňky, pasivní dodává přímo hotové protilátky bez tvorby vlastní paměti."
+      "right_desc": [
+        "Dodání **hotových protilátek (imunoglobulinů)** injekčně nebo přirozeně přes placentu od matky"
+      ],
+      "key_difference": "**Aktivní** dodává **antigen** a buduje paměťové buňky, **pasivní** dodává přímo **hotové protilátky** bez tvorby vlastní paměti."
     },
     {
       "left_term": "Nespecifická imunita",
-      "left_desc": "Fagocytóza (granulocyty, monocyty, makrofágy), kůže, lyzozym ve slinách, interferony, zvýšení teploty.",
+      "left_desc": [
+        "**Fagocytóza** (granulocyty, monocyty, makrofágy)",
+        "**Kůže**, **lyzozym** ve slinách, **interferony**, zvýšení teploty"
+      ],
       "right_term": "Specifická imunita",
-      "right_desc": "Cílená odpověď na konkrétní antigen přes B-lymfocyty (protilátky) a T-lymfocyty (buněčná obrana).",
-      "key_difference": "Nespecifická zasahuje obecně bez předchozí zkušenosti, specifická vyžaduje rozpoznání antigenu a vytváří paměť."
+      "right_desc": [
+        "Cílená odpověď na **konkrétní antigen**",
+        "Přes **`B`-lymfocyty** (protilátky) a **`T`-lymfocyty** (buněčná obrana)"
+      ],
+      "key_difference": "**Nespecifická** zasahuje obecně bez předchozí zkušenosti, **specifická** vyžaduje rozpoznání antigenu a vytváří paměť."
     },
     {
       "left_term": "Trombóza",
-      "left_desc": "Patologický vznik krevní sraženiny (trombu) uvnitř cévy.",
+      "left_desc": [
+        "Patologický vznik **krevní sraženiny (trombu)** uvnitř cévy"
+      ],
       "right_term": "Embolie",
-      "right_desc": "Ucpání cévy na jiném místě uvolněným vmetkem (embolem) unášeným krevním proudem.",
-      "key_difference": "Trombus vzniká a drží na místě, zatímco embolus je utržený vmetek, který vycestuje a ucpe vzdálenou cévu."
+      "right_desc": [
+        "Ucpání cévy **na jiném místě** uvolněným **vmetkem (embolem)** unášeným krevním proudem"
+      ],
+      "key_difference": "**Trombus** vzniká a drží na místě, zatímco **embolus** je utržený vmetek, který vycestuje a ucpe vzdálenou cévu."
     },
     {
       "left_term": "Karbaminohemoglobin",
-      "left_desc": "Fyziologická, vratná vazba hemoglobinu s oxidem uhličitým (CO₂).",
+      "left_desc": [
+        "**Fyziologická, vratná** vazba hemoglobinu s **oxidem uhličitým (`CO₂`)**"
+      ],
       "right_term": "Karboxyhemoglobin",
-      "right_desc": "Patologická, pevná vazba hemoglobinu s oxidem uhelnatým (CO) při otravě zplodinami.",
-      "key_difference": "„Karbamino-“ běžně přenáší část CO₂, zatímco „karboxy-“ znamená nebezpečné vyřazení hemoglobinu z činnosti oxidem uhelnatým."
+      "right_desc": [
+        "**Patologická, pevná** vazba hemoglobinu s **oxidem uhelnatým (`CO`)** při otravě zplodinami"
+      ],
+      "key_difference": "**„Karbamino-“** běžně přenáší část `CO₂`, zatímco **„karboxy-“** znamená nebezpečné vyřazení hemoglobinu z činnosti oxidem uhelnatým."
     }
   ],
   "must_know_numbers": [
     {
       "metric": "Objem krve a kritická ztráta",
       "value": "5–6 l (muž), cca 4,5 l (žena)",
-      "context": "Náhlá ztráta 1,5 l je životu nebezpečná; postupná snášena až do 2,5 l."
+      "context": "Náhlá ztráta **1,5 l** je životu nebezpečná; postupná snášena až do **2,5 l**."
     },
     {
       "metric": "Normální pH arteriální krve",
       "value": "7,4",
-      "context": "Udržováno pufrovacími ionty plazmy (bikarbonát, chloridy, fosfor) a dýcháním."
+      "context": "Udržováno pufrovacími ionty plazmy (**bikarbonát, chloridy, fosfor**) a dýcháním."
     },
     {
       "metric": "Složení krve, vody v plazmě a hematokrit",
       "value": "Plazma ~55 %, elementy ~45 %; voda 90–92 % plazmy",
-      "context": "Hematokrit (% erytrocytů): ženy 41 %, muži 45 %; bílkoviny tvoří ~7 % plazmy."
+      "context": "**Hematokrit** (% erytrocytů): ženy **41 %**, muži **45 %**\nBílkoviny tvoří **~7 % plazmy**."
     },
     {
       "metric": "Glykémie v krvi a ledvinný práh",
       "value": "3,3–5,8 mmol/l (práh ~10 mmol/l)",
-      "context": "V definitivní moči je glukóza 0; nad ~10 mmol/l vzniká glykosurie."
+      "context": "V definitivní moči je glukóza **0**; nad **~10 mmol/l** vzniká **glykosurie**."
     },
     {
       "metric": "Počty krevních elementů",
       "value": "Ery: 4,8 (Ž) / 5,4 (M) mil./mm³; Leu: 4–10 × 10⁹/l; Trombo: 150–300 × 10⁹/l",
-      "context": "Počet erytrocytů roste se zvyšující se nadmořskou výškou."
+      "context": "Počet **erytrocytů** roste se zvyšující se **nadmořskou výškou**."
     },
     {
       "metric": "Životnost erytrocytů a trombocytů",
       "value": "Erytrocyty 100–120 dnů; trombocyty 7–10 dnů",
-      "context": "U novorozence žijí erytrocyty jen cca 60 dnů; vývoj erytrocytu trvá 7 dnů."
+      "context": "U novorozence žijí erytrocyty jen **cca 60 dnů**; vývoj erytrocytu trvá **7 dnů**."
     },
     {
       "metric": "Distribuce krve v oběhové soustavě",
       "value": "Žíly 50 %, srdce 18 %, tepny 13 %, plicní oběh 12 %, vlásečnice 7 %",
-      "context": "Žíly slouží jako největší objemový zásobník krve v těle."
+      "context": "**Žíly** slouží jako největší objemový zásobník krve v těle."
     },
     {
       "metric": "Zastoupení krevních skupin v ČR a Rh+",
       "value": "A 42 %, 0 37 %, B 14 %, AB 7 %; Rh+ 85 % populace",
-      "context": "Alely A a B jsou kodominantní a obě jsou dominantní vůči alele 0."
+      "context": "Alely **`A` a `B` jsou kodominantní** a obě jsou **dominantní vůči alele `0`**."
     }
   ],
   "traps": [
-    "Záměna plazmy a séra: učitel může tvrdit, že sérum obsahuje fibrinogen nebo že plazma postrádá srážecí faktory – správně sérum = plazma BEZ fibrinogenu a srážecích faktorů.",
-    "Záměna normy glykémie (3,3–5,8 mmol/l) s ledvinným prahem (~10 mmol/l) nebo falešné tvrzení, že v moči zdravého člověka je malé množství glukózy (správně je 0).",
-    "Záměna karbaminohemoglobinu (vratná vazba CO₂) s karboxyhemoglobinem (pevná toxická vazba CO).",
-    "Přehození pravidel AB0 a Rh: skupina 0 sice nemá antigeny, ale má OBĚ protilátky (anti-A, anti-B); u Rh inkompatibility je vždy matka Rh− a plod Rh+, nikoli obráceně.",
-    "Záměna jadernosti a místa vzniku proteinů: jádro mají pouze leukocyty (erytrocyty i trombocyty jsou bezjaderné); albumin a fibrinogen vznikají v játrech, ale imunoglobuliny tvoří lymfatická tkáň."
+    "**Záměna plazmy a séra**: učitel může tvrdit, že sérum obsahuje fibrinogen nebo že plazma postrádá srážecí faktory – správně **sérum = plazma BEZ fibrinogenu a srážecích faktorů**.",
+    "**Glykémie vs. ledvinný práh**: záměna normy glykémie (**3,3–5,8 mmol/l**) s ledvinným prahem (**~10 mmol/l**) nebo falešné tvrzení, že v moči zdravého člověka je malé množství glukózy (správně je **0**).",
+    "**Karbaminohemoglobin × karboxyhemoglobin**: záměna **karbaminohemoglobinu** (vratná vazba `CO₂`) s **karboxyhemoglobinem** (pevná toxická vazba `CO`).",
+    "**Přehození pravidel `AB0` a `Rh`**: skupina **`0`** sice nemá antigeny, ale má **OBĚ protilátky** (`anti-A`, `anti-B`); u `Rh` inkompatibility je vždy **matka `Rh−` a plod `Rh+`**, nikoli obráceně.",
+    "**Jadernost a místo vzniku proteinů**: jádro mají **pouze leukocyty** (erytrocyty i trombocyty jsou bezjaderné); **albumin a fibrinogen** vznikají v **játrech**, ale **imunoglobuliny** tvoří **lymfatická tkáň**."
   ],
   "questions": [
     {

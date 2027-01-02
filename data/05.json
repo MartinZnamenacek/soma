@@ -4,109 +4,208 @@
   "exam_alerts": [
     {
       "topic": "Aktin + myosin a klouzání filament (ne jejich zkracování)",
-      "detail": "Základní myofilamenta jsou tenký aktin a tlustý myosin (červeně podtrženo). Při kontrakci po sobě pouze kloužou — samotná filamenta se nezkracují, zkracuje se celá sarkomera ohraničená Z-liniemi."
+      "detail": [
+        "Základní **myofilamenta**: tenký **aktin** a tlustý **myosin** (červeně podtrženo)",
+        "Při kontrakci po sobě pouze **kloužou** – samotná filamenta se **nezkracují**, zkracuje se celá **sarkomera** ohraničená **`Z`-liniemi**"
+      ]
     },
     {
       "topic": "Hladká svalovina nemá myofibrily ani sarkomery",
-      "detail": "Červené varování ve slidech: myofibrily a sarkomery se u hladké svaloviny nevyskytují, proto nemá příčné pruhování. Aktin a myosin však obsahuje — kříží se do mřížovité struktury upnuté na denzní tělíska."
+      "detail": [
+        "Červené varování ve slidech: **myofibrily a sarkomery** se u hladké svaloviny **nevyskytují**, proto nemá příčné pruhování",
+        "**Aktin a myosin** však obsahuje – kříží se do **mřížovité struktury** upnuté na **denzní tělíska**"
+      ]
     },
     {
       "topic": "Sval = orgán × svalové vlákno = syncytium",
-      "detail": "Sval (musculus) je celý orgán složený ze svalové tkáně, vaziva, nervů a cév. Svalové vlákno (rhabdomyocyt) je naproti tomu jediná dlouhá mnohojaderná buňka kosterní svaloviny vzniklá splynutím mnoha buněk (syncytium)."
+      "detail": [
+        "**Sval (`musculus`)**: celý **orgán** složený ze svalové tkáně, vaziva, nervů a cév",
+        "**Svalové vlákno (`rhabdomyocyt`)**: jediná dlouhá **mnohojaderná buňka** kosterní svaloviny vzniklá splynutím mnoha buněk (**syncytium**)"
+      ]
     },
     {
       "topic": "Postmitotický myokard a automatický převodní systém",
-      "detail": "Kardiomyocyty jsou postmitotické, takže regenerace srdečního svalu je velmi omezená a poškození se hojí vazivovou jizvou. Vzruchy generuje převodní myokard automaticky a nezávisle; autonomní nervy srdeční akci jen zrychlují nebo zpomalují."
+      "detail": [
+        "**Kardiomyocyty jsou postmitotické** → regenerace srdečního svalu je velmi omezená a poškození se hojí **vazivovou jizvou**",
+        "Vzruchy generuje **převodní myokard automaticky a nezávisle**; autonomní nervy srdeční akci jen **zrychlují nebo zpomalují**"
+      ]
     },
     {
       "topic": "Kosterní svalovina mimo kosti a kruhový sval ústní",
-      "detail": "Příčně pruhovaná kosterní svalovina se neupíná jen na kosti — tvoří i mimické svaly upínající se do kůže (včetně kruhového svalu ústního, který NEPATŘÍ mezi žvýkací svaly!), jazyk, stěnu hltanu a část jícnu."
+      "detail": [
+        "Příčně pruhovaná kosterní svalovina se neupíná jen na kosti – tvoří i **mimické svaly** upínající se do kůže, **jazyk**, stěnu **hltanu** a část **jícnu**",
+        "\tPozor: **kruhový sval ústní NEPATŘÍ mezi žvýkací svaly** (je to mimický sval)"
+      ]
     }
   ],
   "core_facts": [
     {
       "concept": "4 základní vlastnosti a energetika svalové tkáně",
-      "what_to_know": "Vzrušivost (reakce na podněty), kontraktibilita (stah/zkrácení), distenzibilita (prodloužení/roztažení) a elasticita (návrat po zatížení do původního stavu). Sval mění chemickou energii živin v kinetickou energii a teplo.",
-      "cs_hook_or_mnemonic": "Akronym VKDE (Vzrušivost → Kontrakce → Distenze → Elasticita); energeticky funguje sval jako aktuátor produkující práci a odpadní teplo."
+      "what_to_know": [
+        "**Vzrušivost**: reakce na podněty",
+        "**Kontraktibilita**: stah/zkrácení",
+        "**Distenzibilita**: prodloužení/roztažení",
+        "**Elasticita**: návrat po zatížení do původního stavu",
+        "**Energetika**: sval mění **chemickou energii živin** v **kinetickou energii** a **teplo**"
+      ],
+      "cs_hook_or_mnemonic": "Akronym **`VKDE`** (Vzrušivost → Kontrakce → Distenze → Elasticita); energeticky funguje sval jako aktuátor produkující práci a odpadní teplo."
     },
     {
       "concept": "Specifická terminologie svalové buňky (prefix sarko-)",
-      "what_to_know": "Buněčná membrána = sarkolema, cytoplazma = sarkoplazma, endoplazmatické retikulum = sarkoplazmatické retikulum (zásobárna Ca²⁺).",
-      "cs_hook_or_mnemonic": "Namespace aliasing: běžné buněčné komponenty přejmenované pod prefix sarko- (řec. sarx = maso)."
+      "what_to_know": [
+        "Buněčná membrána = **sarkolema**",
+        "Cytoplazma = **sarkoplazma**",
+        "Endoplazmatické retikulum = **sarkoplazmatické retikulum** (zásobárna `Ca²⁺`)"
+      ],
+      "cs_hook_or_mnemonic": "Namespace aliasing: běžné buněčné komponenty přejmenované pod prefix `sarko-` (řec. `sarx` = maso)."
     },
     {
       "concept": "Mechanismus kontrakce a relaxace kosterního svalu",
-      "what_to_know": "Kontrakce: ACh z motorického neuronu na nikotinový receptor (AChR) → akční potenciál po sarkolemě a T-tubulech → uvolnění Ca²⁺ ze SR → vazba Ca²⁺ na troponin C → tropomyosin odkryje aktin → příčné můstky poháněné ATP. Relaxace: acetylcholinesteráza (AChE) rozloží ACh a pumpa SERCA načerpá Ca²⁺ zpět do SR.",
-      "cs_hook_or_mnemonic": "Event-driven pipeline: ACh (trigger) → T-tubuly (sběrnice) → Ca²⁺ na troponin C (odemkne zámek tropomyosinu) → ATP cyklus; AChE + SERCA provedou reset."
+      "what_to_know": [
+        "**Kontrakce**:",
+        "\t`ACh` z motorického neuronu na nikotinový receptor (`AChR`) → akční potenciál po sarkolemě a `T`-tubulech",
+        "\tUvolnění `Ca²⁺` ze `SR` → vazba `Ca²⁺` na **troponin C** → **tropomyosin** odkryje aktin → **příčné můstky** poháněné `ATP`",
+        "**Relaxace**: **acetylcholinesteráza (`AChE`)** rozloží `ACh` a pumpa **`SERCA`** načerpá `Ca²⁺` zpět do `SR`"
+      ],
+      "cs_hook_or_mnemonic": "**Event-driven pipeline**:\n\t`ACh` (trigger) → `T`-tubuly (sběrnice) → `Ca²⁺` na troponin C (odemkne zámek tropomyosinu) → `ATP` cyklus\n\t`AChE` + `SERCA` provedou reset"
     },
     {
       "concept": "Hierarchie kosterního svalu, vazivové obaly a šlachy",
-      "what_to_know": "Od celku k detailu: kosterní sval > svalový snopec > svalový snopeček > svalové vlákno > myofibrila > sarkomera. Obaly: endomysium (kolem vlákna), perimysium (kolem snopce), epimysium (kolem vlastního svalu), fascie (povázka kryjící svaly). Obaly se sbíhají ve šlachy (tendo), v místech tření chráněné šlachovými pochvami (vaginae tendinum) se synoviální tekutinou.",
-      "cs_hook_or_mnemonic": "Vrstvená enkapsulace zevnitř ven: Endo (uvnitř u vlákna) → Peri (kolem snopce) → Epi (povrch svalu) → Fascie (vnější plášť)."
+      "what_to_know": [
+        "**Hierarchie (od celku k detailu)**: kosterní sval > svalový snopec > svalový snopeček > svalové vlákno > myofibrila > sarkomera",
+        "**Vazivové obaly (zevnitř ven)**:",
+        "\t`Endomysium` (kolem vlákna) → `perimysium` (kolem snopce) → `epimysium` (kolem vlastního svalu) → **fascie** (povázka kryjící svaly)",
+        "**Šlachy (`tendo`)**: obaly se v ně sbíhají; v místech tření chráněné **šlachovými pochvami (`vaginae tendinum`)** se synoviální tekutinou"
+      ],
+      "cs_hook_or_mnemonic": "**Vrstvená enkapsulace zevnitř ven**: `Endo` (uvnitř u vlákna) → `Peri` (kolem snopce) → `Epi` (povrch svalu) → **Fascie** (vnější plášť)."
     },
     {
       "concept": "Tvary svalů a silový kompromis zpeření",
-      "what_to_know": "Rozlišujeme svaly ploché, dlouhé (tvoří bříška či hlavy) a zpeřené (jedno-, dvoj- a mnohozpeřené). U zpeřených se snopce upínají šikmo ke šlaše/aponeuróze — soustředí více vláken a vyvinou větší sílu, ale za cenu menšího rozsahu zkrácení.",
-      "cs_hook_or_mnemonic": "Klasický inženýrský trade-off: zpeření paralelizuje více vláken pro vyšší sílu na úkor kratší dráhy zkrácení."
+      "what_to_know": [
+        "**Základní tvary**: **ploché**, **dlouhé** (tvoří bříška či hlavy) a **zpeřené** (jedno-, dvoj- a mnohozpeřené)",
+        "**Zpeřené svaly**: snopce se upínají šikmo ke šlaše/aponeuróze → soustředí **více vláken** a vyvinou **větší sílu**, ale za cenu **menšího rozsahu zkrácení**"
+      ],
+      "cs_hook_or_mnemonic": "Klasický inženýrský trade-off: **zpeření** paralelizuje více vláken pro vyšší sílu na úkor kratší dráhy zkrácení."
     },
     {
       "concept": "Funkční role svalů a protichůdné dvojice",
-      "what_to_know": "Protagonisté (iniciátoři), agonista × antagonista (protichůdný pohyb), synergisté (spoluúčastní se), neutralizační svaly (ruší nežádoucí směry). Dvojice: flexory (ohýbače) × extenzory (natahovače), abduktory (odtahovače) × adduktory (přitahovače), sfinktery (svěrače) × dilatátory (rozvěrače), pronátory (vnitřní rotátory) × supinátory (vnější rotátory), levátory (zdvihače) × depresory (stahovače).",
-      "cs_hook_or_mnemonic": "AB-dukce = od těla (ABsent), AD-dukce = k tělu (ADd); SUPinace = dlaň vzhůru (jako při držení misky polévky – soup)."
+      "what_to_know": [
+        "**Funkční role**: **protagonisté** (iniciátoři), **agonista × antagonista** (protichůdný pohyb), **synergisté** (spoluúčastní se), **neutralizační svaly** (ruší nežádoucí směry)",
+        "**Protichůdné dvojice**:",
+        "\t**Flexory** (ohýbače) × **extenzory** (natahovače)",
+        "\t**Abduktory** (odtahovače) × **adduktory** (přitahovače)",
+        "\t**Sfinktery** (svěrače) × **dilatátory** (rozvěrače)",
+        "\t**Pronátory** (vnitřní rotátory) × **supinátory** (vnější rotátory)",
+        "\t**Levátory** (zdvihače) × **depresory** (stahovače)"
+      ],
+      "cs_hook_or_mnemonic": "**AB-dukce** = od těla (ABsent), **AD-dukce** = k tělu (ADd)\n**SUPinace** = dlaň vzhůru (jako při držení misky polévky – soup)"
     },
     {
       "concept": "Hlavní svaly hlavy, hrudníku, bránice a břicha",
-      "what_to_know": "Hlava: 4 párové žvýkací (spánkový, žvýkací, 2 křídlaté); 6 okohybných (4 přímé ze společného šlachového prstence na hrotu očnice + 2 šikmé zvlášť). Bránice je kupolovitá svalo-šlachová blána oddělující hrudní a břišní dutinu a hlavní nádechový sval. Břišní svaly (přímé spojené lineou albou, zevní a vnitřní šikmý, příčný, čtyřhranný bederní) tvoří břišní lis.",
-      "cs_hook_or_mnemonic": "Bránice pracuje jako hlavní píst pro nádech (snižuje tlak v hrudníku), zatímco břišní lis zvyšuje tlak v břiše pro vyprazdňování."
+      "what_to_know": [
+        "**Hlava**:",
+        "\t**4 párové žvýkací**: spánkový, žvýkací, 2 křídlaté",
+        "\t**6 okohybných**: 4 přímé ze společného šlachového prstence na hrotu očnice + 2 šikmé zvlášť",
+        "**Bránice**: kupolovitá svalo-šlachová blána oddělující hrudní a břišní dutinu; **hlavní nádechový sval**",
+        "**Břišní svaly** (tvoří **břišní lis**): přímé spojené `lineou albou`, zevní a vnitřní šikmý, příčný, čtyřhranný bederní"
+      ],
+      "cs_hook_or_mnemonic": "**Bránice** pracuje jako hlavní píst pro nádech (snižuje tlak v hrudníku), zatímco **břišní lis** zvyšuje tlak v břiše pro vyprazdňování."
     },
     {
       "concept": "Klíčové svaly zad a končetin",
-      "what_to_know": "Záda: povrchově plochý trapézový a široký zádový sval (pohyb lopatky a paže), v hloubce vzpřimovač páteře (vzpřímení a otáčení páteře). Rameno a paže: nadhřebenový sval zahajuje abdukci, deltový je hlavní abduktor, rotátorová manžeta stabilizuje hlavici; biceps dělá flexi a supinaci předloktí, triceps extenzi. Dolní končetina: velký hýžďový (extenze stehna), střední a malý (abdukce + stabilizace pánve), čtyřhlavý stehenní (extenze kolene; kyčel ohýbá jen m. rectus femoris), trojhlavý lýtkový (Achillovou šlachou na patní kost).",
-      "cs_hook_or_mnemonic": "Rameno: nadhřebenový je startér abdukce, deltový hlavní motor; stehno: ze 4 hlav čtyřhlavého svalu přesahuje na kyčel jen rovný sval (m. rectus femoris)."
+      "what_to_know": [
+        "**Záda**: povrchově plochý **trapézový** a **široký zádový sval** (pohyb lopatky a paže); v hloubce **vzpřimovač páteře** (vzpřímení a otáčení páteře)",
+        "**Rameno a paže**: **nadhřebenový sval** zahajuje abdukci, **deltový** je hlavní abduktor, **rotátorová manžeta** stabilizuje hlavici; **biceps** dělá flexi a supinaci předloktí, **triceps** extenzi",
+        "**Dolní končetina**:",
+        "\t**Velký hýžďový**: extenze stehna; **střední a malý**: abdukce + stabilizace pánve",
+        "\t**Čtyřhlavý stehenní**: extenze kolene (kyčel ohýbá jen `m. rectus femoris`)",
+        "\t**Trojhlavý lýtkový**: Achillovou šlachou na patní kost"
+      ],
+      "cs_hook_or_mnemonic": "**Rameno**: nadhřebenový je startér abdukce, deltový hlavní motor\n**Stehno**: ze 4 hlav čtyřhlavého svalu přesahuje na kyčel jen rovný sval (`m. rectus femoris`)"
     }
   ],
   "vs_pairs": [
     {
       "left_term": "Kosterní svalovina (rhabdomyocyt)",
-      "left_desc": "Dlouhá mnohojaderná vlákna (⌀ 25–100 μm) s příčným pruhováním, rychlá kontrakce, volní řízení míšními a hlavovými nervy, regenerace z kmenových (satelitních) buněk.",
+      "left_desc": [
+        "Dlouhá **mnohojaderná vlákna** (`⌀ 25–100 μm`) s **příčným pruhováním**",
+        "**Rychlá kontrakce**, **volní řízení** míšními a hlavovými nervy",
+        "Regenerace z **kmenových (satelitních) buněk**"
+      ],
       "right_term": "Hladká svalovina (leiomyocyt)",
-      "right_desc": "Vřetenovité jednojaderné buňky (⌀ 3–10 μm) bez pruhování, pomalá a dlouhotrvající kontrakce s velkou výdrží a tonem, mimovolní (autonomní nervy, hormony), snadná regenerace dělením.",
-      "key_difference": "Rychlý volní pohyb s příčným pruhováním vs. pomalý vytrvalý mimovolní pohyb stěn dutých orgánů a cév bez pruhování."
+      "right_desc": [
+        "Vřetenovité **jednojaderné buňky** (`⌀ 3–10 μm`) **bez pruhování**",
+        "**Pomalá a dlouhotrvající kontrakce** s velkou výdrží a tonem, **mimovolní** (autonomní nervy, hormony)",
+        "Snadná regenerace **dělením**"
+      ],
+      "key_difference": "Rychlý **volní** pohyb s příčným pruhováním vs. pomalý vytrvalý **mimovolní** pohyb stěn dutých orgánů a cév bez pruhování."
     },
     {
       "left_term": "Srdeční svalovina (kardiomyocyt)",
-      "left_desc": "Větvené buňky s 1–2 jádry (⌀ 15 μm) spojené interkalárními disky, rytmická automatická kontrakce vysoce odolná vůči únavě, tvoří střední vrstvu stěny srdce (myokard).",
+      "left_desc": [
+        "**Větvené buňky** s **1–2 jádry** (`⌀ 15 μm`) spojené **interkalárními disky**",
+        "**Rytmická automatická kontrakce** vysoce odolná vůči únavě",
+        "Tvoří střední vrstvu stěny srdce (**myokard**)"
+      ],
       "right_term": "Kosterní svalovina (rhabdomyocyt)",
-      "right_desc": "Nevětvená mnohojaderná vlákna bez interkalárních disků, kontrakce vyvolaná nervovým podnětem na nervosvalové ploténce, unavitelnost závisí na typu vláken a zátěži.",
-      "key_difference": "Obě jsou příčně pruhované (mají sarkomery), ale srdeční se skládá z větvených buněk propojených interkalárními disky a pracuje automaticky."
+      "right_desc": [
+        "**Nevětvená mnohojaderná vlákna** bez interkalárních disků",
+        "Kontrakce vyvolaná nervovým podnětem na **nervosvalové ploténce**",
+        "Unavitelnost závisí na typu vláken a zátěži"
+      ],
+      "key_difference": "Obě jsou **příčně pruhované** (mají sarkomery), ale **srdeční** se skládá z větvených buněk propojených **interkalárními disky** a pracuje **automaticky**."
     },
     {
       "left_term": "Začátek svalu (origo)",
-      "left_desc": "Relativně méně pohyblivé, obvykle proximální připojení svalu; vícehlavý sval má několik oddělených začátků (hlav, caput).",
+      "left_desc": [
+        "Relativně **méně pohyblivé**, obvykle **proximální** připojení svalu",
+        "Vícehlavý sval má několik oddělených začátků (**hlav**, `caput`)"
+      ],
       "right_term": "Úpon svalu (insertio)",
-      "right_desc": "Relativně pohyblivější, obvykle distální připojení svalu, na které šlacha přenáší tah svalového bříška (venter).",
-      "key_difference": "Origo je stabilnější proximální kotva, insertio je pohyblivější distální bod přenosu síly."
+      "right_desc": [
+        "Relativně **pohyblivější**, obvykle **distální** připojení svalu",
+        "Šlacha na něj přenáší tah svalového bříška (`venter`)"
+      ],
+      "key_difference": "`Origo` je stabilnější **proximální kotva**, `insertio` je pohyblivější **distální bod** přenosu síly."
     },
     {
       "left_term": "Tendinopatie",
-      "left_desc": "Poškození z opakovaného přetížení postihující samotnou šlachu (kolagenní svazky s tenocyty; náhlá síla ji může i přetrhnout).",
+      "left_desc": [
+        "Poškození z opakovaného přetížení postihující **samotnou šlachu** (kolagenní svazky s tenocyty)",
+        "Náhlá síla ji může i přetrhnout"
+      ],
       "right_term": "Entezopatie",
-      "right_desc": "Poškození z přetížení postihující přímo místo připojení šlachy ke kosti neboli entézu (např. tenisový loket, skokanské koleno).",
-      "key_difference": "Tendinopatie se týká vlastní šlachy (tendo), entezopatie jejího úponu ke kosti (entézy)."
+      "right_desc": [
+        "Poškození z přetížení postihující přímo **místo připojení šlachy ke kosti** neboli **entézu**",
+        "Např. **tenisový loket**, **skokanské koleno**"
+      ],
+      "key_difference": "**Tendinopatie** se týká vlastní **šlachy (`tendo`)**, **entezopatie** jejího **úponu ke kosti (`entézy`)**."
     },
     {
       "left_term": "Zevní mezižeberní svaly",
-      "left_desc": "Pomáhají při nádechu (spolupracují s hlavním nádechovým svalem – bránicí).",
+      "left_desc": [
+        "Pomáhají při **nádechu**",
+        "Spolupracují s hlavním nádechovým svalem – **bránicí**"
+      ],
       "right_term": "Vnitřní mezižeberní svaly",
-      "right_desc": "Podílejí se zejména na usilovném výdechu.",
-      "key_difference": "Zevní = nádech, vnitřní = usilovný výdech."
+      "right_desc": [
+        "Podílejí se zejména na **usilovném výdechu**"
+      ],
+      "key_difference": "**Zevní** = nádech, **vnitřní** = usilovný výdech."
     },
     {
       "left_term": "Tetanus (Clostridium tetani)",
-      "left_desc": "Spory vnikají poraněním; neurotoxin blokuje uvolňování inhibičních mediátorů v CNS → svalová ztuhlost a bolestivé křeče (trismus, opistotonus); hlavní prevencí je očkování.",
+      "left_desc": [
+        "Spory vnikají poraněním; neurotoxin **blokuje uvolňování inhibičních mediátorů v `CNS`**",
+        "Projev: **svalová ztuhlost a bolestivé křeče** (`trismus`, `opistotonus`)",
+        "Hlavní prevencí je **očkování**"
+      ],
       "right_term": "Botulismus (Clostridium botulinum)",
-      "right_desc": "Anaerobní bakterie (toxin je termolabilní, ale spory jsou vůči teplu velmi odolné); botulotoxin blokuje uvolňování ACh na nervosvalové ploténce → symetrická sestupná chabá obrna.",
-      "key_difference": "Tetanus vyvolává křeče blokádou inhibice v CNS, botulismus chabou obrnu blokádou ACh na nervosvalové ploténce; oba hrozí respiračním selháním."
+      "right_desc": [
+        "Anaerobní bakterie (**toxin je termolabilní**, ale **spory jsou vůči teplu velmi odolné**)",
+        "**Botulotoxin blokuje uvolňování `ACh`** na nervosvalové ploténce → **symetrická sestupná chabá obrna**"
+      ],
+      "key_difference": "**Tetanus** vyvolává **křeče** blokádou inhibice v `CNS`, **botulismus** **chabou obrnu** blokádou `ACh` na nervosvalové ploténce; oba hrozí **respiračním selháním**."
     }
   ],
   "must_know_numbers": [
@@ -118,22 +217,22 @@
     {
       "metric": "Chemické složení svalové buňky",
       "value": "75 % H₂O, 20 % organické látky",
-      "context": "Organické = aktin, myosin, troponin, tropomyosin, myoglobin, glykogen; zbytek ionty K⁺, Na⁺, Ca²⁺"
+      "context": "**Organické**: aktin, myosin, troponin, tropomyosin, myoglobin, glykogen\n**Zbytek**: ionty `K⁺`, `Na⁺`, `Ca²⁺`"
     },
     {
       "metric": "Počet svalů v lidském těle",
       "value": "více než 450 samostatných, celkem přes 600",
-      "context": "Většina svalů je uspořádána párově"
+      "context": "Většina svalů je uspořádána **párově**"
     },
     {
       "metric": "Délka a průměr kosterního svalového vlákna",
       "value": "délka až 40 cm, ⌀ 25–100 μm",
-      "context": "Srovnání: leiomyocyt ⌀ 3–10 μm, kardiomyocyt ⌀ 15 μm"
+      "context": "Srovnání: **leiomyocyt** `⌀ 3–10 μm`, **kardiomyocyt** `⌀ 15 μm`"
     },
     {
       "metric": "Počet žvýkacích a okohybných svalů",
       "value": "4 párové žvýkací; 6 okohybných (4 přímé + 2 šikmé)",
-      "context": "4 přímé okohybné začínají ve společném šlachovém prstenci na hrotu očnice"
+      "context": "**4 přímé okohybné** začínají ve společném šlachovém prstenci na hrotu očnice"
     },
     {
       "metric": "Tloušťka bránice",
@@ -143,15 +242,15 @@
     {
       "metric": "Inkubační doba tetanu",
       "value": "3–21 dní",
-      "context": "Období od vniknutí spor Clostridium tetani poraněním do rozvoje příznaků"
+      "context": "Období od vniknutí spor `Clostridium tetani` poraněním do rozvoje příznaků"
     }
   ],
   "traps": [
-    "Zkracování filament vs. sarkomery: Špatná odpověď tvrdí, že se při stahu zkracují samotná vlákna aktinu a myosinu — ta ale jen kloužou po sobě a zkracuje se sarkomera.",
-    "Hladká svalovina „bez aktinu a myosinu“: Chyták zaměňuje chybějící příčné pruhování za absenci kontraktilních bílkovin; hladká svalovina aktin i myosin má, jen netvoří myofibrily a sarkomery.",
-    "Kruhový sval ústní jako žvýkací sval: Ač se podílí na příjmu potravy, patří mezi svaly mimické (do kůže), nikoli mezi 4 párové žvýkací svaly.",
-    "Autonomní nervy „spouštějí“ srdeční tep: Sympatikus a parasympatikus srdeční činnost jen zrychlují či zpomalují; základní rytmus vytváří převodní myokard zcela automaticky.",
-    "Prohození tetanu a botulismu nebo mezižeberních svalů: Tetanus = křeče (blokáda inhibice v CNS), botulismus = chabá obrna (blokáda ACh na ploténce); nádechu pomáhají zevní a výdechu vnitřní mezižeberní svaly."
+    "**Zkracování filament vs. sarkomery**: špatná odpověď tvrdí, že se při stahu zkracují samotná vlákna aktinu a myosinu – ta ale jen **kloužou po sobě** a zkracuje se **sarkomera**.",
+    "**Hladká svalovina „bez aktinu a myosinu“**: chyták zaměňuje chybějící příčné pruhování za absenci kontraktilních bílkovin; hladká svalovina **aktin i myosin má**, jen netvoří myofibrily a sarkomery.",
+    "**Kruhový sval ústní jako žvýkací sval**: ač se podílí na příjmu potravy, patří mezi svaly **mimické** (do kůže), nikoli mezi **4 párové žvýkací svaly**.",
+    "**Autonomní nervy „spouštějí“ srdeční tep**: sympatikus a parasympatikus srdeční činnost jen **zrychlují či zpomalují**; základní rytmus vytváří **převodní myokard** zcela automaticky.",
+    "**Prohození tetanu/botulismu a mezižeberních svalů**:\n\t**Tetanus** = křeče (blokáda inhibice v `CNS`) × **botulismus** = chabá obrna (blokáda `ACh` na ploténce)\n\t**Nádech** = zevní mezižeberní × **výdech** = vnitřní mezižeberní svaly"
   ],
   "questions": [
     {

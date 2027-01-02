@@ -4,140 +4,215 @@
   "exam_alerts": [
     {
       "topic": "Jednosměrný tok mízy k srdci",
-      "detail": "Mízní soustava není uzavřený okruh — tvoří přísně jednosměrnou dráhu ze slepých kapilár v mezibuněčných prostorech směrem k srdci do velkých žil. Doplňuje cévní soustavu a odváděním přebytečného tkáňového moku brání vzniku otoků (lymfedémů)."
+      "detail": [
+        "Mízní soustava **není uzavřený okruh** – tvoří přísně **jednosměrnou dráhu** ze slepých kapilár v mezibuněčných prostorech směrem k srdci do **velkých žil**",
+        "Doplňuje cévní soustavu a odváděním přebytečného tkáňového moku brání vzniku otoků (**lymfedémů**)"
+      ]
     },
     {
       "topic": "Mozkový parenchym × mozkové pleny",
-      "detail": "Mízní vlásečnice chybějí v chrupavce, rohovce a přímo v mozkovém parenchymu. V mozkových plenách však lymfatické cévy přítomny jsou (podrobně popsány v roce 2015), jen nepronikají do vlastní mozkové tkáně."
+      "detail": [
+        "Mízní vlásečnice **chybějí** v **chrupavce**, **rohovce** a přímo v **mozkovém parenchymu**",
+        "V **mozkových plenách** však lymfatické cévy **přítomny jsou** (podrobně popsány v roce **2015**), jen nepronikají do vlastní mozkové tkáně"
+      ]
     },
     {
       "topic": "Waldeyerův okruh mandlí (párové × nepárové)",
-      "detail": "Mandle patrové a tubární jsou párové, kdežto hltanová (nosní) a jazyková jsou nepárové. Společně tvoří Waldeyerův okruh — klíčové místo slizniční imunity pro vdechované a přijímané antigeny."
+      "detail": [
+        "**Párové**: mandle **patrové** a **tubární**",
+        "**Nepárové**: mandle **hltanová (nosní)** a **jazyková**",
+        "Společně tvoří **Waldeyerův okruh** – klíčové místo **slizniční imunity** pro vdechované a přijímané antigeny"
+      ]
     },
     {
       "topic": "Řetězce uzlin, sentinelová uzlina a metastáza",
-      "detail": "Mízní uzliny jsou řazeny do řetězců pro stupňovitou a opakovanou filtraci mízy, zachycují patogeny i nádorové buňky. Proto se u nádorů vyšetřuje nebo odstraňuje sentinelová či spádová uzlina; metastáza je druhotné nádorové ložisko z primárního nádoru."
+      "detail": [
+        "Mízní uzliny jsou řazeny do **řetězců** pro stupňovitou a opakovanou filtraci mízy → zachycují patogeny i **nádorové buňky**",
+        "U nádorů se proto vyšetřuje nebo odstraňuje **sentinelová** či **spádová uzlina**",
+        "**Metastáza**: druhotné nádorové ložisko z primárního nádoru"
+      ]
     }
   ],
   "core_facts": [
     {
       "concept": "Tvorba mízy a střevní chylus",
-      "what_to_know": "Tlak krve v kapilárách filtruje část plazmy do mezibuněčných prostor (tkáňový mok), jehož přebytek vstupuje do slepých mízních kapilár (1 vrstva endotelu, velká propustnost i pro makromolekuly a bakterie). Míza ze střeva transportuje vstřebané tuky (chylomikrony) a vitaminy rozpustné v tucích — je bělavá a nazývá se chylus.",
+      "what_to_know": [
+        "Tlak krve v kapilárách filtruje část plazmy do mezibuněčných prostor (**tkáňový mok**), jehož přebytek vstupuje do **slepých mízních kapilár** (1 vrstva endotelu, velká propustnost i pro makromolekuly a bakterie)",
+        "**Střevní chylus**: míza ze střeva transportující vstřebané tuky (**chylomikrony**) a vitaminy rozpustné v tucích → má **bělavé** zabarvení"
+      ],
       "cs_hook_or_mnemonic": "Mízní síť je přepadový odvodňovač (overflow collector) kapilár + dedikovaná sběrnice pro velké tukové pakety ze střeva."
     },
     {
       "concept": "Pohyb mízy bez centrální pumpy",
-      "what_to_know": "Lymfatická soustava nemá vlastní srdce; tok pohání nitrohrudní podtlak, činnost dýchacích svalů, peristaltika hladké svaloviny míznic a kontrakce kosterních svalů (lze urychlit masáží). Zpětnému toku brání kapsičkovité párové chlopně, které jsou četnější než u žil.",
-      "cs_hook_or_mnemonic": "Jednosměrné diody (chlopně) mění okolní mechanické kmity (svaly, dech) na usměrněný tok bez centrální pumpy."
+      "what_to_know": [
+        "Lymfatická soustava **nemá vlastní srdce**",
+        "**Poháněcí mechanismy**: **nitrohrudní podtlak**, činnost **dýchacích svalů**, **peristaltika hladké svaloviny míznic** a **kontrakce kosterních svalů** (lze urychlit masáží)",
+        "**Zpětnému toku brání**: kapsičkovité **párové chlopně** (**četnější než u žil**)"
+      ],
+      "cs_hook_or_mnemonic": "Jednosměrné diody (**chlopně**) mění okolní mechanické kmity (svaly, dech) na usměrněný tok bez centrální pumpy."
     },
     {
       "concept": "Stavba a zóny mízní uzliny (nodus lymphoideus)",
-      "what_to_know": "Fazolovitý orgán s vazivovým pouzdrem, trámci a retikulárním stromatem. Míza přitéká po konvexní straně (vasa afferentia) a odtéká v brance/hilu (vas efferens); v kůře (cortex) převažují B-lymfocyty, v parakortexu T-lymfocyty, ve dřeni plazmatické buňky + všude makrofágy a dendritické buňky. Při infekci se lymfocyty množí, uzliny se zvětšují a tok se zpomaluje.",
-      "cs_hook_or_mnemonic": "Afferent = Arrive (přitéká po obvodu), Efferent = Exit (odtéká hilem); v kůře B, v parakortexu T."
+      "what_to_know": [
+        "Fazolovitý orgán s vazivovým pouzdrem, trámci a retikulárním stromatem",
+        "**Průtok mízy**: přitéká po konvexní straně (`vasa afferentia`) → odtéká v brance/hilu (`vas efferens`)",
+        "**Buněčné zóny**:",
+        "\t**Kůra (`cortex`)**: převažují **`B`-lymfocyty**",
+        "\t**Parakortex**: **`T`-lymfocyty**",
+        "\t**Dřeň**: **plazmatické buňky** (+ všude makrofágy a dendritické buňky)",
+        "**Při infekci**: lymfocyty se množí, uzliny se zvětšují a tok se zpomaluje"
+      ],
+      "cs_hook_or_mnemonic": "**`Afferent` = Arrive** (přitéká po obvodu), **`Efferent` = Exit** (odtéká hilem)\nV **kůře `B`**, v **parakortexu `T`**"
     },
     {
       "concept": "Slezina (lien, ř. splen) – poloha a klinika",
-      "what_to_know": "Největší lymfatický orgán tvaru kávového zrnka vlevo v horní části břicha pod bránicí za žaludkem. V nitroděložním vývoji se podílí na krvetvorbě; bez sleziny lze žít, ale celoživotně roste riziko infekcí. Běžecké „píchání v boku“ nelze běžně přičítat slezině (je multifaktoriální).",
-      "cs_hook_or_mnemonic": "Poloha sleziny jako tísňová linka 9–11 (za 9.–11. žebrem, dlouhá osa podél 10. žebra) vlevo pod bránicí."
+      "what_to_know": [
+        "**Největší lymfatický orgán** tvaru kávového zrnka **vlevo** v horní části břicha pod bránicí za žaludkem",
+        "V nitroděložním vývoji se podílí na **krvetvorbě**",
+        "**Bez sleziny lze žít**, ale celoživotně roste **riziko infekcí**",
+        "Běžecké **„píchání v boku“** nelze běžně přičítat slezině (je multifaktoriální)"
+      ],
+      "cs_hook_or_mnemonic": "Poloha sleziny jako tísňová linka **9–11** (za 9.–11. žebrem, dlouhá osa podél 10. žebra) vlevo pod bránicí."
     },
     {
       "concept": "Slizniční a střevní tkáň (MALT, GALT, Peyerovy pláty, appendix)",
-      "what_to_know": "MALT je slizniční lymfatická tkáň, GALT její střevní část. Patří sem appendix (červovitý výběžek slepého střeva vpravo; volný konec mění polohu bolesti při apendicitidě) a Peyerovy pláty (shluky hlavně v ileu, méně v jejunu, vzácně v duodenu, kryté M-buňkami; vrchol v mladé dospělosti, pak klesají; zajišťují toleranci potravy i obranu proti patogenům).",
-      "cs_hook_or_mnemonic": "MALT = Mucosa, GALT = Gut; M-buňky jsou vstupní senzory vzorkující antigeny ze střeva."
+      "what_to_know": [
+        "**`MALT`**: slizniční lymfatická tkáň; **`GALT`**: její střevní část",
+        "**`Appendix`** (červovitý výběžek slepého střeva **vpravo**): volný konec mění polohu bolesti při apendicitidě",
+        "**Peyerovy pláty**: shluky hlavně v **`ileu`** (méně v `jejunu`, vzácně v `duodenu`), kryté **`M`-buňkami**",
+        "\tVrchol v **mladé dospělosti**, pak klesají; zajišťují toleranci potravy i obranu proti patogenům"
+      ],
+      "cs_hook_or_mnemonic": "**`MALT`** = Mucosa, **`GALT`** = Gut\n**`M`-buňky** jsou vstupní senzory vzorkující antigeny ze střeva"
     },
     {
       "concept": "Sběrné mízní kmeny a cisterna chyli",
-      "what_to_know": "Mízní vlásečnice se spojují v míznice (kolektory) a dále v mízní kmeny se stavbou podobnou žilám. Do hlavních mízovodů ústí jugulární, podklíčkové a bronchomediastinální kmeny; míza z břicha a dolních končetin se sbíhá do cisterna chyli na začátku hrudního mízovodu.",
-      "cs_hook_or_mnemonic": "Hierarchie agregace: slepé kapiláry → kolektory (přes uzliny) → kmeny → 2 hlavní mízovody → velké žíly."
+      "what_to_know": [
+        "Mízní vlásečnice → **míznice (kolektory)** → **mízní kmeny** (stavbou podobné žilám)",
+        "Do hlavních mízovodů ústí **jugulární, podklíčkové a bronchomediastinální kmeny**",
+        "Míza z **břicha a dolních končetin** se sbíhá do **`cisterna chyli`** na začátku **hrudního mízovodu**"
+      ],
+      "cs_hook_or_mnemonic": "**Hierarchie agregace**: slepé kapiláry → kolektory (přes uzliny) → kmeny → 2 hlavní mízovody → velké žíly."
     },
     {
       "concept": "Lymfedém a vlasovec mízní (Wuchereria bancrofti)",
-      "what_to_know": "Lymfedém je nebolestivý, bledý otok měkkých tkání při nedostatečné lymfatické drenáži — zpočátku měkký, později tuhý v důsledku vazivové přestavby (fibrózy). V tropech může míznice ucpat parazitická hlístice vlasovec mízní přenášená krev sajícími komáry (např. rodu Aedes).",
+      "what_to_know": [
+        "**Lymfedém**: **nebolestivý, bledý otok** měkkých tkání při nedostatečné lymfatické drenáži",
+        "\tZpočátku **měkký**, později **tuhý** v důsledku vazivové přestavby (**fibrózy**)",
+        "**Parazitická příčina v tropech**: hlístice **vlasovec mízní** (`Wuchereria bancrofti`) ucpává míznice; přenášena krev sajícími **komáry** (např. rodu `Aedes`)"
+      ],
       "cs_hook_or_mnemonic": "Dlouhodobý přetlak v mezibuněčné paměti přechází z vratného měkkého otoku v trvalou fibrózu."
     }
   ],
   "vs_pairs": [
     {
       "left_term": "Primární lymfoidní orgány",
-      "left_desc": "Kostní dřeň (vznik a zrání B-lymfocytů) a brzlík/thymus (zrání T-lymfocytů).",
+      "left_desc": [
+        "**Kostní dřeň**: vznik a zrání **`B`-lymfocytů**",
+        "**Brzlík (`thymus`)**: zrání **`T`-lymfocytů**"
+      ],
       "right_term": "Sekundární lymfoidní orgány a tkáně",
-      "right_desc": "Mízní uzliny, slezina, mandle, MALT a GALT (Peyerovy pláty, appendix).",
-      "key_difference": "V primárních orgánech lymfocyty vznikají a dozrávají (B = Bone marrow, T = Thymus), v sekundárních zachycují antigeny a spouštějí imunitní odpověď."
+      "right_desc": [
+        "**Mízní uzliny**, **slezina**, **mandle**",
+        "**`MALT` a `GALT`** (Peyerovy pláty, `appendix`)"
+      ],
+      "key_difference": "V **primárních** orgánech lymfocyty vznikají a dozrávají (`B` = Bone marrow, `T` = Thymus), v **sekundárních** zachycují antigeny a spouštějí imunitní odpověď."
     },
     {
       "left_term": "Hrudní mízovod (ductus thoracicus)",
-      "left_desc": "Sbírá mízu z obou dolních končetin, břicha, levé poloviny hrudníku, levé horní končetiny a levé poloviny hlavy a krku.",
+      "left_desc": [
+        "Sbírá mízu z **obou dolních končetin**, **břicha** (včetně střevního chylu), **levé poloviny hrudníku**, **levé horní končetiny** a **levé poloviny hlavy a krku**"
+      ],
       "right_term": "Pravý mízovod (ductus lymphaticus dexter)",
-      "right_desc": "Sbírá mízu jen z pravé poloviny hlavy a krku, pravé horní končetiny a pravé poloviny hrudníku.",
-      "key_difference": "Hrudní mízovod drénuje cca 3/4 těla (včetně střevního chylu) do soutoku levé podklíčkové a levé hrdelní žíly; pravý mízovod jen pravou horní čtvrtinu do pravého žilního soutoku."
+      "right_desc": [
+        "Sbírá mízu jen z **pravé poloviny hlavy a krku**, **pravé horní končetiny** a **pravé poloviny hrudníku**"
+      ],
+      "key_difference": "**Hrudní mízovod** drénuje **cca 3/4 těla** (včetně střevního chylu) do soutoku **levé** podklíčkové a hrdelní žíly; **pravý mízovod** jen **pravou horní čtvrtinu** do pravého žilního soutoku."
     },
     {
       "left_term": "Bílá pulpa sleziny",
-      "left_desc": "Lymfatická tkáň kolem centrálních arteriol (převážně T-lymfocyty, ve folikulech B-lymfocyty).",
+      "left_desc": [
+        "Lymfatická tkáň kolem **centrálních arteriol**",
+        "Převážně **`T`-lymfocyty**, ve folikulech **`B`-lymfocyty**"
+      ],
       "right_term": "Červená pulpa sleziny",
-      "right_desc": "Billrothovy provazce a žilní sinusy osídlené makrofágy.",
-      "key_difference": "Bílá pulpa zachycuje antigeny z krve a spouští adaptivní imunitní odpověď; červená pulpa odstraňuje staré či poškozené erytrocyty a další krevní elementy."
+      "right_desc": [
+        "**Billrothovy provazce** a **žilní sinusy** osídlené **makrofágy**"
+      ],
+      "key_difference": "**Bílá pulpa** zachycuje antigeny z krve a spouští adaptivní imunitní odpověď; **červená pulpa** odstraňuje staré či poškozené erytrocyty a další krevní elementy."
     },
     {
       "left_term": "Povrchové (podkožní) míznice",
-      "left_desc": "Probíhají v podkoží podél žilního řečiště.",
+      "left_desc": [
+        "Probíhají v **podkoží** podél **žilního řečiště**"
+      ],
       "right_term": "Hlubší míznice",
-      "right_desc": "Probíhají v hlubších vrstvách podél tepenného řečiště.",
-      "key_difference": "Povrchové míznice kopírují trasy žil, kdežto hlubší míznice kopírují průběh tepen."
+      "right_desc": [
+        "Probíhají v **hlubších vrstvách** podél **tepenného řečiště**"
+      ],
+      "key_difference": "**Povrchové** míznice kopírují trasy **žil**, kdežto **hlubší** míznice kopírují průběh **tepen**."
     },
     {
       "left_term": "Tonzilektomie",
-      "left_desc": "Chirurgické odstranění krčních (patrových) mandlí.",
+      "left_desc": [
+        "Chirurgické odstranění **krčních (patrových) mandlí**"
+      ],
       "right_term": "Adenotomie",
-      "right_desc": "Chirurgické odstranění nosní (hltanové) mandle.",
-      "key_difference": "Tonzilektomie cílí na párové krční mandle v ústní části hltanu, adenotomie na nepárovou nosní mandli v nosohltanu."
+      "right_desc": [
+        "Chirurgické odstranění **nosní (hltanové) mandle**"
+      ],
+      "key_difference": "**Tonzilektomie** cílí na párové krční mandle v ústní části hltanu, **adenotomie** na nepárovou nosní mandli v nosohltanu."
     },
     {
       "left_term": "Krevní plazma",
-      "left_desc": "Tekutá složka krve s vyšším obsahem bílkovin a stabilnějším složením.",
+      "left_desc": [
+        "Tekutá složka krve s **vyšším obsahem bílkovin** a **stabilnějším složením**"
+      ],
       "right_term": "Míza (lymfa)",
-      "right_desc": "Izotonická tekutina vzniklá z tkáňového moku; obsahuje méně bílkovin, ale již v aferentních cévách má lymfocyty a dendritické buňky.",
-      "key_difference": "Míza má oproti plazmě méně bílkovin a výrazně proměnlivé složení podle orgánu vzniku (ze střeva vysoký obsah tuků) a zánětlivé aktivity."
+      "right_desc": [
+        "**Izotonická tekutina** vzniklá z tkáňového moku",
+        "Obsahuje **méně bílkovin**, ale již v aferentních cévách má **lymfocyty a dendritické buňky**"
+      ],
+      "key_difference": "**Míza** má oproti plazmě méně bílkovin a výrazně **proměnlivé složení** podle orgánu vzniku (ze střeva vysoký obsah tuků) a zánětlivé aktivity."
     }
   ],
   "must_know_numbers": [
     {
       "metric": "Denní produkce mízy",
       "value": "2,5–3 l / 24 hod",
-      "context": "Vzniká z tkáňového moku a vrací se do žilního systému (ve schématu též 2–3 l/den)"
+      "context": "Vzniká z tkáňového moku a vrací se do žilního systému (ve schématu též **2–3 l/den**)"
     },
     {
       "metric": "Velikost normální mízní uzliny",
       "value": "krátká osa do 10 mm",
-      "context": "Většina fyziologických uzlin; zvětšení provází infekce či nádory"
+      "context": "Většina fyziologických uzlin; zvětšení provází **infekce či nádory**"
     },
     {
       "metric": "Rozměry a hmotnost sleziny",
       "value": "délka ~12 cm, hmotnost 70–200 g",
-      "context": "Největší lymfatický orgán dospělého člověka"
+      "context": "**Největší lymfatický orgán** dospělého člověka"
     },
     {
       "metric": "Uložení sleziny vůči žebrům",
       "value": "za 9.–11. žebrem (osa podél 10. žebra)",
-      "context": "Vlevo v horní části dutiny břišní pod bránicí za žaludkem"
+      "context": "**Vlevo** v horní části dutiny břišní pod bránicí za žaludkem"
     },
     {
       "metric": "Denní průtok krve slezinou",
       "value": "250–350 l krve / 24 hod",
-      "context": "Zajišťuje průběžnou filtraci antigenů i stárnoucích erytrocytů"
+      "context": "Zajišťuje průběžnou filtraci **antigenů** i **stárnoucích erytrocytů**"
     },
     {
       "metric": "Rozměry appendixu",
       "value": "délka 6–10 cm, šířka ~7 mm",
-      "context": "Červovitý výběžek slepého střeva na pravé straně těla"
+      "context": "Červovitý výběžek slepého střeva na **pravé straně těla**"
     }
   ],
   "traps": [
-    "Symetrie mízovodů: pravý mízovod neodvádí celou pravou polovinu těla — obě dolní končetiny i celé břicho vede hrudní mízovod (ductus thoracicus) do levého žilního soutoku.",
-    "Slezina mezi primárními orgány: přestože je slezina největší lymfatický orgán, je sekundární; primární jsou pouze kostní dřeň a brzlík.",
-    "Lymfatické cévy v mozku: chybějí v mozkovém parenchymu (a v chrupavce či rohovce), ale v mozkových plenách existují.",
-    "Prohozené zóny uzliny a pulpy sleziny: v uzlině jsou B-lymfocyty hlavně v kůře a T-lymfocyty v parakortexu; ve slezině likviduje staré erytrocyty červená pulpa, nikoli bílá.",
-    "Běžecké píchání v boku a aferentní lymfa: píchání v boku nelze běžně přičítat slezině; lymfa již v přívodných (aferentních) cévách obsahuje leukocyty (lymfocyty a dendritické buňky)."
+    "**Symetrie mízovodů**: pravý mízovod neodvádí celou pravou polovinu těla – **obě dolní končetiny i celé břicho** vede **hrudní mízovod (`ductus thoracicus`)** do levého žilního soutoku.",
+    "**Slezina mezi primárními orgány**: přestože je slezina největší lymfatický orgán, je **sekundární**; primární jsou pouze **kostní dřeň a brzlík**.",
+    "**Lymfatické cévy v mozku**: chybějí v **mozkovém parenchymu** (a v chrupavce či rohovce), ale v **mozkových plenách existují**.",
+    "**Prohozené zóny uzliny a pulpy sleziny**:\n\tV uzlině: **`B`-lymfocyty** hlavně v **kůře**, **`T`-lymfocyty** v **parakortexu**\n\tVe slezině: staré erytrocyty likviduje **červená pulpa**, nikoli bílá",
+    "**Běžecké píchání v boku a aferentní lymfa**: píchání v boku nelze běžně přičítat slezině; lymfa již v **přívodných (aferentních) cévách** obsahuje **leukocyty** (lymfocyty a dendritické buňky)."
   ],
   "questions": [
     {

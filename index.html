@@ -6,6 +6,7 @@
   <title>Somatologie · Zkouškový trenažér</title>
   <style>
     :root {
+      color-scheme: dark;
       --bg: #0d1117;
       --bg-sidebar: #131820;
       --bg-card: #161b22;
@@ -34,6 +35,7 @@
     }
 
     [data-theme="light"] {
+      color-scheme: light;
       --bg: #f6f8fa;
       --bg-sidebar: #ffffff;
       --bg-card: #ffffff;
@@ -58,6 +60,28 @@
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    /* Sleek theme-aware scrollbars (Firefox + modern Chrome/Edge) */
+    * {
+      scrollbar-width: thin;
+      scrollbar-color: var(--border-strong) transparent;
+    }
+
+    /* Fallback for Safari / older WebKit */
+    @supports not (scrollbar-color: auto) {
+      ::-webkit-scrollbar { width: 8px; height: 8px; }
+      ::-webkit-scrollbar-track { background: transparent; }
+      ::-webkit-scrollbar-thumb {
+        background: var(--border-strong);
+        border-radius: 999px;
+        border: 2px solid transparent;
+        background-clip: content-box;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: var(--text-dim);
+        background-clip: content-box;
+      }
+    }
 
     body {
       font-family: var(--font);
@@ -565,6 +589,77 @@
       font-weight: 700;
       color: var(--purple);
       margin-right: 6px;
+    }
+
+    /* Rich kill-sheet text formatting */
+    .rt-p { margin: 0 0 6px; }
+    .rt-p:last-child { margin-bottom: 0; }
+    .rt-gap { height: 6px; }
+
+    .rt-list {
+      margin: 4px 0 6px;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+    .rt-list:last-child { margin-bottom: 0; }
+
+    .rt-li {
+      position: relative;
+      padding-left: 16px;
+      line-height: 1.55;
+    }
+    .rt-li::before {
+      content: "•";
+      position: absolute;
+      left: 2px;
+      color: var(--accent);
+      font-weight: 700;
+    }
+    .rt-li.rt-lvl-1 {
+      margin-left: 20px;
+      color: var(--text-muted);
+    }
+    .rt-li.rt-lvl-1::before {
+      content: "–";
+      color: var(--text-dim);
+    }
+    .rt-li.rt-lvl-2 {
+      margin-left: 40px;
+      color: var(--text-muted);
+    }
+    .rt-li.rt-lvl-2::before {
+      content: "▪";
+      font-size: 0.78em;
+      color: var(--text-dim);
+    }
+
+    .rt-indent {
+      padding-left: 14px;
+      margin: 4px 0;
+      border-left: 2px solid var(--border-strong);
+      color: var(--text-muted);
+    }
+    .rt-indent-2 { margin-left: 20px; }
+
+    .rt-bold { color: var(--text); font-weight: 700; }
+    .rt-code {
+      font-family: var(--mono);
+      font-size: 0.85em;
+      padding: 1px 5px;
+      border-radius: 4px;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      color: var(--accent);
+    }
+
+    .hook-tag + .rt-p,
+    .hook-tag + .rt-list,
+    .hook-tag + .rt-indent,
+    .vs-diff > strong + .rt-p,
+    .vs-diff > strong + .rt-list,
+    .vs-diff > strong + .rt-indent {
+      margin-top: 5px;
     }
 
     /* VS Pair Cards */
@@ -1282,6 +1377,80 @@
           .replace(/'/g, '&#39;');
       }
 
+      function formatInline(str) {
+        return escapeHtml(str)
+          .replace(/\*\*(.+?)\*\*/g, '<strong class="rt-bold">$1</strong>')
+          .replace(/`([^`]+)`/g, '<code class="rt-code">$1</code>');
+      }
+
+      function formatRichText(value) {
+        if (value == null) return '';
+
+        // Supports both plain/multi-line strings and JSON arrays of strings
+        let text = Array.isArray(value)
+          ? value.map(line => {
+              const s = String(line);
+              if (s.trim() === '') return '';
+              if (/^[\t ]*[-*•]\s+/.test(s)) return s;
+              const m = s.match(/^([\t ]*)(.*)$/);
+              return `${m[1]}- ${m[2]}`;
+            }).join('\n')
+          : String(value);
+
+        // Keep existing single-line fields inline (just adds **bold** / `term`)
+        if (!text.includes('\n') && !/^[\t ]*[-*•]\s+/.test(text) && !/^(\t|  )/.test(text)) {
+          return formatInline(text);
+        }
+
+        const lines = text.replace(/\r\n/g, '\n').split('\n');
+        let html = '';
+        let inList = false;
+
+        const closeList = () => {
+          if (inList) {
+            html += '</div>';
+            inList = false;
+          }
+        };
+
+        for (const rawLine of lines) {
+          if (rawLine.trim() === '') {
+            closeList();
+            html += '<div class="rt-gap"></div>';
+            continue;
+          }
+
+          // Bullet line: "- text", "  - subtext", "\t- subtext"
+          const bulletMatch = rawLine.match(/^([\t ]*)[-*•]\s+(.*)$/);
+          if (bulletMatch) {
+            const spaces = bulletMatch[1].replace(/\t/g, '  ').length;
+            const lvl = Math.min(2, Math.floor(spaces / 2));
+            if (!inList) {
+              html += '<div class="rt-list">';
+              inList = true;
+            }
+            html += `<div class="rt-li rt-lvl-${lvl}">${formatInline(bulletMatch[2])}</div>`;
+            continue;
+          }
+
+          closeList();
+
+          // Plain indented line via \t or 2+ spaces (no bullet needed)
+          const indentMatch = rawLine.match(/^(\t+| {2,})(.*)$/);
+          if (indentMatch) {
+            const spaces = indentMatch[1].replace(/\t/g, '  ').length;
+            const lvl = Math.min(2, Math.floor(spaces / 2));
+            html += `<div class="rt-indent rt-indent-${lvl}">${formatInline(indentMatch[2])}</div>`;
+            continue;
+          }
+
+          html += `<div class="rt-p">${formatInline(rawLine)}</div>`;
+        }
+
+        closeList();
+        return html;
+      }
+
       function shuffle(arr) {
         const copy = arr.slice();
         for (let i = copy.length - 1; i > 0; i--) {
@@ -1542,7 +1711,7 @@
             <input type="checkbox" class="topic-checkbox" data-topic-key="${escapeHtml(key)}" ${chk ? 'checked' : ''} />
             <div class="topic-body">
               <div class="topic-heading">${escapeHtml(a.topic || '')}</div>
-              <div class="topic-text">${escapeHtml(a.detail || '')}</div>
+              <div class="topic-text">${formatRichText(a.detail || '')}</div>
             </div>
           </label>
         `);
@@ -1552,8 +1721,8 @@
             <input type="checkbox" class="topic-checkbox" data-topic-key="${escapeHtml(key)}" ${chk ? 'checked' : ''} />
             <div class="topic-body">
               <div class="topic-heading">${escapeHtml(f.concept || '')}</div>
-              <div class="topic-text">${escapeHtml(f.what_to_know || '')}</div>
-              ${f.cs_hook_or_mnemonic ? `<div class="hook-box"><span class="hook-tag">💡 Analogie / Mnemo:</span>${escapeHtml(f.cs_hook_or_mnemonic)}</div>` : ''}
+              <div class="topic-text">${formatRichText(f.what_to_know || '')}</div>
+              ${f.cs_hook_or_mnemonic ? `<div class="hook-box"><span class="hook-tag">💡 Analogie / Mnemo:</span>${formatRichText(f.cs_hook_or_mnemonic)}</div>` : ''}
             </div>
           </label>
         `);
@@ -1565,14 +1734,14 @@
               <div class="vs-grid">
                 <div class="vs-side">
                   <div class="vs-term">${escapeHtml(v.left_term || '')}</div>
-                  <div class="vs-desc">${escapeHtml(v.left_desc || '')}</div>
+                  <div class="vs-desc">${formatRichText(v.left_desc || '')}</div>
                 </div>
                 <div class="vs-side">
                   <div class="vs-term">${escapeHtml(v.right_term || '')}</div>
-                  <div class="vs-desc">${escapeHtml(v.right_desc || '')}</div>
+                  <div class="vs-desc">${formatRichText(v.right_desc || '')}</div>
                 </div>
               </div>
-              ${v.key_difference ? `<div class="vs-diff"><strong>Klíčový rozdíl:</strong> ${escapeHtml(v.key_difference)}</div>` : ''}
+              ${v.key_difference ? `<div class="vs-diff"><strong>Klíčový rozdíl:</strong> ${formatRichText(v.key_difference)}</div>` : ''}
             </div>
           </label>
         `);
@@ -1583,7 +1752,7 @@
             <div class="topic-body">
               <div class="num-metric">${escapeHtml(n.metric || '')}</div>
               <div class="num-val">${escapeHtml(n.value || '')}</div>
-              ${n.context ? `<div class="num-ctx">${escapeHtml(n.context)}</div>` : ''}
+              ${n.context ? `<div class="num-ctx">${formatRichText(n.context)}</div>` : ''}
             </div>
           </label>
         `);
@@ -1592,7 +1761,7 @@
           <label class="topic-card trap-card ${chk ? 'checked' : ''}">
             <input type="checkbox" class="topic-checkbox" data-topic-key="${escapeHtml(key)}" ${chk ? 'checked' : ''} />
             <div class="topic-body">
-              <div class="topic-text">${escapeHtml(typeof t === 'string' ? t : (t.detail || JSON.stringify(t)))}</div>
+              <div class="topic-text">${formatRichText(Array.isArray(t) ? t : (typeof t === 'string' ? t : (t.detail || JSON.stringify(t))))}</div>
             </div>
           </label>
         `);
@@ -1922,7 +2091,7 @@
           feedbackHtml = `
             <div class="explanation-box ${isCorrect ? 'is-correct' : 'is-wrong'}">
               <div class="explanation-title">${isCorrect ? '✓ Správně!' : `✕ Chybně — správná odpověď je ${q.correct}`}</div>
-              <div>${escapeHtml(q.explanation || 'Bez doplňujícího vysvětlení.')}</div>
+              <div>${formatRichText(q.explanation || 'Bez doplňujícího vysvětlení.')}</div>
               ${deckTag}
             </div>
           `;
@@ -2045,7 +2214,7 @@
                   <div style="font-weight:700; margin-bottom:5px;">${escapeHtml(q.question)}</div>
                   <div style="color:var(--red); margin-bottom:2px;">Tvoje odpověď (${escapeHtml(chosen)}): ${escapeHtml(q.options[chosen] || '')}</div>
                   <div style="color:var(--green); margin-bottom:6px;">Správně (${escapeHtml(q.correct)}): ${escapeHtml(q.options[q.correct] || '')}</div>
-                  <div style="color:var(--text-muted); font-size:0.84rem;">${escapeHtml(q.explanation)}</div>
+                  <div style="color:var(--text-muted); font-size:0.84rem;">${formatRichText(q.explanation || '')}</div>
                 </div>
               `;
             }).join('')}

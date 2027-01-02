@@ -4,121 +4,225 @@
   "exam_alerts": [
     {
       "topic": "Neuron × nefron a základní prvky NS (00_Pozor)",
-      "detail": "Neuron je základní stavební a funkční jednotka nervové tkáně — na testu ho nezaměňuj s nefronem (funkční jednotka ledviny). Základním funkčním prvkem nervové soustavy je reflex (rychlý převod vzruchu reflexním obloukem: receptor → aferentní dráha → centrum → eferentní dráha → efektor)."
+      "detail": [
+        "**Neuron**: základní stavební a funkční jednotka **nervové tkáně** (nezaměňovat s **nefronem** = funkční jednotka ledviny)",
+        "**Reflex**: základní funkční prvek `NS` – rychlý převod vzruchu reflexním obloukem:",
+        "\t**Receptor** → **aferentní dráha** → **centrum** → **eferentní dráha** → **efektor**"
+      ]
     },
     {
       "topic": "Myelinizace v CNS vs. PNS (podtrženo na slidu 10)",
-      "detail": "V CNS tvoří myelinové úseky výběžky oligodendrocytů a neurilema zde nevzniká; v PNS tvoří myelin Schwannovy buňky a jejich zevní cytoplazmatická vrstva vytváří neurilemu. Myelin izoluje sousední axony (přerušován Ranvierovými zářezy) a spolu s větším průměrem axonu zrychluje vedení vzruchu."
+      "detail": [
+        "**V `CNS`**: myelin tvoří výběžky **oligodendrocytů**, **neurilema zde nevzniká**",
+        "**V `PNS`**: myelin tvoří **Schwannovy buňky**, jejich zevní cytoplazmatická vrstva vytváří **neurilemu**",
+        "**Funkce myelinu**: izoluje sousední axony (přerušován **Ranvierovými zářezy**) a spolu s větším průměrem axonu **zrychluje vedení vzruchu**"
+      ]
     },
     {
       "topic": "Směr vedení vláken: aferentní × eferentní (slidy 11, 21, 23)",
-      "detail": "Aferentní (senzitivní) vlákna vedou vzruchy vždy z receptorů DO CNS, zatímco eferentní je vedou Z CNS k cílovým tkáním. Somatická eferentní řídí vůlí kosterní svaly, autonomní eferentní mimovolně hladkou a srdeční svalovinu a žlázy."
+      "detail": [
+        "**Aferentní (senzitivní) vlákna**: vedou vzruchy vždy z receptorů **DO `CNS`**",
+        "**Eferentní vlákna**: vedou vzruchy vždy **Z `CNS`** k cílovým tkáním:",
+        "\t**Somatická eferentní**: řídí **vůlí** kosterní svaly",
+        "\t**Autonomní eferentní**: řídí **mimovolně** hladkou a srdeční svalovinu a žlázy"
+      ]
     },
     {
       "topic": "Neurotransmitery ANS a výjimka potních žláz (slidy 29–30)",
-      "detail": "Eferentní dráha ANS má obvykle dva neurony (pregangliový v CNS → ganglion → postgangliový; výjimkou je dřeň nadledvin). Všechna pregangliová vlákna i postgangliová parasympatická jsou cholinergní; postgangliová sympatická jsou převážně noradrenergní, ale vlákna k potním žlázám jsou cholinergní."
+      "detail": [
+        "Eferentní dráha `ANS` má obvykle **dva neurony** (pregangliový v `CNS` → ganglion → postgangliový; **výjimkou je dřeň nadledvin**)",
+        "**Cholinergní**: všechna **pregangliová vlákna** i **postgangliová parasympatická**",
+        "**Postgangliová sympatická**: převážně **noradrenergní**, **ALE vlákna k potním žlázám jsou cholinergní**"
+      ]
     },
     {
       "topic": "Chiasma opticum a reakce fotoreceptorů (slidy 86, 90–91)",
-      "detail": "V chiasma opticum se kříží pouze axony z nazálních (mediálních) polovin sítnic, takže levá hemisféra zpracovává pravé zorné pole obou očí a pravá levé. Světlo ve fotoreceptorech vyvolá hyperpolarizaci a fotoreceptory samy akční potenciály netvoří (ty vytvářejí až gangliové buňky)."
+      "detail": [
+        "**`Chiasma opticum`**: kříží se **pouze axony z nazálních (mediálních) polovin sítnic** → **levá hemisféra** zpracovává **pravé zorné pole** obou očí a pravá levé",
+        "**Fotoreceptory**: světlo v nich vyvolá **hyperpolarizaci** a **samy akční potenciály netvoří** (ty vytvářejí až **gangliové buňky**)"
+      ]
     }
   ],
   "core_facts": [
     {
       "concept": "Gliové buňky CNS a synapse",
-      "what_to_know": "Glie CNS zajišťují oporu, výživu a ochranu: astrocyty (spojení kapilára–neuron, látková výměna), oligodendrocyty (myelin v CNS), mikroglie (améboidní pohyb a fagocytóza – obrana a úklid), NG2-glie (funkční synapse s neurony) a ependymové buňky. Synapse přenáší signál uvolněním neurotransmiteru z rozšíření axonu do štěrbiny → postsynaptický potenciál (zvyšuje či snižuje pravděpodobnost dalšího AP); na kosterním svalu jde o nervosvalovou ploténku.",
-      "cs_hook_or_mnemonic": "Glie jsou infrastruktura CNS: astrocyty = napájení, oligodendrocyty = izolace sběrnic, mikroglie = garbage collector a antivir."
+      "what_to_know": [
+        "**Glie `CNS`** (opora, výživa, ochrana):",
+        "\t**Astrocyty** (spojení kapilára–neuron, látková výměna), **oligodendrocyty** (myelin v `CNS`), **mikroglie** (améboidní pohyb a fagocytóza – obrana a úklid), **`NG2`-glie** (funkční synapse s neurony) a **ependymové buňky**",
+        "**Synapse**: uvolnění neurotransmiteru z rozšíření axonu do štěrbiny → **postsynaptický potenciál** (zvyšuje či snižuje pravděpodobnost dalšího `AP`)",
+        "\tNa kosterním svalu jde o **nervosvalovou ploténku**"
+      ],
+      "cs_hook_or_mnemonic": "**Glie jsou infrastruktura `CNS`**:\n\t**astrocyty** = napájení, **oligodendrocyty** = izolace sběrnic, **mikroglie** = garbage collector a antivir"
     },
     {
       "concept": "Hierarchie CNS a členění PNS",
-      "what_to_know": "CNS (mozek + mícha) je hierarchický (vývojově mladší části jsou nadřazeny starším): přední mozek (telencephalon + diencephalon), mozkový kmen (střední mozek, most, prodloužená mícha) a mícha (medulla spinalis). Vývojový zadní mozek (rhombencephalon) zahrnuje most, mozeček a prodlouženou míchu. PNS tvoří periferní ganglia, míšní nervy a hlavové nervy (většina se připojuje ke kmeni, ale I. a II. nikoli a XI. má míšní kořeny).",
-      "cs_hook_or_mnemonic": "Pozor na hranici vrstev: mozeček patří do zadního mozku, ale NE do mozkového kmene; v CNS platí vrstvený override (mladší nadřazeno staršímu)."
+      "what_to_know": [
+        "**`CNS` (mozek + mícha)** je hierarchický (vývojově mladší části jsou nadřazeny starším):",
+        "\t**Přední mozek** (`telencephalon` + `diencephalon`), **mozkový kmen** (střední mozek, most, prodloužená mícha) a **mícha** (`medulla spinalis`)",
+        "\tVývojový **zadní mozek (`rhombencephalon`)**: most, **mozeček** a prodloužená mícha",
+        "**`PNS`**: periferní ganglia, míšní nervy a hlavové nervy (většina se připojuje ke kmeni, ale **`I.` a `II.` nikoli** a **`XI.` má míšní kořeny**)"
+      ],
+      "cs_hook_or_mnemonic": "Pozor na hranici vrstev: **mozeček** patří do zadního mozku, ale **NE do mozkového kmene**; v `CNS` platí vrstvený override (mladší nadřazeno staršímu)."
     },
     {
       "concept": "Akční potenciál (vzruch) a zákon „vše, nebo nic“",
-      "what_to_know": "Klidový potenciál vzniká díky vysokému K⁺ uvnitř, vysokému Na⁺ vně a selektivní propustnosti hlavně pro K⁺ (gradienty dlouhodobě udržuje Na⁺/K⁺-ATPáza). Po dosažení prahu vzniká AP v počátečním úseku axonu: depolarizace = otevření napěťově řízených Na⁺ kanálů; repolarizace = inaktivace Na⁺ a otevření K⁺ kanálů. Zákon „vše, nebo nic“ platí pro jeden axon (stálá amplituda); silnější podnět zvyšuje frekvenci výbojů a aktivuje více vláken nervu.",
-      "cs_hook_or_mnemonic": "Jeden axon je digitální 1-bitová linka se stálou amplitudou; intenzita podnětu se kóduje frekvencí pulzů a počtem aktivních linek ve svazku."
+      "what_to_know": [
+        "**Klidový potenciál**: vysoké `K⁺` uvnitř, vysoké `Na⁺` vně + selektivní propustnost hlavně pro `K⁺` (gradienty dlouhodobě udržuje **`Na⁺/K⁺`-ATPáza**)",
+        "**Akční potenciál (`AP`)** (vzniká v počátečním úseku axonu po dosažení prahu):",
+        "\t**Depolarizace**: otevření napěťově řízených `Na⁺` kanálů",
+        "\t**Repolarizace**: inaktivace `Na⁺` a otevření `K⁺` kanálů",
+        "**Zákon „vše, nebo nic“**: platí pro **jeden axon** (stálá amplituda); silnější podnět zvyšuje **frekvenci výbojů** a aktivuje **více vláken** nervu"
+      ],
+      "cs_hook_or_mnemonic": "Jeden axon je digitální 1-bitová linka se stálou amplitudou; intenzita podnětu se kóduje **frekvencí pulzů** a **počtem aktivních linek** ve svazku."
     },
     {
       "concept": "Receptory a vnímání bolesti (nocicepce)",
-      "what_to_know": "Receptory převádějí podnět na receptorový potenciál; dělí se podle podnětu (mechano-, termo-, chemo-, noci-, fotoreceptory) a uložení (extero-, intero-, proprioreceptory = svalová vřeténka, šlachová tělíska, kloubní receptory). Bolest snímají volná nervová zakončení (poškozující mechanické, tepelné, chemické podněty a zánět); povrchová bolest je lépe ohraničená než hluboká a orgánová. Mozkový parenchym a kloubní chrupavka prakticky nebolí, ale kost, periost, kostní dřeň, cévy a obaly orgánů ano.",
-      "cs_hook_or_mnemonic": "Receptory fungují jako A/D převodníky prostředí; proprioreceptory jsou interní senzory polohy a tahu kloubně-svalového aparátu."
+      "what_to_know": [
+        "**Receptory**: převádějí podnět na receptorový potenciál; dělení podle podnětu (mechano-, termo-, chemo-, noci-, fotoreceptory) a uložení (extero-, intero-, **proprioreceptory** = svalová vřeténka, šlachová tělíska, kloubní receptory)",
+        "**Bolest (nocicepce)**: snímají **volná nervová zakončení** (poškozující mechanické, tepelné, chemické podněty a zánět); povrchová bolest je lépe ohraničená než hluboká a orgánová",
+        "\t**Prakticky nebolí**: **mozkový parenchym** a **kloubní chrupavka**",
+        "\t**Bolí**: **kost, periost, kostní dřeň, cévy a obaly orgánů**"
+      ],
+      "cs_hook_or_mnemonic": "**Receptory** fungují jako A/D převodníky prostředí; **proprioreceptory** jsou interní senzory polohy a tahu kloubně-svalového aparátu."
     },
     {
       "concept": "Chemické čití: dýchání, čich a chuť",
-      "what_to_know": "Vývojově nejstarší čití. Karotidové tělísko (glomus caroticum v bifurkaci společné krkavice; signál vede n. glossopharyngeus) a aortální tělíska (n. vagus) reagují na pokles pO₂, vzestup pCO₂ a pokles pH. Čichový epitel (strop nosní dutiny) vyžaduje rozpuštění pachů v hlenu → I. hlavový nerv → bulbi olfactorii (emoce a paměť); u covidu-19 napadá virus přes ACE2 podpůrné buňky (zánět, možná parosmie). Chuť vyžaduje rozpuštění ve slinách a rozlišuje 5 chutí (sladká, slaná, kyselá, hořká, umami – receptor T1R1/T1R3 pro glutamát) po celém jazyku.",
-      "cs_hook_or_mnemonic": "Čich i chuť vyžadují stejný pre-processing: molekula musí být nejprve rozpuštěna v kapalině (hlen / sliny), jinak se na senzor nenaváže."
+      "what_to_know": [
+        "Vývojově nejstarší čití",
+        "**Chemoreceptory dýchání**: **karotidové tělísko (`glomus caroticum`** v bifurkaci společné krkavice; `n. glossopharyngeus`) a **aortální tělíska** (`n. vagus`) reagují na **pokles `pO₂`, vzestup `pCO₂` a pokles `pH`**",
+        "**Čich**: čichový epitel (strop nosní dutiny) vyžaduje rozpuštění pachů v **hlenu** → `I.` hlavový nerv → `bulbi olfactorii` (emoce a paměť); u **covidu-19** napadá virus přes **`ACE2`** podpůrné buňky (zánět, možná **parosmie**)",
+        "**Chuť**: vyžaduje rozpuštění ve **slinách**; **5 chutí** (sladká, slaná, kyselá, hořká, **umami** – receptor `T1R1/T1R3` pro glutamát) po celém jazyku"
+      ],
+      "cs_hook_or_mnemonic": "Čich i chuť vyžadují stejný pre-processing: molekula musí být nejprve **rozpuštěna v kapalině** (**hlen / sliny**), jinak se na senzor nenaváže."
     },
     {
       "concept": "Zevní a střední ucho: převod zvuku a tlak",
-      "what_to_know": "Zevní ucho tvoří boltec (elastická chrupavka), zvukovod (zevní část chrupavčitá, vnitřní v os temporale, maz cerumen) a bubínek (hranice se středouším). Ve středoušní dutině (cavitas tympani v os temporale) přenášejí chvění kladívko (malleus) → kovadlinka (incus) → třmínek (stapes) na oválné okénko; pákový převod a nepoměr ploch zvyšují tlak pro kapalinu vnitřního ucha. Eustachova trubice (středouší ↔ nosohltan) při polykání vyrovnává tlak; při akustickém reflexu se stahuje hlavně m. stapedius (nechrání spolehlivě před náhlým impulzním hlukem).",
-      "cs_hook_or_mnemonic": "Pořadí kůstek: Kladívko–Kovadlinka–Třmínek (MIS: Malleus–Incus–Stapes). Středouší je mechanický impedanční transformátor vzduch → kapalina."
+      "what_to_know": [
+        "**Zevní ucho**: boltec (elastická chrupavka), zvukovod (zevní část chrupavčitá, vnitřní v `os temporale`, maz `cerumen`) a **bubínek** (hranice se středouším)",
+        "**Středoušní dutina (`cavitas tympani` v `os temporale`)**: **kladívko (`malleus`)** → **kovadlinka (`incus`)** → **třmínek (`stapes`)** na **oválné okénko**",
+        "\tPákový převod a nepoměr ploch zvyšují tlak pro kapalinu vnitřního ucha",
+        "**Eustachova trubice** (středouší ↔ nosohltan): při polykání vyrovnává tlak",
+        "**Akustický reflex**: stahuje se hlavně **`m. stapedius`** (**nechrání spolehlivě před náhlým impulzním hlukem**)"
+      ],
+      "cs_hook_or_mnemonic": "**Pořadí kůstek**: Kladívko–Kovadlinka–Třmínek (**`MIS`**: `Malleus–Incus–Stapes`)\nStředouší je mechanický impedanční transformátor vzduch → kapalina."
     },
     {
       "concept": "Vnitřní ucho: hlemýžď, tekutiny a VIII. nerv",
-      "what_to_know": "Kostěný a blanitý labyrint leží v os petrosum; mezi nimi je perilymfa, uvnitř blanitého endolymfa. Hlemýžď (cochlea) má 3 patra: scala vestibuli (perilymfa), scala media (endolymfa + Cortiho orgán – vlastní sluchový receptor s vláskovými buňkami) a scala tympani (perilymfa). Senzitivní VIII. hlavový nerv (n. vestibulocochlearis) má sluchovou část (spirální ganglion) a vestibulární část (vestibulární ganglion).",
-      "cs_hook_or_mnemonic": "Scala media je prostřední „sendvičové“ patro s endolymfou a Cortiho mikrofonem, obklopené perilymfou nahoře (vestibuli) i dole (tympani)."
+      "what_to_know": [
+        "Kostěný a blanitý labyrint leží v **`os petrosum`**; mezi nimi je **perilymfa**, uvnitř blanitého **endolymfa**",
+        "**Hlemýžď (`cochlea`) – 3 patra**:",
+        "\t`Scala vestibuli` (**perilymfa**)",
+        "\t`Scala media` (**endolymfa** + **Cortiho orgán** – vlastní sluchový receptor s vláskovými buňkami)",
+        "\t`Scala tympani` (**perilymfa**)",
+        "**Senzitivní `VIII.` hlavový nerv (`n. vestibulocochlearis`)**: sluchová část (spirální ganglion) + vestibulární část (vestibulární ganglion)"
+      ],
+      "cs_hook_or_mnemonic": "**`Scala media`** je prostřední „sendvičové“ patro s **endolymfou** a Cortiho mikrofonem, obklopené **perilymfou** nahoře (`vestibuli`) i dole (`tympani`)."
     },
     {
       "concept": "Stavba oka, komory a akomodace čočky",
-      "what_to_know": "Oční kouli na tukovém polštáři pohybuje 6 okohybných svalů (4 přímé, 2 šikmé). Stěna má 3 vrstvy: zevní (bělima + přední průhledná rohovka), střední – živnatku/uveu (cévnatka + řasnaté těleso + duhovka) a vnitřní (sítnice – jediná přímo viditelná část CNS při vyšetření očního pozadí). Přední a zadní komoru plní komorová voda (z plazmy), sklivcovou komoru sklivec. Akomodace (na blízko): stah hladkého svalu řasnatého tělesa uvolní tah závěsných vláken → pružná avaskulární čočka se vyklene.",
-      "cs_hook_or_mnemonic": "Inverzní mechanika akomodace: sval řasnatého tělesa SE STÁHNE → závěsná vlákna POVOLÍ → čočka SE VYKLENE."
+      "what_to_know": [
+        "Oční kouli na tukovém polštáři pohybuje **6 okohybných svalů** (4 přímé, 2 šikmé)",
+        "**3 vrstvy stěny**: zevní (**bělima + přední průhledná rohovka**), střední – **živnatka/uvea** (**cévnatka + řasnaté těleso + duhovka**) a vnitřní (**sítnice** – jediná přímo viditelná část `CNS` při vyšetření očního pozadí)",
+        "**Komory**: přední a zadní plní **komorová voda** (z plazmy), sklivcovou komoru **sklivec**",
+        "**Akomodace (na blízko)**: **stah** hladkého svalu řasnatého tělesa **uvolní tah závěsných vláken** → pružná avaskulární čočka se **vyklene**"
+      ],
+      "cs_hook_or_mnemonic": "**Inverzní mechanika akomodace**: sval řasnatého tělesa **SE STÁHNE** → závěsná vlákna **POVOLÍ** → čočka **SE VYKLENE**."
     },
     {
       "concept": "Zraková dráha (4 neurony) a její odbočky",
-      "what_to_know": "První 3 neurony leží v sítnici (1. tyčinka/čípek → 2. bipolární buňka → 3. gangliová buňka, jejíž axony tvoří II. hlavový nerv n. opticus → chiasma opticum → tractus opticus) a 4. neuron v corpus geniculatum laterale thalamu → radiatio optica → zraková kůra v okcipitálním laloku. Ze 3. neuronu vedou odbočky do hypothalamu (cirkadiánní rytmy) a mozkového kmene (okohybná/vestibulární jádra pro fixaci pohledu; pretektální → oboustranně Edingerova–Westphalova jádra pro zornicový reflex).",
-      "cs_hook_or_mnemonic": "3 neurony lokálně na senzoru (sítnice), 4. v routeru (thalamus – CGL), výstup do GPU (okcipitální kůra) + boční větve pro hodiny a clonu."
+      "what_to_know": [
+        "**První 3 neurony v sítnici**: 1. tyčinka/čípek → 2. bipolární buňka → 3. **gangliová buňka** (její axony tvoří `II.` hlavový nerv `n. opticus` → `chiasma opticum` → `tractus opticus`)",
+        "**4. neuron**: v **`corpus geniculatum laterale` thalamu** → `radiatio optica` → **zraková kůra v okcipitálním laloku**",
+        "**Odbočky ze 3. neuronu**:",
+        "\tDo **hypothalamu** (cirkadiánní rytmy)",
+        "\tDo **mozkového kmene** (okohybná/vestibulární jádra pro fixaci pohledu; pretektální → oboustranně **Edingerova–Westphalova jádra** pro zornicový reflex)"
+      ],
+      "cs_hook_or_mnemonic": "3 neurony lokálně na senzoru (sítnice), 4. v routeru (thalamus – `CGL`), výstup do GPU (okcipitální kůra) + boční větve pro hodiny a clonu."
     }
   ],
   "vs_pairs": [
     {
       "left_term": "Axon",
-      "left_desc": "Obvykle jeden dlouhý výběžek s napěťově řízenými kanály; vede vzruch odstředivě na další neuron nebo efektor.",
+      "left_desc": [
+        "Obvykle **jeden dlouhý výběžek** s napěťově řízenými kanály",
+        "Vede vzruch **odstředivě** na další neuron nebo efektor"
+      ],
       "right_term": "Dendrity",
-      "right_desc": "Větvené výběžky, které obvykle přijímají vstupní signály od jiných buněk (dostředivě k tělu neuronu).",
-      "key_difference": "Směr přenosu signálu vzhledem k tělu neuronu: dendrity = vstup, axon = výstup."
+      "right_desc": [
+        "**Větvené výběžky**",
+        "Obvykle přijímají **vstupní signály** od jiných buněk (**dostředivě** k tělu neuronu)"
+      ],
+      "key_difference": "Směr přenosu signálu vzhledem k tělu neuronu: **dendrity = vstup**, **axon = výstup**."
     },
     {
       "left_term": "Absolutní refrakterní doba",
-      "left_desc": "Období po vzniku akčního potenciálu, kdy nelze vyvolat další akční potenciál žádným podnětem.",
+      "left_desc": [
+        "Období po vzniku akčního potenciálu, kdy **nelze vyvolat další `AP` žádným podnětem**"
+      ],
       "right_term": "Relativní refrakterní doba",
-      "right_desc": "Následující období, kdy lze vyvolat další akční potenciál, ale pouze při použití silnějšího podnětu.",
-      "key_difference": "Vybavitelnost nového akčního potenciálu (vyloučena × možná při nadprahově silném podnětu)."
+      "right_desc": [
+        "Následující období, kdy **lze vyvolat další `AP`**, ale **pouze při použití silnějšího podnětu**"
+      ],
+      "key_difference": "Vybavitelnost nového akčního potenciálu (**vyloučena** × **možná při nadprahově silném podnětu**)."
     },
     {
       "left_term": "Utrikulus a sakkulus (vestibulum)",
-      "left_desc": "Makuly s otolitovou membránou a krystalky CaCO₃ (otokoniemi); utrikulus vnímá hlavně horizontální lineární zrychlení a náklon, sakkulus vertikální a gravitaci.",
+      "left_desc": [
+        "Makuly s otolitovou membránou a **krystalky `CaCO₃` (otokoniemi)**",
+        "**Utrikulus**: hlavně **horizontální** lineární zrychlení a náklon; **sakkulus**: **vertikální** a gravitace"
+      ],
       "right_term": "3 polokruhovité kanálky",
-      "right_desc": "Navzájem pravoúhlé kanálky s ampulami a kupulou; relativní pohyb endolymfy dráždí receptory při rotačních pohybech hlavy.",
-      "key_difference": "Detekovaná kinematika: váčky vestibula = poloha a lineární zrychlení × kanálky = úhlové (rotační) zrychlení."
+      "right_desc": [
+        "Navzájem **pravoúhlé** kanálky s ampulami a kupulou",
+        "Relativní pohyb endolymfy dráždí receptory při **rotačních pohybech hlavy**"
+      ],
+      "key_difference": "Detekovaná kinematika: **váčky vestibula** = poloha a lineární zrychlení × **kanálky** = úhlové (rotační) zrychlení."
     },
     {
       "left_term": "Mióza (parasympatikus)",
-      "left_desc": "Zúžení zornice stahem m. sphincter pupillae; chrání sítnici před silným světlem a omezuje sférickou aberaci.",
+      "left_desc": [
+        "**Zúžení zornice** stahem **`m. sphincter pupillae`**",
+        "Chrání sítnici před silným světlem a omezuje sférickou aberaci"
+      ],
       "right_term": "Mydriáza (sympatikus)",
-      "right_desc": "Rozšíření zornice stahem m. dilatator pupillae; zvyšuje množství světla vstupujícího do oka při setmění.",
+      "right_desc": [
+        "**Rozšíření zornice** stahem **`m. dilatator pupillae`**",
+        "Zvyšuje množství světla vstupujícího do oka při setmění"
+      ],
       "key_difference": "Změna průměru zornice, zapojený sval duhovky a větev autonomního nervového systému."
     },
     {
       "left_term": "Tyčinky (a slepá skvrna)",
-      "left_desc": "Cca 120 mil. receptorů pro vnímání světla (převládají při velmi slabém osvětlení); vitamín A je složkou zrakových pigmentů.",
+      "left_desc": [
+        "**Cca 120 mil.** receptorů pro **vnímání světla** (převládají při velmi slabém osvětlení)",
+        "**Vitamín A** je složkou zrakových pigmentů"
+      ],
       "right_term": "Čípky (a žlutá skvrna)",
-      "right_desc": "Cca 6 mil. receptorů (3 typy) pro barevné a nejostřejší vidění; foveola žluté skvrny má jen čípky. Slepá skvrna (papila) nemá žádné fotoreceptory.",
-      "key_difference": "Citlivost na slabé světlo (tyčinky) × barvy a ostrost ve žluté skvrně (čípky); papila = výstup n. opticus bez receptorů."
+      "right_desc": [
+        "**Cca 6 mil.** receptorů (**3 typy**) pro **barevné a nejostřejší vidění**; **`foveola`** žluté skvrny má jen čípky",
+        "**Slepá skvrna (papila)** nemá **žádné fotoreceptory**"
+      ],
+      "key_difference": "Citlivost na slabé světlo (**tyčinky**) × barvy a ostrost ve žluté skvrně (**čípky**); **papila** = výstup `n. opticus` bez receptorů."
     },
     {
       "left_term": "Krátkozrakost (myopie)",
-      "left_desc": "Vzdálené předměty se zobrazují před sítnicí (často dlouhá předozadní osa oka); korekce rozptylnými čočkami.",
+      "left_desc": [
+        "Vzdálené předměty se zobrazují **před sítnicí** (často dlouhá předozadní osa oka)",
+        "Korekce **rozptylnými čočkami**"
+      ],
       "right_term": "Dalekozrakost (hypermetropie)",
-      "right_desc": "Vzdálené předměty se zobrazují za sítnicí (krátká osa nebo malá lomivost); korekce spojnými čočkami (nezaměňovat s věkovou presbyopií).",
-      "key_difference": "Poloha obrazu vůči sítnici (před × za) a typ korekční čočky (rozptylka × spojka)."
+      "right_desc": [
+        "Vzdálené předměty se zobrazují **za sítnicí** (krátká osa nebo malá lomivost)",
+        "Korekce **spojnými čočkami** (**nezaměňovat s věkovou presbyopií**)"
+      ],
+      "key_difference": "Poloha obrazu vůči sítnici (**před** × **za**) a typ korekční čočky (**rozptylka** × **spojka**)."
     }
   ],
   "must_know_numbers": [
     {
       "metric": "Rozměry axonu",
       "value": "tloušťka 1–20 µm, délka až 100 cm",
-      "context": "Výběžky zasahují daleko mimo CNS; větší průměr a myelinizace zvyšují rychlost vedení."
+      "context": "Výběžky zasahují daleko mimo `CNS`; větší průměr a myelinizace zvyšují rychlost vedení."
     },
     {
       "metric": "Odhad počtu neuronů v lidském mozku",
@@ -128,35 +232,35 @@
     {
       "metric": "Chuťové pohárky a základní chutě",
       "value": "9 000–10 000 pohárků; 5 chutí",
-      "context": "Sladká, slaná, kyselá, hořká, umami; ve stáří chuťových pohárků výrazně ubývá."
+      "context": "**Sladká, slaná, kyselá, hořká, umami**; ve stáří chuťových pohárků výrazně ubývá."
     },
     {
       "metric": "Plocha bubínku vs. oválného okénka",
       "value": "50–90 mm² vs. 3,2 mm²",
-      "context": "Nepoměr ploch + páka kůstek zvyšují tlak na oválném okénku (zvukovod 2,5 cm; Eustachova trubice 4 cm)."
+      "context": "Nepoměr ploch + páka kůstek zvyšují tlak na oválném okénku (zvukovod **2,5 cm**; Eustachova trubice **4 cm**)."
     },
     {
       "metric": "Okohybné svaly a vrstvy sítnice",
       "value": "6 svalů (4 přímé, 2 šikmé); cca 10 vrstev",
-      "context": "Zajišťují přesný pohyb bulbu všemi směry; porucha koordinace vyvolává šilhání (strabismus)."
+      "context": "Zajišťují přesný pohyb bulbu všemi směry; porucha koordinace vyvolává **šilhání (strabismus)**."
     },
     {
       "metric": "Počet fotoreceptorů v sítnici",
       "value": "cca 120 mil. tyčinek; cca 6 mil. čípků",
-      "context": "Tyčinky výrazně převažují (světlo); čípky mají 3 spektrální typy (barvy)."
+      "context": "**Tyčinky** výrazně převažují (světlo); **čípky** mají **3 spektrální typy** (barvy)."
     },
     {
       "metric": "Optická mohutnost oka a hranice akomodace",
       "value": "cca 60 D celkem (čočka 18 D); akomodace pod 5 m",
-      "context": "Při pohledu do dálky ~60 D; jedině čočka dokáže měnit své zakřivení a lomivost."
+      "context": "Při pohledu do dálky **~60 D**; **jedině čočka** dokáže měnit své zakřivení a lomivost."
     }
   ],
   "traps": [
-    "Repolarizaci akčního potenciálu NEZAJIŠŤUJE přímo Na⁺/K⁺-ATPáza, ale inaktivace Na⁺ kanálů a otevření K⁺ kanálů (ATPáza pouze dlouhodobě udržuje iontové gradienty, jeden AP je změní jen nepatrně).",
-    "Při akomodaci na blízko se hladký sval řasnatého tělesa STÁHNE, ale tah závěsných vláken tím POVOLÍ — čočka se tedy vlastní pružností vyklene, nikoli napne a zploští.",
-    "Historická barevná „mapa jazyka“ neplatí (všech 5 základních chutí lze vnímat na různých místech jazyka) a presbyopie (věková ztráta akomodace) NENÍ totožná s dalekozrakostí (hypermetropií).",
-    "Mozkový parenchym a kloubní chrupavka prakticky nebolí, ale chytákem jsou kosti — kost, periost, kostní dřeň, cévy i obaly orgánů zdrojem bolesti být mohou.",
-    "Mozeček nepatří do mozkového kmene (kmen = střední mozek, most, prodloužená mícha), nýbrž do vývojového zadního mozku; u hlavových nervů se I. a II. nepřipojují ke kmeni a XI. má míšní kořeny."
+    "**Repolarizace vs. `Na⁺/K⁺`-ATPáza**: repolarizaci `AP` **NEZAJIŠŤUJE** přímo `Na⁺/K⁺`-ATPáza, ale **inaktivace `Na⁺` kanálů a otevření `K⁺` kanálů** (ATPáza pouze dlouhodobě udržuje iontové gradienty, jeden `AP` je změní jen nepatrně).",
+    "**Mechanika akomodace na blízko**: hladký sval řasnatého tělesa se **STÁHNE**, ale tah závěsných vláken tím **POVOLÍ** – čočka se vlastní pružností **vyklene**, nikoli napne a zploští.",
+    "**Mýtus „mapy jazyka“ a presbyopie**: historická barevná mapa jazyka **neplatí** (všech 5 chutí lze vnímat na různých místech jazyka) a **presbyopie** (věková ztráta akomodace) **NENÍ totožná s dalekozrakostí (hypermetropií)**.",
+    "**Citlivost tkání na bolest**: mozkový parenchym a kloubní chrupavka prakticky nebolí, ale **kost, periost, kostní dřeň, cévy i obaly orgánů zdrojem bolesti být mohou**.",
+    "**Hranice mozkového kmene a hlavových nervů**: **mozeček nepatří do mozkového kmene** (kmen = střední mozek, most, prodloužená mícha), nýbrž do vývojového zadního mozku; u hlavových nervů se **`I.` a `II.` nepřipojují ke kmeni** a **`XI.` má míšní kořeny**."
   ],
   "questions": [
     {

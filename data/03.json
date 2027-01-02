@@ -4,154 +4,281 @@
   "exam_alerts": [
     {
       "topic": "Mitóza × meióza (00_Pozor)",
-      "detail": "Mitóza (nepřímé dělení somatických buněk) vytváří 2 geneticky shodné diploidní (2n) buňky se zachováním počtu chromozomů. Meióza (redukční dělení zárodečných buněk) vytváří 4 haploidní (n) buňky (u muže 4 spermie, u ženy 1 funkční oocyt + pólová tělíska) a zajišťuje genetickou pestrost díky crossing-overu v profázi I."
+      "detail": [
+        "**Mitóza** (nepřímé dělení somatických buněk): vytváří **2 geneticky shodné diploidní (`2n`) buňky** se zachováním počtu chromozomů",
+        "**Meióza** (redukční dělení zárodečných buněk): vytváří **4 haploidní (`n`) buňky** + zajišťuje genetickou pestrost díky **crossing-overu v profázi I**",
+        "\tU muže: **4 spermie**",
+        "\tU ženy: **1 funkční oocyt + pólová tělíska**"
+      ]
     },
     {
       "topic": "Respirační epitel × epitel dýchacích cest (00_Pozor)",
-      "detail": "Respirační epitel vystýlá plicní sklípky (alveoly): velmi ploché pneumocyty I. typu umožňují výměnu plynů (O₂, CO₂), kubické pneumocyty II. typu tvoří surfaktant a fungují jako progenitory. Epitel dýchacích cest je cylindrický řasinkový s pohárkovými buňkami tvořícími hlen a zajišťuje čištění směrem k hltanu (mukociliární transport)."
+      "detail": [
+        "**Respirační epitel** (vystýlá plicní sklípky – alveoly):",
+        "\tVelmi ploché **pneumocyty I. typu**: výměna plynů (`O₂`, `CO₂`)",
+        "\tKubické **pneumocyty II. typu**: tvorba **surfaktantu** + fungují jako **progenitory**",
+        "**Epitel dýchacích cest**: **cylindrický řasinkový** s pohárkovými buňkami tvořícími hlen → čištění směrem k hltanu (**mukociliární transport**)"
+      ]
     },
     {
       "topic": "4 základní typy tkání (+ tekutá tkáň)",
-      "detail": "Rozlišujeme 4 základní tkáně: 1. epitelovou (krycí), 2. pojivovou a podpůrnou, 3. svalovou a 4. nervovou. K pojivovým se řadí i tekutá (trofická) tkáň – krev, míza a tkáňový mok."
+      "detail": [
+        "Rozlišujeme **4 základní tkáně**:",
+        "\t1. **Epitelová** (krycí)",
+        "\t2. **Pojivová a podpůrná**",
+        "\t3. **Svalová**",
+        "\t4. **Nervová**",
+        "K pojivovým se řadí i **tekutá (trofická) tkáň** – **krev, míza a tkáňový mok**"
+      ]
     },
     {
       "topic": "Kost je orgán; epitel i chrupavka jsou bezcévné",
-      "detail": "K pravému pojivu dospělých patří vazivo, chrupavka a kostní tkáň – samotná kost jako celek je však orgán. Epitely (kromě stria vascularis vnitřního ucha) a všechny chrupavky nemají vlastní cévy a vyživují se difuzí; chrupavka navíc postrádá i inervaci."
+      "detail": [
+        "K **pravému pojivu dospělých** patří **vazivo, chrupavka a kostní tkáň** – samotná **kost jako celek je však orgán**",
+        "**Epitely** (kromě `stria vascularis` vnitřního ucha) a **všechny chrupavky** nemají vlastní cévy → vyživují se **difuzí**",
+        "**Chrupavka** navíc postrádá i **inervaci**"
+      ]
     },
     {
       "topic": "Radiosenzitivita tkání (ionizující záření)",
-      "detail": "Nejcitlivější k záření jsou málo diferencované, rychle se dělící buňky: vyvíjející se embryo, krvetvorné orgány (kostní dřeň), střevní epitel a zárodečné epitely. Záření způsobuje buněčnou smrt (apoptózu/nekrózu), klonogenní (reprodukční) smrt nebo mutace DNA."
+      "detail": [
+        "**Nejcitlivější k záření**: málo diferencované, rychle se dělící buňky:",
+        "\tVyvíjející se **embryo**, **krvetvorné orgány** (kostní dřeň), **střevní epitel** a **zárodečné epitely**",
+        "**Důsledky záření**: buněčná smrt (**apoptóza/nekróza**), **klonogenní (reprodukční) smrt** nebo **mutace `DNA`**"
+      ]
     }
   ],
   "core_facts": [
     {
       "concept": "Buněčný cyklus (interfáze, G0 a kontrolní body)",
-      "what_to_know": "Interfáze (90–95 % cyklu) má 3 fáze: G1 (růst všeho kromě DNA, kontrolní bod G1/S rozhoduje o dělení či přechodu do G0), S (replikace DNA – množství DNA se zdvojnásobí, ale počet chromozomů se nemění, každý má 2 sesterské chromatidy) a G2 (kontrola replikace, příprava na mitózu). G0 může být vratná (hepatocyty) nebo trvalá u terminálně diferencovaných buněk (většina neuronů, kardiomyocytů). Checkpoints brání vstupu do S/M s poškozenou DNA a do anafáze bez uchycení všech chromozomů na vřeténku; tutéž fázi nelze v jednom cyklu opakovat 2×.",
-      "cs_hook_or_mnemonic": "Stavový automat s unit-testy (checkpoints): G1/S je vstupní validace, G0 je sleep/hibernate mód a každá fáze smí v jedné iteraci proběhnout jen jednou."
+      "what_to_know": [
+        "**Interfáze** (**90–95 %** cyklu) – 3 fáze:",
+        "\t**`G1`**: růst všeho kromě `DNA`; kontrolní bod `G1/S` rozhoduje o dělení či přechodu do `G0`",
+        "\t**`S`**: replikace `DNA` – **množství `DNA` se zdvojnásobí**, ale **počet chromozomů se nemění** (každý má 2 sesterské chromatidy)",
+        "\t**`G2`**: kontrola replikace, příprava na mitózu",
+        "**Klidová fáze `G0`**: vratná (**hepatocyty**) nebo trvalá u terminálně diferencovaných buněk (**většina neuronů, kardiomyocytů**)",
+        "**Kontrolní body (checkpoints)**: brání vstupu do `S/M` s poškozenou `DNA` a do anafáze bez uchycení všech chromozomů na vřeténku; **tutéž fázi nelze v jednom cyklu opakovat 2×**"
+      ],
+      "cs_hook_or_mnemonic": "Stavový automat s unit-testy (checkpoints):\n\t`G1/S` je vstupní validace, `G0` je sleep/hibernate mód\n\tKaždá fáze smí v jedné iteraci proběhnout jen jednou."
     },
     {
       "concept": "Semikonzervativní replikace DNA (5 kroků a enzymy)",
-      "what_to_know": "Z jedné dvoušroubovice (templátu) vznikají 2 identické molekuly, každá s 1 původním a 1 novým vláknem. Pořadí enzymů: 1. helikáza rozpojí vodíkové vazby (vzniká replikační vidlice) → 2. primáza vytvoří krátký RNA primer → 3. DNA polymeráza připojuje nukleotidy podle komplementarity (A–T, G–C), přičemž vedoucí vlákno roste plynule a opožďující po částech (Okazakiho fragmenty) → 4. DNA ligáza fragmenty spojí.",
-      "cs_hook_or_mnemonic": "Jednosměrný klonovač: helikáza = unzip, primáza = startovací pointer, polymeráza = copy (A↔T, G↔C), ligáza = linker slepující Okazakiho fragmenty."
+      "what_to_know": [
+        "Z jedné dvoušroubovice (**templátu**) vznikají **2 identické molekuly**, každá s **1 původním a 1 novým vláknem**",
+        "**Pořadí enzymů**:",
+        "\t1. **Helikáza**: rozpojí vodíkové vazby → vzniká **replikační vidlice**",
+        "\t2. **Primáza**: vytvoří krátký **`RNA` primer**",
+        "\t3. **`DNA` polymeráza**: připojuje nukleotidy podle komplementarity (`A–T`, `G–C`); **vedoucí vlákno** roste plynule, **opožďující** po částech (**Okazakiho fragmenty**)",
+        "\t4. **`DNA` ligáza**: spojí Okazakiho fragmenty"
+      ],
+      "cs_hook_or_mnemonic": "Jednosměrný klonovač:\n\t**helikáza** = unzip, **primáza** = startovací pointer\n\t**polymeráza** = copy (`A↔T`, `G↔C`), **ligáza** = linker slepující Okazakiho fragmenty"
     },
     {
       "concept": "Fáze mitózy (karyokineze a cytokineze)",
-      "what_to_know": "Karyokineze (dělení jádra) má 4 fáze: Profáze (spiralizace/kondenzace chromozomů, rozpad jaderné membrány do ER, vznik dělicího vřeténka z cytoskeletu) → Metafáze (seřazení chromozomů v ekvatoriální rovině, uchycení mikrotubulů přes kinetochory na centromery) → Anafáze (podélné roztržení sesterských chromatid v centromerách, tah k opačným pólům) → Telofáze (dekondenzace, obnova jaderného obalu a jadérek). Cytokineze rozdělí cytoplazmu kontraktilním prstencem aktinu a myosinu.",
-      "cs_hook_or_mnemonic": "PMAT: P = Připrav/Praskne jádro, M = Middle (ekvatoriální rovina), A = Apart (chromatidy od sebe), T = Two (dvě nová jádra)."
+      "what_to_know": [
+        "**Karyokineze** (dělení jádra) – 4 fáze:",
+        "\t**Profáze**: spiralizace/kondenzace chromozomů, rozpad jaderné membrány do `ER`, vznik dělicího vřeténka z cytoskeletu",
+        "\t**Metafáze**: seřazení chromozomů v **ekvatoriální rovině**, uchycení mikrotubulů přes **kinetochory** na centromery",
+        "\t**Anafáze**: podélné roztržení sesterských chromatid v centromerách, tah k opačným pólům",
+        "\t**Telofáze**: dekondenzace, obnova jaderného obalu a jadérek",
+        "**Cytokineze**: rozdělí cytoplazmu **kontraktilním prstencem aktinu a myosinu**"
+      ],
+      "cs_hook_or_mnemonic": "**`PMAT`**:\n\t`P` = Připrav/Praskne jádro, `M` = Middle (ekvatoriální rovina)\n\t`A` = Apart (chromatidy od sebe), `T` = Two (dvě nová jádra)"
     },
     {
       "concept": "Epitel: polarita, bazální membrána a krycí epitely",
-      "what_to_know": "Epitel leží na bazální lamině (s retikulární laminou vaziva tvoří bazální membránu), je polární (apikální pól = funkční, bazální = upevnění, regenerace z germinativní vrstvy a příjem látek) a buňky drží pohromadě spojovacím komplexem. Klíčové krycí epitely: jednovrstevný dlaždicový (endotel, alveoly, pobřišnice, Bowmanovo pouzdro), kubický (žlázové vývody, folikuly štítné žlázy), cylindrický (střevo, žlučník; s řasinkami malé průdušky), přechodný (močový měchýř, močovod, ledvinová pánvička), vícevrstevný dlaždicový nerohovatějící (dutina ústní, jícen, pochva) vs. rohovatějící (zevní kůže).",
-      "cs_hook_or_mnemonic": "Polarita epitelu = frontend/backend: apikální pól je uživatelské rozhraní (mikroklky/řasinky), bazální pól je ukotvení a přísun dat difuzí."
+      "what_to_know": [
+        "**Stavba**: leží na **bazální lamině** (s retikulární laminou vaziva tvoří **bazální membránu**), je **polární** (**apikální pól** = funkční, **bazální** = upevnění, regenerace z germinativní vrstvy a příjem látek), buňky drží pohromadě **spojovacím komplexem**",
+        "**Klíčové krycí epitely**:",
+        "\t**Jednovrstevný dlaždicový**: endotel, alveoly, pobřišnice, Bowmanovo pouzdro",
+        "\t**Kubický**: žlázové vývody, folikuly štítné žlázy",
+        "\t**Cylindrický**: střevo, žlučník; s řasinkami malé průdušky",
+        "\t**Přechodný**: močový měchýř, močovod, ledvinová pánvička",
+        "\t**Vícevrstevný dlaždicový**: nerohovatějící (dutina ústní, jícen, pochva) vs. rohovatějící (zevní kůže)"
+      ],
+      "cs_hook_or_mnemonic": "**Polarita epitelu** = frontend/backend:\n\t**apikální pól** je uživatelské rozhraní (mikroklky/řasinky)\n\t**bazální pól** je ukotvení a přísun dat difuzí"
     },
     {
       "concept": "Specializované epitely a prostorové uspořádání",
-      "what_to_know": "Podle uspořádání rozlišujeme epitely plošné (nejčastější), trámčité (endokrinní žlázy – adenohypofýza, kůra nadledvin, Langerhansovy ostrůvky – a játra) a retikulární (brzlík). Resorpční epitel má mikroklky (tenké střevo, proximální tubulus nefronu). Smyslový epitel: primární buňky mají vlastní axon (čich), sekundární bez vlastního axonu předávají signál synapsí (chuť, sluch, vestibulární aparát). Zárodečný epitel zajišťuje spermatogenezi ve varleti, na vaječníku má po narození už jen krycí funkci. Pigmentový epitel tvoří pigmentovou vrstvu sítnice.",
-      "cs_hook_or_mnemonic": "Primární = Přímý kabel (vlastní axon, čich); Sekundární = Přes Synapsi (bez axonu, chuť a sluch)."
+      "what_to_know": [
+        "**Prostorové uspořádání**: **plošné** (nejčastější), **trámčité** (endokrinní žlázy – adenohypofýza, kůra nadledvin, Langerhansovy ostrůvky – a játra), **retikulární** (brzlík)",
+        "**Resorpční epitel**: má **mikroklky** (tenké střevo, proximální tubulus nefronu)",
+        "**Smyslový epitel**:",
+        "\t**Primární buňky**: mají **vlastní axon** (čich)",
+        "\t**Sekundární buňky**: bez vlastního axonu, předávají signál **synapsí** (chuť, sluch, vestibulární aparát)",
+        "**Zárodečný epitel**: spermatogeneze ve varleti; na vaječníku má po narození už jen krycí funkci",
+        "**Pigmentový epitel**: tvoří pigmentovou vrstvu sítnice"
+      ],
+      "cs_hook_or_mnemonic": "**Primární** = Přímý kabel (vlastní axon, čich)\n**Sekundární** = Přes Synapsi (bez axonu, chuť a sluch)"
     },
     {
       "concept": "Vazivo a chrupavka (výplňové pojivo)",
-      "what_to_know": "Vazivo tvoří buňky (fibrocyty, tukové bb.) a vlákna (kolagenní, elastická, retikulární): řídké (rosolovité, mezi orgány), tukové (mechanická a tepelná izolace, zásobárna), tuhé (kolagenní – šlachy, vazy, kloubní pouzdra) a lymfoidní (retikulární síť s lymfocyty – mízní uzliny). Chrupavka (chondrocyty, chondroblasty) se dělí na hyalinní (kloubní povrchy, žebra, nos, průdušnice), elastickou (ušní boltec, epiglottis, sluchová trubice) a vazivovou (meziobratlové ploténky, stydká spona, menisky). Kloubní a vazivová chrupavka nemají perichondrium.",
-      "cs_hook_or_mnemonic": "Chrupavky HEV: Hyalinní = Hlavice kloubů a dýchací trubice, Elastická = Ear + Epiglottis, Vazivová = Vydrží tlak (ploténky, menisky, spona)."
+      "what_to_know": [
+        "**Vazivo** (buňky: **fibrocyty**, tukové bb.; vlákna: kolagenní, elastická, retikulární):",
+        "\t**Řídké** (rosolovité, mezi orgány)",
+        "\t**Tukové** (mechanická a tepelná izolace, zásobárna)",
+        "\t**Tuhé** (kolagenní – šlachy, vazy, kloubní pouzdra)",
+        "\t**Lymfoidní** (retikulární síť s lymfocyty – mízní uzliny)",
+        "**Chrupavka** (**chondrocyty**, **chondroblasty**):",
+        "\t**Hyalinní**: kloubní povrchy, žebra, nos, průdušnice",
+        "\t**Elastická**: ušní boltec, `epiglottis`, sluchová trubice",
+        "\t**Vazivová**: meziobratlové ploténky, stydká spona, menisky",
+        "\t**Kloubní a vazivová chrupavka nemají perichondrium**"
+      ],
+      "cs_hook_or_mnemonic": "Chrupavky **`HEV`**:\n\t**Hyalinní** = Hlavice kloubů a dýchací trubice\n\t**Elastická** = Ear + Epiglottis\n\t**Vazivová** = Vydrží tlak (ploténky, menisky, spona)"
     },
     {
       "concept": "Kostní a zubní tkáň (opěrné pojivo)",
-      "what_to_know": "Kostní tkáň tvoří ze 60–70 % minerální složka (krystaly hydroxyapatitu = fosforečnan vápenatý) uložená v organické matrix s kolagenem I. Osteoblasty produkují nemineralizovaný osteoid a po obklopení matrix se mění v osteocyty v lakunách (komunikují výběžky v kanálcích). Základní jednotkou hutné kosti je osteon (Haversův systém – až 20 soustředných lamel kolem Haversova kanálku; příčné propojení zajišťují Volkmannovy kanálky). Zubní tkáň (konkrétně sklovina enamel) je nejtužší tkání těla (jen 2 % organických látek).",
-      "cs_hook_or_mnemonic": "Kost jako železobeton: kolagen I = ocelová armatura proti tahu, hydroxyapatit = beton zajišťující tvrdost v tlaku."
+      "what_to_know": [
+        "**Kostní tkáň**: **60–70 % minerální složka** (krystaly **hydroxyapatitu** = fosforečnan vápenatý) v organické matrix s **kolagenem I**",
+        "**Kostní buňky**: **osteoblasty** produkují nemineralizovaný **osteoid** → po obklopení matrix se mění v **osteocyty v lakunách** (komunikují výběžky v kanálcích)",
+        "**Základní jednotka hutné kosti**: **osteon** (**Haversův systém** – až **20 soustředných lamel** kolem Haversova kanálku; příčné propojení zajišťují **Volkmannovy kanálky**)",
+        "**Zubní tkáň** (konkrétně sklovina `enamel`): **nejtužší tkáň těla** (jen **2 %** organických látek)"
+      ],
+      "cs_hook_or_mnemonic": "**Kost jako železobeton**:\n\t**kolagen I** = ocelová armatura proti tahu\n\t**hydroxyapatit** = beton zajišťující tvrdost v tlaku"
     },
     {
       "concept": "Svalová tkáň: 3 typy a jejich ovládání",
-      "what_to_know": "Schopnost kontrakce zajišťují myofibrily z aktinu a myosinu. 1. Hladká svalovina: jednobuněčná, vřetenovité buňky s 1 centrálním jádrem, bez příčného pruhování, neovladatelná vůlí (trávicí trakt, cévy, močové cesty, děloha). 2. Příčně pruhovaná kosterní: mnohojaderná vlákna, volní inervace (kosterní svaly, jazyk, hltan). 3. Srdeční příčně pruhovaná: má příčné pruhování, ale vegetativní (mimovolní) inervaci, nachází se pouze v myokardu.",
-      "cs_hook_or_mnemonic": "Matice pruhování × řízení: kosterní = pruhy + manuál; srdeční = pruhy + autopilot; hladká = bez pruhů + autopilot."
+      "what_to_know": [
+        "Schopnost kontrakce zajišťují **myofibrily z aktinu a myosinu**",
+        "**1. Hladká svalovina**: jednobuněčná, vřetenovité buňky s **1 centrálním jádrem**, bez příčného pruhování, **neovladatelná vůlí** (trávicí trakt, cévy, močové cesty, děloha)",
+        "**2. Příčně pruhovaná kosterní**: mnohojaderná vlákna, **volní inervace** (kosterní svaly, jazyk, hltan)",
+        "**3. Srdeční příčně pruhovaná**: má **příčné pruhování**, ale **vegetativní (mimovolní) inervaci**, pouze v **myokardu**"
+      ],
+      "cs_hook_or_mnemonic": "**Matice pruhování × řízení**:\n\t**kosterní** = pruhy + manuál\n\t**srdeční** = pruhy + autopilot\n\t**hladká** = bez pruhů + autopilot"
     },
     {
       "concept": "Nervová tkáň a odběr histologických vzorků",
-      "what_to_know": "Nervovou tkáň tvoří neurony (příjem, zpracování a vedení vzruchů; vstup = dendrity + tělo s Nisslovou substancí; výstup = axon, myelinová pochva Schwannových buněk s Ranvierovými zářezy, presynaptická zakončení) a neuroglie (podpůrné buňky – ochrana a výživa neuronů). Odběr vzorků: biopsie (z živého – excize, punkce, aspirace tenkou jehlou FNA, trepanobiopsie, kyretáž, exfoliativní cytologie = stěr) × nekropsie (ze zemřelého); fixace a barvení brání rozkladu a vzniku artefaktů.",
-      "cs_hook_or_mnemonic": "Neuron = síťový uzel: dendrity jsou vstupní porty, tělo CPU, myelinizovaný axon s Ranvierovými zářezy je stíněný kabel se zesilovači a neuroglie jsou servisní infrastruktura."
+      "what_to_know": [
+        "**Neurony** (příjem, zpracování a vedení vzruchů):",
+        "\t**Vstup**: dendrity + tělo s **Nisslovou substancí**",
+        "\t**Výstup**: **axon**, myelinová pochva **Schwannových buněk** s **Ranvierovými zářezy**, presynaptická zakončení",
+        "**Neuroglie**: podpůrné buňky – ochrana a výživa neuronů",
+        "**Odběr vzorků**:",
+        "\t**Biopsie** (z živého): excize, punkce, aspirace tenkou jehlou (`FNA`), trepanobiopsie, kyretáž, exfoliativní cytologie (= stěr)",
+        "\t**Nekropsie** (ze zemřelého); fixace a barvení brání rozkladu a vzniku artefaktů"
+      ],
+      "cs_hook_or_mnemonic": "**Neuron = síťový uzel**:\n\tdendrity = vstupní porty, tělo = CPU\n\tmyelinizovaný axon s Ranvierovými zářezy = stíněný kabel se zesilovači, neuroglie = servisní infrastruktura"
     }
   ],
   "vs_pairs": [
     {
       "left_term": "Meióza I (heterotypické, redukční dělení)",
-      "left_desc": "V profázi I vznikají tetrády a probíhá crossing-over; v anafázi I putují k pólům celé dvouchromatidové homologické chromozomy.",
+      "left_desc": [
+        "V **profázi I** vznikají **tetrády** a probíhá **crossing-over**",
+        "V **anafázi I** putují k pólům **celé dvouchromatidové homologické chromozomy**"
+      ],
       "right_term": "Meióza II (homeotypické, ekvační dělení)",
-      "right_desc": "Průběh obdobný mitóze bez replikace DNA; v anafázi II se dělí centromery a k pólům jdou sesterské chromatidy (jednochromatidové chromozomy).",
-      "key_difference": "Redukce počtu chromozomů (2n → n) nastává už v anafázi I oddělením celých homologů; anafáze II rozděluje centromery a dává finální 4 haploidní buňky."
+      "right_desc": [
+        "Průběh obdobný mitóze **bez replikace `DNA`**",
+        "V **anafázi II** se dělí **centromery** a k pólům jdou **sesterské chromatidy** (jednochromatidové chromozomy)"
+      ],
+      "key_difference": "Redukce počtu chromozomů (`2n → n`) nastává už v **anafázi I** oddělením celých homologů; **anafáze II** rozděluje centromery a dává finální **4 haploidní buňky**."
     },
     {
       "left_term": "Apoptóza",
-      "left_desc": "Programovaná fyziologická smrt (kaspázová kaskáda) → rozpad na apoptotická tělíska, která fagocytují makrofágy.",
+      "left_desc": [
+        "**Programovaná fyziologická smrt** (kaspázová kaskáda)",
+        "Rozpad na **apoptotická tělíska**, která fagocytují **makrofágy**"
+      ],
       "right_term": "Nekróza",
-      "right_desc": "Patologický rozpad po narušení membrány → otok (edém) buňky a organel, únik enzymů do okolí a řetězová destrukce.",
-      "key_difference": "Apoptóza je čistá řízená likvidace bez poškození okolí, kdežto nekróza uvolňuje enzymy a vyvolává rozsáhlé poškození tkáně a zánět."
+      "right_desc": [
+        "**Patologický rozpad** po narušení membrány",
+        "**Otok (edém)** buňky a organel, únik enzymů do okolí a řetězová destrukce"
+      ],
+      "key_difference": "**Apoptóza** je čistá řízená likvidace bez poškození okolí, kdežto **nekróza** uvolňuje enzymy a vyvolává rozsáhlé poškození tkáně a zánět."
     },
     {
       "left_term": "Totipotentní kmenové buňky",
-      "left_desc": "Zygota a buňky jejích prvních dělení – mohou vytvořit všechny buněčné typy embrya i extraembryonální tkáně (celý organismus).",
+      "left_desc": [
+        "**Zygota** a buňky jejích prvních dělení",
+        "Mohou vytvořit všechny buněčné typy embrya i **extraembryonální tkáně** (**celý organismus**)"
+      ],
       "right_term": "Pluripotentní kmenové buňky",
-      "right_desc": "Embryonální a indukované pluripotentní buňky (přeprogramované somatické) – tvoří všechny 3 zárodečné listy, ne však celý organismus samostatně.",
-      "key_difference": "Totipotentní zvládnou i extraembryonální tkáně (celý jedinec); dále v hierarchii klesá potenciál k multipotentním (kostní dřeň → krevní bb.) a progenitorům."
+      "right_desc": [
+        "**Embryonální** a **indukované pluripotentní** buňky (přeprogramované somatické)",
+        "Tvoří **všechny 3 zárodečné listy**, ne však celý organismus samostatně"
+      ],
+      "key_difference": "**Totipotentní** zvládnou i extraembryonální tkáně (celý jedinec); dále v hierarchii klesá potenciál k **multipotentním** (kostní dřeň → krevní bb.) a **progenitorům**."
     },
     {
       "left_term": "Epitelová tkáň",
-      "left_desc": "Těsně na sebe naléhající buňky spojené do ploch s minimem mezibuněčné hmoty; kryje povrchy a vystýlá dutiny.",
+      "left_desc": [
+        "Těsně na sebe naléhající buňky spojené do ploch s **minimem mezibuněčné hmoty**",
+        "Kryje povrchy a vystýlá dutiny"
+      ],
       "right_term": "Pojivová tkáň",
-      "right_desc": "Buňky obklopené velkým množstvím mezibuněčné hmoty (vlákna + základní hmota); mechanická opora, výplň, zásoby a obrana.",
-      "key_difference": "U epitelů je mezibuněčné hmoty minimum, zatímco u pojiv tvoří velký podíl a přímo určuje fyzikální vlastnosti tkáně."
+      "right_desc": [
+        "Buňky obklopené **velkým množstvím mezibuněčné hmoty** (vlákna + základní hmota)",
+        "Mechanická opora, výplň, zásoby a obrana"
+      ],
+      "key_difference": "U **epitelů** je mezibuněčné hmoty minimum, zatímco u **pojiv** tvoří velký podíl a přímo určuje fyzikální vlastnosti tkáně."
     },
     {
       "left_term": "Exokrinní žlázy",
-      "left_desc": "Mají vývod na povrch těla (exkreční – pot) nebo do orgánových dutin (sekreční – žaludeční šťáva); tvar tubulózní, acinózní či smíšený.",
+      "left_desc": [
+        "**Mají vývod** na povrch těla (**exkreční** – pot) nebo do orgánových dutin (**sekreční** – žaludeční šťáva)",
+        "Tvar: tubulózní, acinózní či smíšený"
+      ],
       "right_term": "Endokrinní (inkreční) žlázy",
-      "right_desc": "Nemají vývod; uvolňují hormony do intersticia, odkud přecházejí přímo do krevního oběhu (např. štítná žláza).",
-      "key_difference": "Hlavním rozdílem je přítomnost vývodu a směr odvodu produktu (vývodem na povrch/do dutiny × bez vývodu do krve)."
+      "right_desc": [
+        "**Nemají vývod**",
+        "Uvolňují **hormony do intersticia**, odkud přecházejí přímo do **krevního oběhu** (např. štítná žláza)"
+      ],
+      "key_difference": "Hlavním rozdílem je **přítomnost vývodu** a směr odvodu produktu (vývodem na povrch/do dutiny × bez vývodu do krve)."
     },
     {
       "left_term": "Hutná kostní tkáň (substantia compacta)",
-      "left_desc": "Na povrchu kosti; soustředné lamely tvoří válcovité osteony (Haversovy systémy) kolem centrálních kanálků.",
+      "left_desc": [
+        "Na **povrchu kosti**",
+        "Soustředné lamely tvoří válcovité **osteony** (**Haversovy systémy**) kolem centrálních kanálků"
+      ],
       "right_term": "Houbovitá kostní tkáň (substantia spongiosa)",
-      "right_desc": "Uvnitř kosti; prostorová síť kostních trámců (např. v hlavici femuru), které se přestavují podle směru mechanické zátěže.",
-      "key_difference": "Kompakta leží povrchově a má osteony, spongióza je uvnitř a tvoří zátěži přizpůsobenou trámčinu."
+      "right_desc": [
+        "**Uvnitř kosti**",
+        "Prostorová síť **kostních trámců** (např. v hlavici femuru), které se přestavují podle směru mechanické zátěže"
+      ],
+      "key_difference": "**Kompakta** leží povrchově a má **osteony**, **spongióza** je uvnitř a tvoří zátěži přizpůsobenou **trámčinu**."
     }
   ],
   "must_know_numbers": [
     {
       "metric": "Podíl interfáze na buněčném cyklu",
       "value": "90–95 %",
-      "context": "Drtivou většinu života buňky tvoří přípravné fáze (G1, S, G2), nikoli samotná mitóza."
+      "context": "Drtivou většinu života buňky tvoří přípravné fáze (`G1`, `S`, `G2`), nikoli samotná mitóza."
     },
     {
       "metric": "Počet a ploidie dceřiných buněk (mitóza × meióza)",
       "value": "2 (2n) × 4 (n)",
-      "context": "Mitóza dá 2 diploidní buňky; meióza 4 haploidní (u ženy 1 funkční oocyt + pólová tělíska)."
+      "context": "**Mitóza**: 2 diploidní buňky\n**Meióza**: 4 haploidní (u ženy 1 funkční oocyt + pólová tělíska)"
     },
     {
       "metric": "Minerální složka kostní tkáně",
       "value": "60–70 % hmotnosti",
-      "context": "Především krystaly hydroxyapatitu (fosforečnan vápenatý) v matrix s kolagenem I."
+      "context": "Především krystaly **hydroxyapatitu** (fosforečnan vápenatý) v matrix s **kolagenem I**."
     },
     {
       "metric": "Počet lamel v jednom osteonu",
       "value": "až 20 lamel",
-      "context": "Soustředně uspořádaných kolem centrálního Haversova kanálku v hutné kosti."
+      "context": "Soustředně uspořádaných kolem centrálního **Haversova kanálku** v hutné kosti."
     },
     {
       "metric": "Podíl organických látek v zubní tkáni",
       "value": "pouze 2 %",
-      "context": "Díky extrémní mineralizaci je zubní tkáň nejtužší opěrnou tkání v lidském těle."
+      "context": "Díky extrémní mineralizaci je zubní tkáň **nejtužší opěrnou tkání** v lidském těle."
     },
     {
       "metric": "Frekvence dělení hepatocytů",
       "value": "cca 2× ročně",
-      "context": "Ukázka dlouhé generační doby a návratu z dočasného G0 stavu při vhodném podnětu."
+      "context": "Ukázka dlouhé generační doby a návratu z dočasného **`G0` stavu** při vhodném podnětu."
     }
   ],
   "traps": [
-    "V S-fázi se zdvojnásobí množství DNA, ale NE počet chromozomů – každý chromozom jen získá druhou sesterskou chromatidu.",
-    "V anafázi I meiózy se centromery NErozdělují: k pólům putují celé dvouchromatidové chromozomy (redukce 2n → n). Sesterské chromatidy se oddělují až v anafázi II (a v mitóze).",
-    "Pozor na slajd o chrupavce: kloubní chrupavka nemá perichondrium a NENÍ kryta synoviální membránou – je v přímém kontaktu se synoviální tekutinou.",
-    "Srdeční svalovina je příčně pruhovaná, ale NENÍ ovládána vůlí (má vegetativní inervaci) – nenech se nachytat rovnicí „příčně pruhovaná = vždy volní“.",
-    "Respirační epitel plicních alveolů NEobsahuje řasinky ani pohárkové buňky – je extrémně tenký pro difuzi plynů; řasinkový epitel patří do dýchacích cest."
+    "**`S`-fáze**: zdvojnásobí se **množství `DNA`**, ale **NE počet chromozomů** – každý chromozom jen získá druhou sesterskou chromatidu.",
+    "**Anafáze I vs. anafáze II**: v **anafázi I** meiózy se centromery **NErozdělují** – k pólům putují celé dvouchromatidové chromozomy (redukce `2n → n`); sesterské chromatidy se oddělují až v **anafázi II** (a v mitóze).",
+    "**Kloubní chrupavka**: **nemá perichondrium** a **NENÍ kryta synoviální membránou** – je v přímém kontaktu se synoviální tekutinou.",
+    "**Srdeční svalovina**: je **příčně pruhovaná**, ale **NENÍ ovládána vůlí** (má vegetativní inervaci) – nenech se nachytat rovnicí „příčně pruhovaná = vždy volní“.",
+    "**Respirační epitel alveolů**: **NEobsahuje řasinky ani pohárkové buňky** – je extrémně tenký pro difuzi plynů; řasinkový epitel patří do dýchacích cest."
   ],
   "questions": [
     {

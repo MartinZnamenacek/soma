@@ -4,163 +4,298 @@
   "exam_alerts": [
     {
       "topic": "Histologie (+ cytologie) a dělení biologických věd",
-      "detail": "Histologie (histos = tkáň) zkoumá mikroskopickou stavbu tkání a orgánů (podbor cytologie = stavba buněk). Patří mezi morfologické vědy, jejichž základní pracovní metodou je pitva (nikoli pozorování a pokus jako u funkčních věd)."
+      "detail": [
+        "**Histologie** (`histos` = tkáň): zkoumá **mikroskopickou stavbu tkání a orgánů**",
+        "\tPodobor **cytologie** = stavba buněk",
+        "Patří mezi **morfologické vědy** → základní pracovní metodou je **pitva** (nikoli pozorování a pokus jako u funkčních věd)"
+      ]
     },
     {
       "topic": "Andreas Vesalius (1514–1564)",
-      "detail": "Zakladatel moderní anatomie – vlámský lékař působící jako profesor v italské Padově. Zavedl systematické pitvy lidských těl, opravil řadu Galénových omylů a napsal přelomové dílo De humani corporis fabrica (1543)."
+      "detail": [
+        "**Zakladatel moderní anatomie** – vlámský lékař působící jako profesor v italské **Padově**",
+        "Zavedl **systematické pitvy lidských těl** a opravil řadu **Galénových omylů**",
+        "Napsal přelomové dílo `De humani corporis fabrica` (**1543**)"
+      ]
     },
     {
       "topic": "Jan Jessenius (1566–1621)",
-      "detail": "Provedl v roce 1600 v Praze (Rejčkova kolej) první veřejnou pitvu v českých zemích. Pitvu fyzicky prováděl jeho pomocník (prosektor), zatímco Jessenius nálezy komentoval."
+      "detail": [
+        "Provedl v roce **1600 v Praze** (Rejčkova kolej) **první veřejnou pitvu v českých zemích**",
+        "Pitvu fyzicky prováděl jeho pomocník (**prosektor**), zatímco Jessenius nálezy komentoval"
+      ]
     },
     {
       "topic": "Anatomická norma a škála odchylek (M–A–V–N–V–A–M)",
-      "detail": "Žlutě zvýrazněný klíčový pojem: Norma (N) = nejčastější znaky; Varieta (V) = funkčně plnohodnotná odchylka uvnitř variační šíře; Anomálie (A) = větší odchylka často se změnou funkce; Malformace a monstrozity (M) = těžké vady někdy neslučitelné se životem."
+      "detail": [
+        "Žlutě zvýrazněný klíčový pojem (škála `M–A–V–N–V–A–M`):",
+        "\t**Norma (`N`)** = nejčastější znaky",
+        "\t**Varieta (`V`)** = funkčně plnohodnotná odchylka uvnitř variační šíře",
+        "\t**Anomálie (`A`)** = větší odchylka často se změnou funkce",
+        "\t**Malformace a monstrozity (`M`)** = těžké vady někdy neslučitelné se životem"
+      ]
     },
     {
       "topic": "Roviny, směry a základní anatomický postoj",
-      "detail": "V základním postoji směřují otevřené dlaně dopředu. Nutno bezchybně rozlišit roviny (mediánní/sagitální, frontální, transverzální), směry na trupu a končetinách (proximalis × distalis, medialis × lateralis, radialis × ulnaris) a pohyby (pronace × supinace, abdukce × addukce)."
+      "detail": [
+        "V **základním postoji** směřují otevřené dlaně **dopředu**",
+        "Nutno bezchybně rozlišit:",
+        "\t**Roviny**: mediánní/sagitální, frontální, transverzální",
+        "\t**Směry na trupu a končetinách**: `proximalis` × `distalis`, `medialis` × `lateralis`, `radialis` × `ulnaris`",
+        "\t**Pohyby**: **pronace** × **supinace**, **abdukce** × **addukce**"
+      ]
     },
     {
       "topic": "Anatomické názvosloví, čeština a eponyma",
-      "detail": "Mezinárodně závazná latinská nomenklatura platí od roku 1895 (B.N.A.), aktuální verzí je Terminologia Anatomica. Oficiální česká anatomická terminologie dnes neexistuje a eponyma byla z oficiálního latinského názvosloví vyřazena již v roce 1955 (v klinice se ale běžně používají)."
+      "detail": [
+        "**Latinská nomenklatura**: mezinárodně závazná od roku **1895** (`B.N.A.`), aktuální verzí je `Terminologia Anatomica`",
+        "**Česká terminologie**: oficiální česká anatomická terminologie **dnes neexistuje**",
+        "**Eponyma**: vyřazena z oficiálního latinského názvosloví již v roce **1955** (v klinice se ale běžně používají)"
+      ]
     }
   ],
   "core_facts": [
     {
       "concept": "Morfologické vs. funkční vědy",
-      "what_to_know": "Morfologické vědy (metoda: pitva) zkoumají stavbu a tvar: anatomie (anatemnein = rozřezávat), histologie (+ cytologie), embryologie. Funkční vědy (metoda: pozorování a pokus) zkoumají činnost a řízení: fyziologie, biofyzika, biochemie, genetika.",
-      "cs_hook_or_mnemonic": "Morfologie = statická analýza hardwaru/architektury (rozebrání systému); funkční vědy = runtime profiling a benchmark za běhu."
+      "what_to_know": [
+        "**Morfologické vědy** (metoda: **pitva**) – zkoumají stavbu a tvar:",
+        "\t**Anatomie** (`anatemnein` = rozřezávat), **histologie** (+ **cytologie**), **embryologie**",
+        "**Funkční vědy** (metoda: **pozorování a pokus**) – zkoumají činnost a řízení:",
+        "\t**Fyziologie**, **biofyzika**, **biochemie**, **genetika**"
+      ],
+      "cs_hook_or_mnemonic": "**Morfologie** = statická analýza hardwaru/architektury (rozebrání systému)\n**Funkční vědy** = runtime profiling a benchmark za běhu"
     },
     {
       "concept": "Klíčové osobnosti anatomie a fyziologie",
-      "what_to_know": "A. Vesalius (zakladatel moderní anatomie, De humani corporis fabrica 1543, Padova); J. Jessenius (1. veřejná pitva v českých zemích 1600, Praha); Leonardo da Vinci (zakladatel vědecké anatomické ilustrace); W. Harvey (popsal proudění krve, malý a velký krevní oběh); J. E. Purkyně (1. fyziologický ústav ve střední Evropě, zakladatel cytologie, vlákna v srdci, buňky v mozečku); T. Schwann (buněčná teorie, pepsin, Schwannovy buňky v PNS).",
-      "cs_hook_or_mnemonic": "Vesalius = Fabrica (továrna moderní anatomie); Jessenius = 1600 Praha; Harvey = Heart (krevní oběh); Purkyně = První fyziologický ústav + Cytologie."
+      "what_to_know": [
+        "**A. Vesalius**: zakladatel moderní anatomie, `De humani corporis fabrica` (**1543**), Padova",
+        "**J. Jessenius**: 1. veřejná pitva v českých zemích (**1600**, Praha)",
+        "**Leonardo da Vinci**: zakladatel vědecké anatomické ilustrace",
+        "**W. Harvey**: popsal proudění krve, malý a velký krevní oběh",
+        "**J. E. Purkyně**: 1. fyziologický ústav ve střední Evropě, zakladatel cytologie, vlákna v srdci, buňky v mozečku",
+        "**T. Schwann**: buněčná teorie, pepsin, Schwannovy buňky v `PNS`"
+      ],
+      "cs_hook_or_mnemonic": "**Vesalius** = Fabrica (továrna moderní anatomie)\n**Jessenius** = 1600 Praha\n**Harvey** = Heart (krevní oběh)\n**Purkyně** = První fyziologický ústav + Cytologie"
     },
     {
       "concept": "Hlavní disciplíny současné anatomie",
-      "what_to_know": "Systematická sdružuje orgány do soustav; topografická (regionální) popisuje tělo po krajinách (regio, pl. regiones: hranice, vrstvy, obsah, spodina – zásadní pro chirurgii a CT/MRI); srovnávací porovnává druhy (atavismy = návrat zpět, progresivní variety = předbíhají vývoj); povrchová vyšetřuje povrchové struktury aspekcí a palpací; rentgenová odečítá RTG, CT, MR a USG.",
-      "cs_hook_or_mnemonic": "Systematická = pohled po modulech systému (síť, DB, UI); topografická = 3D řez pamětí/prostorem v jednom bloku. Atavismus = git revert v evoluci."
+      "what_to_know": [
+        "**Systematická**: sdružuje orgány do soustav",
+        "**Topografická (regionální)**: popisuje tělo po krajinách (`regio`, pl. `regiones`: hranice, vrstvy, obsah, spodina) – zásadní pro chirurgii a `CT/MRI`",
+        "**Srovnávací**: porovnává druhy",
+        "\t**Atavismy** = návrat zpět; **progresivní variety** = předbíhají vývoj",
+        "**Povrchová**: vyšetřuje povrchové struktury **aspekcí** a **palpací**",
+        "**Rentgenová**: odečítá `RTG`, `CT`, `MR` a `USG`"
+      ],
+      "cs_hook_or_mnemonic": "**Systematická** = pohled po modulech systému (síť, DB, UI)\n**Topografická** = 3D řez pamětí/prostorem v jednom bloku\n**Atavismus** = `git revert` v evoluci"
     },
     {
       "concept": "Embryologie a věková anatomie",
-      "what_to_know": "Prenatální vývoj (ontogeneze) trvá 10 lunárních měsíců (40 týdnů; 1 lunární měsíc = 28 dní): embryonální (zárodečné) období do konce 3. lunárního měsíce, fetální (plodové) od 4. do konce 10. lunárního měsíce. Věková anatomie bere jako učebnicovou normu kategorii adultus (20–40 let).",
-      "cs_hook_or_mnemonic": "Věkové kategorie IJAMS: Infans (0–14) → Juvenis (14–20) → Adultus (20–40, výchozí model) → Maturus (40–60) → Senilis (60+). Do prvního měsíce od narození je neonatologie; do doby, než dítě začne mluvit, pak nipiologie."
+      "what_to_know": [
+        "**Prenatální vývoj (ontogeneze)**: trvá **10 lunárních měsíců** (**40 týdnů**; 1 lunární měsíc = **28 dní**)",
+        "\t**Embryonální (zárodečné) období**: do konce **3. lunárního měsíce**",
+        "\t**Fetální (plodové) období**: od **4.** do konce **10. lunárního měsíce**",
+        "**Věková anatomie**: jako učebnicovou normu bere kategorii `adultus` (**20–40 let**)"
+      ],
+      "cs_hook_or_mnemonic": "Věkové kategorie **`IJAMS`**:\n\t`Infans` (0–14) → `Juvenis` (14–20) → `Adultus` (20–40, výchozí model) → `Maturus` (40–60) → `Senilis` (60+)\nDo 1. měsíce od narození = **neonatologie**; do doby, než dítě začne mluvit = **nipiologie**."
     },
     {
       "concept": "Metodologie anatomie – živé a mrtvé tělo",
-      "what_to_know": "Živé tělo: fyzikální vyšetření – aspekce (pohled), palpace (pohmat), auskultace (poslech) + zobrazovací metody (RTG, CT, MRI/NMR, USG/Doppler, PET, endoskopie). Mrtvé tělo: pitva (nekropsie) – anatomická (výuka), patologicko-anatomická (příčina smrti/choroba), soudně-lékařská (násilná smrt / trestný čin).",
-      "cs_hook_or_mnemonic": "Senzorická triáda vyšetření: Aspekce = kamera (oko), Palpace = dotykový senzor (hmat), Auskultace = mikrofon (poslech)."
+      "what_to_know": [
+        "**Živé tělo**:",
+        "\t**Fyzikální vyšetření**: **aspekce** (pohled), **palpace** (pohmat), **auskultace** (poslech)",
+        "\t**Zobrazovací metody**: `RTG`, `CT`, `MRI/NMR`, `USG/Doppler`, `PET`, **endoskopie**",
+        "**Mrtvé tělo – pitva (nekropsie)**:",
+        "\t**Anatomická** (výuka)",
+        "\t**Patologicko-anatomická** (příčina smrti/choroba)",
+        "\t**Soudně-lékařská** (násilná smrt / trestný čin)"
+      ],
+      "cs_hook_or_mnemonic": "**Senzorická triáda vyšetření**:\n\t**Aspekce** = kamera (oko)\n\t**Palpace** = dotykový senzor (hmat)\n\t**Auskultace** = mikrofon (poslech)"
     },
     {
       "concept": "Konzervace těla – plastinace",
-      "what_to_know": "Autorem plastinace je německý anatom Günther von Hagens. Po vypitvání se tkáně dehydratují acetonem a ve vakuu se tekutiny nahradí silikonovým polymerem. Výhoda oproti formaldehydu (od 1868): preparáty jsou trvanlivé a zůstávají vláčné.",
+      "what_to_know": [
+        "**Autor**: německý anatom **Günther von Hagens**",
+        "**Postup**: po vypitvání dehydratace tkání **acetonem** → ve vakuu náhrada tekutin **silikonovým polymerem**",
+        "**Výhoda oproti formaldehydu** (od **1868**): preparáty jsou **trvanlivé** a zůstávají **vláčné**"
+      ],
       "cs_hook_or_mnemonic": ""
     },
     {
       "concept": "Anatomické názvosloví a eponyma",
-      "what_to_know": "Latinská nomenklatura je mezinárodně závazná od roku 1895 (B.N.A. – Basilejské). Poslední platná verze je Terminologia Anatomica (s anglickými synonymy). Oficiální česká anatomická terminologie dnes neexistuje (jediná norma byla z r. 1881). Eponyma (názvy podle objevitelů, např. Eustachova trubice, Purkyňova vlákna) byla vyřazena z oficiální latiny v roce 1955 (P.N.A.), v klinice se ale stále běžně užívají.",
-      "cs_hook_or_mnemonic": "Latina = globální API standard (od 1895); eponyma = deprecated aliasy (vyřazeny 1955), které v klinické praxi žijí jako legacy kód."
+      "what_to_know": [
+        "**Latinská nomenklatura**: mezinárodně závazná od roku **1895** (`B.N.A.` – Basilejské)",
+        "\tPoslední platná verze: `Terminologia Anatomica` (s anglickými synonymy)",
+        "**Česká terminologie**: oficiální dnes **neexistuje** (jediná norma byla z r. **1881**)",
+        "**Eponyma** (názvy podle objevitelů, např. Eustachova trubice, Purkyňova vlákna):",
+        "\tVyřazena z oficiální latiny v roce **1955** (`P.N.A.`), v klinice se ale stále běžně užívají"
+      ],
+      "cs_hook_or_mnemonic": "**Latina** = globální API standard (od 1895)\n**Eponyma** = deprecated aliasy (vyřazeny 1955), které v klinické praxi žijí jako legacy kód"
     },
     {
       "concept": "Základní anatomický postoj a roviny těla",
-      "what_to_know": "Základní postoj: vzpřímený stoj, hlava rovně, obličej dopředu, paže podél těla s otevřenými dlaněmi dopředu, nohy na šíři ramen. Roviny: mediánní (střední – 2 zrcadlové poloviny L/P), sagitální (šípové – souběžné s mediánní), frontální (čelní/koronální – přední/zadní část), transverzální (příčná/horizontální – kolmá na podélnou osu, horní/dolní část).",
-      "cs_hook_or_mnemonic": "3D souřadnice těla: mediánní/sagitální řeže z boku (L|P), frontální podle čela (předek|zadek), transverzální jako klasický CT řez (vršek|spodek)."
+      "what_to_know": [
+        "**Základní postoj**: vzpřímený stoj, hlava rovně, obličej dopředu, paže podél těla s **otevřenými dlaněmi dopředu**, nohy na šíři ramen",
+        "**Roviny těla**:",
+        "\t**Mediánní (střední)**: 2 zrcadlové poloviny (`L/P`)",
+        "\t**Sagitální (šípové)**: souběžné s mediánní",
+        "\t**Frontální (čelní/koronální)**: přední/zadní část",
+        "\t**Transverzální (příčná/horizontální)**: kolmá na podélnou osu, horní/dolní část"
+      ],
+      "cs_hook_or_mnemonic": "**3D souřadnice těla**:\n\t**mediánní/sagitální** řeže z boku (L|P)\n\t**frontální** podle čela (předek|zadek)\n\t**transverzální** jako klasický `CT` řez (vršek|spodek)"
     },
     {
       "concept": "Anatomické směry a pohyby v kloubech",
-      "what_to_know": "Trup: cranialis/superior (nahoru) × caudalis/inferior (dolů), anterior (vpředu) × posterior (vzadu), medialis (ke středu) × lateralis (boční), dexter (P) × sinister (L). Končetiny: proximalis (k trupu) × distalis (od trupu), radialis (k palci) × ulnaris (k malíku), palmaris (dlaň) × dorsalis (hřbet). Hloubka/průběh: superficialis × profundus, internus × externus, oralis × aboralis. Pohyby: flexe/extenze, abdukce/addukce, rotace, anteverze/retroverze, pronace/supinace.",
-      "cs_hook_or_mnemonic": "PROXimální = PROXimity (blízko trupu), DISTální = DISTance (daleko); SUPinace = v dlani držím SUP (polévku – dlaň nahoru); ABdukce = ABduction (únos pryč), ADdukce = ADD (přidat k tělu)."
+      "what_to_know": [
+        "**Trup**:",
+        "\t`cranialis`/`superior` (nahoru) × `caudalis`/`inferior` (dolů)",
+        "\t`anterior` (vpředu) × `posterior` (vzadu)",
+        "\t`medialis` (ke středu) × `lateralis` (boční); `dexter` (P) × `sinister` (L)",
+        "**Končetiny**:",
+        "\t`proximalis` (k trupu) × `distalis` (od trupu)",
+        "\t`radialis` (k palci) × `ulnaris` (k malíku); `palmaris` (dlaň) × `dorsalis` (hřbet)",
+        "**Hloubka/průběh**: `superficialis` × `profundus`, `internus` × `externus`, `oralis` × `aboralis`",
+        "**Pohyby**: **flexe/extenze**, **abdukce/addukce**, **rotace**, **anteverze/retroverze**, **pronace/supinace**"
+      ],
+      "cs_hook_or_mnemonic": "**PROXimální** = PROXimity (blízko trupu), **DISTální** = DISTance (daleko)\n**SUPinace** = v dlani držím SUP (polévku – dlaň nahoru)\n**ABdukce** = ABduction (únos pryč), **ADdukce** = ADD (přidat k tělu)"
     },
     {
       "concept": "Topografické krajiny, proporce a škála odchylek",
-      "what_to_know": "Hlavní krajiny břicha a hrudi: regio pectoris (mammaria, pectoralis, axillaris), regio abdominis (epigastrica = nadbřišek, hypogastrica = podbřišek, hypochondriaca = podžebří, umbilicalis = pupeční, inguinalis = tříselná, pubica = stydká). Proporce těla se liší věkem, pohlavím a etnikem. Odchylky tvoří symetrickou škálu M – A – V – N – V – A – M (V–N–V je variační šíře).",
-      "cs_hook_or_mnemonic": "Škála odchylek = Gaussova křivka s prahy: N (střed), V (v toleranci, OK), A (warning – změna funkce), M (fatal error – často neslučitelné se životem)."
+      "what_to_know": [
+        "**Hlavní krajiny hrudi** (`regio pectoris`): `mammaria`, `pectoralis`, `axillaris`",
+        "**Hlavní krajiny břicha** (`regio abdominis`): `epigastrica` (nadbřišek), `hypogastrica` (podbřišek), `hypochondriaca` (podžebří), `umbilicalis` (pupeční), `inguinalis` (tříselná), `pubica` (stydká)",
+        "**Proporce těla**: liší se věkem, pohlavím a etnikem",
+        "**Odchylky**: symetrická škála `M – A – V – N – V – A – M` (`V–N–V` je **variační šíře**)"
+      ],
+      "cs_hook_or_mnemonic": "**Škála odchylek** = Gaussova křivka s prahy:\n\t`N` (střed), `V` (v toleranci, OK)\n\t`A` (warning – změna funkce), `M` (fatal error – často neslučitelné se životem)"
     }
   ],
   "vs_pairs": [
     {
       "left_term": "Morfologické vědy",
-      "left_desc": "Vývoj, stavba a tvar částí organismu (anatomie, histologie, cytologie, embryologie)",
+      "left_desc": [
+        "Zkoumají **vývoj, stavbu a tvar** částí organismu",
+        "Patří sem: **anatomie**, **histologie**, **cytologie**, **embryologie**"
+      ],
       "right_term": "Funkční vědy",
-      "right_desc": "Činnost orgánů a fyzikálně-chemická podstata dějů (fyziologie, biofyzika, biochemie, genetika)",
-      "key_difference": "Základní pracovní metoda: u morfologických pitva × u funkčních pozorování a pokus."
+      "right_desc": [
+        "Zkoumají **činnost orgánů** a **fyzikálně-chemickou podstatu dějů**",
+        "Patří sem: **fyziologie**, **biofyzika**, **biochemie**, **genetika**"
+      ],
+      "key_difference": "Základní pracovní metoda: u morfologických **pitva** × u funkčních **pozorování a pokus**."
     },
     {
       "left_term": "Histologie",
-      "left_desc": "Mikroskopická stavba tkání a orgánů (histos = tkáň)",
+      "left_desc": [
+        "**Mikroskopická stavba tkání a orgánů** (`histos` = tkáň)"
+      ],
       "right_term": "Cytologie",
-      "right_desc": "Podbor zaměřený na stavbu samotných buněk",
-      "key_difference": "Úroveň rozlišení: tkáně (histologie) × buňky (cytologie); obě patří do morfologických věd."
+      "right_desc": [
+        "Podobor zaměřený na **stavbu samotných buněk**"
+      ],
+      "key_difference": "Úroveň rozlišení: **tkáně** (histologie) × **buňky** (cytologie); obě patří do **morfologických věd**."
     },
     {
       "left_term": "Andreas Vesalius",
-      "left_desc": "Vlámský lékař v Padově, autor De humani corporis fabrica (1543)",
+      "left_desc": [
+        "**Vlámský lékař** v Padově",
+        "Autor `De humani corporis fabrica` (**1543**)"
+      ],
       "right_term": "Jan Jessenius",
-      "right_desc": "Lékař a rektor pražské univerzity, rok 1600",
-      "key_difference": "Vesalius = zakladatel moderní anatomie (systematické pitvy lidí v Evropě) × Jessenius = 1. veřejná pitva v českých zemích (Praha)."
+      "right_desc": [
+        "Lékař a rektor pražské univerzity, rok **1600**"
+      ],
+      "key_difference": "**Vesalius** = zakladatel moderní anatomie (systematické pitvy lidí v Evropě) × **Jessenius** = 1. veřejná pitva v českých zemích (Praha)."
     },
     {
       "left_term": "Systematická anatomie",
-      "left_desc": "Sdružuje orgány stavebně, funkčně a vývojově do orgánových soustav",
+      "left_desc": [
+        "Sdružuje orgány stavebně, funkčně a vývojově do **orgánových soustav**"
+      ],
       "right_term": "Topografická (regionální) anatomie",
-      "right_desc": "Popisuje tělo po částech a krajinách (regiones), vrstvách a vzájemných vztazích struktur",
-      "key_difference": "Přístup: po funkčních soustavách × po prostorových krajinách (klíčové pro chirurgii a CT/MRI)."
+      "right_desc": [
+        "Popisuje tělo po částech a **krajinách** (`regiones`), **vrstvách** a vzájemných vztazích struktur"
+      ],
+      "key_difference": "Přístup: po **funkčních soustavách** × po **prostorových krajinách** (klíčové pro chirurgii a `CT/MRI`)."
     },
     {
       "left_term": "Mediánní a sagitální rovina",
-      "left_desc": "Prochází zpředu dozadu (mediánní přesně středem, sagitální s ní souběžně)",
+      "left_desc": [
+        "Prochází **zpředu dozadu**",
+        "\t**Mediánní** přesně středem, **sagitální** s ní souběžně"
+      ],
       "right_term": "Frontální (koronální) rovina",
-      "right_desc": "Svislá rovina rovnoběžná s čelem a obličejem",
-      "key_difference": "Rozdělení těla: mediánní na levou a pravou zrcadlovou polovinu × frontální na přední a zadní část."
+      "right_desc": [
+        "**Svislá rovina** rovnoběžná s **čelem a obličejem**"
+      ],
+      "key_difference": "Rozdělení těla: **mediánní** na levou a pravou zrcadlovou polovinu × **frontální** na přední a zadní část."
     },
     {
       "left_term": "Proximalis",
-      "left_desc": "Směr na končetině blíže k trupu",
+      "left_desc": [
+        "Směr na končetině **blíže k trupu**"
+      ],
       "right_term": "Distalis",
-      "right_desc": "Směr na končetině dále od trupu",
-      "key_difference": "Používají se výhradně na končetinách (např. rameno je proximálně, zápěstí distálně)."
+      "right_desc": [
+        "Směr na končetině **dále od trupu**"
+      ],
+      "key_difference": "Používají se **výhradně na končetinách** (např. rameno je proximálně, zápěstí distálně)."
     },
     {
       "left_term": "Pronace",
-      "left_desc": "Otočení dlaně nebo plosky nohy směrem dolů",
+      "left_desc": [
+        "Otočení dlaně nebo plosky nohy **směrem dolů**"
+      ],
       "right_term": "Supinace",
-      "right_desc": "Otočení dlaně nebo plosky nohy směrem nahoru",
-      "key_difference": "Směr otočení dlaně/plosky (v základním anatomickém postoji je předloktí v supinaci – dlaň dopředu)."
+      "right_desc": [
+        "Otočení dlaně nebo plosky nohy **směrem nahoru**"
+      ],
+      "key_difference": "Směr otočení dlaně/plosky (v základním anatomickém postoji je předloktí v **supinaci** – dlaň dopředu)."
     },
     {
       "left_term": "Varieta (V)",
-      "left_desc": "Funkčně plnohodnotná odchylka od anatomické normy v rámci variační šíře",
+      "left_desc": [
+        "**Funkčně plnohodnotná odchylka** od anatomické normy v rámci **variační šíře**"
+      ],
       "right_term": "Anomálie (A)",
-      "right_desc": "Větší odchylka od normy ležící mimo variační šíři",
-      "key_difference": "Dopad na funkci: varieta zachovává plnou funkci × anomálie je často provázena změnou funkce."
+      "right_desc": [
+        "**Větší odchylka** od normy ležící **mimo variační šíři**"
+      ],
+      "key_difference": "Dopad na funkci: **varieta** zachovává plnou funkci × **anomálie** je často provázena změnou funkce."
     },
     {
       "left_term": "Embryonální období",
-      "left_desc": "Zárodečné období prenatálního vývoje",
+      "left_desc": [
+        "**Zárodečné období** prenatálního vývoje"
+      ],
       "right_term": "Fetální období",
-      "right_desc": "Plodové období prenatálního vývoje",
-      "key_difference": "Časová hranice: embryonální trvá do konce 3. lunárního měsíce × fetální od počátku 4. do konce 10. lunárního měsíce."
+      "right_desc": [
+        "**Plodové období** prenatálního vývoje"
+      ],
+      "key_difference": "Časová hranice: **embryonální** trvá do konce **3. lunárního měsíce** × **fetální** od počátku **4.** do konce **10. lunárního měsíce**."
     },
     {
       "left_term": "Atavismus",
-      "left_desc": "Vývojový regres – návrat k nižšímu fylogenetickému stupni",
+      "left_desc": [
+        "**Vývojový regres** – návrat k nižšímu fylogenetickému stupni"
+      ],
       "right_term": "Progresivní varieta",
-      "right_desc": "Vývojová odchylka, která vývojově předbíhá současný stav druhu",
-      "key_difference": "Směr evoluční odchylky ve srovnávací anatomii: zpět k předkům × dopředu před současný vývoj."
+      "right_desc": [
+        "**Vývojová odchylka**, která vývojově **předbíhá** současný stav druhu"
+      ],
+      "key_difference": "Směr evoluční odchylky ve srovnávací anatomii: **zpět k předkům** × **dopředu před současný vývoj**."
     }
   ],
   "must_know_numbers": [
     {
       "metric": "Vydání díla De humani corporis fabrica (A. Vesalius)",
       "value": "1543",
-      "context": "Basilej; první ucelené moderní dílo o stavbě lidského těla"
+      "context": "**Basilej**; první ucelené moderní dílo o stavbě lidského těla"
     },
     {
       "metric": "První veřejná pitva v českých zemích (J. Jessenius)",
       "value": "1600",
-      "context": "Praha (Rejčkova kolej), 8.–12. července"
+      "context": "**Praha** (Rejčkova kolej), **8.–12. července**"
     },
     {
       "metric": "Pitva jako pravidelná výuka na LF v Praze",
@@ -170,30 +305,30 @@
     {
       "metric": "První mezinárodně závazná latinská nomenklatura (B.N.A.)",
       "value": "1895",
-      "context": "Basiliensia Nomina Anatomica; jednotný latinský standard"
+      "context": "`Basiliensia Nomina Anatomica`; jednotný latinský standard"
     },
     {
       "metric": "Vyřazení eponym z oficiální latinské nomenklatury",
       "value": "1955",
-      "context": "Pařížská nomenklatura (P.N.A.); v klinice se ale užívají dál"
+      "context": "Pařížská nomenklatura (`P.N.A.`); v klinice se ale užívají dál"
     },
     {
       "metric": "Normální délka těhotenství a rozdělení období",
       "value": "10 lunárních měsíců (40 týdnů)",
-      "context": "1 lunární měsíc = 28 dní; embryonální do konce 3., fetální 4.–10. měsíc"
+      "context": "1 lunární měsíc = **28 dní**\n\t**Embryonální**: do konce 3. měsíce\n\t**Fetální**: 4.–10. měsíc"
     },
     {
       "metric": "Výchozí věková norma v učebnicích (adultus)",
       "value": "20–40 let",
-      "context": "Dospělý věk v rámci věkové anatomie."
+      "context": "Dospělý věk v rámci **věkové anatomie**."
     }
   ],
   "traps": [
-    "Záměna zařazení oborů a pracovních metod: histologie, cytologie i embryologie jsou MORFOLOGICKÉ vědy (metoda pitva), zatímco genetika, biochemie a fyziologie jsou FUNKČNÍ vědy (metoda pozorování a pokus).",
-    "Prohození Vesalia (zakladatel moderní anatomie, Padova, 1543) a Jessenia (1. veřejná pitva v českých zemích, Praha, 1600) nebo záměna Harveyho (krevní oběh) s Purkyněm (cytologie, 1. fyziologický ústav).",
-    "Základní anatomický postoj: dlaně NEJSOU připažené k bokům ani otočené dozadu, ale otevřené DOPŘEDU – podle toho se určují všechny směry na horní končetině (palec/radialis je zevně = laterálně).",
-    "Klam o oficiální terminologii: oficiální česká anatomická terminologie dnes NEEXISTUJE (jediná norma byla z r. 1881) a eponyma NEJSOU součástí platné oficiální latinské nomenklatury (vyřazena 1955).",
-    "Hranice variační šíře: varieta (V) je ještě funkčně plnohodnotná odchylka od normy; porucha funkce přichází až u anomálie (A) a život ohrožující vady u malformací a monstrozit (M)."
+    "**Záměna zařazení oborů a pracovních metod**: histologie, cytologie i embryologie jsou **MORFOLOGICKÉ** vědy (metoda **pitva**), zatímco genetika, biochemie a fyziologie jsou **FUNKČNÍ** vědy (metoda **pozorování a pokus**).",
+    "**Prohození osobností**: **Vesalius** (zakladatel moderní anatomie, Padova, 1543) × **Jessenius** (1. veřejná pitva v českých zemích, Praha, 1600); **Harvey** (krevní oběh) × **Purkyně** (cytologie, 1. fyziologický ústav).",
+    "**Základní anatomický postoj**: dlaně **NEJSOU** připažené k bokům ani otočené dozadu, ale otevřené **DOPŘEDU** – podle toho se určují všechny směry na horní končetině (palec/`radialis` je zevně = laterálně).",
+    "**Klam o oficiální terminologii**: oficiální česká anatomická terminologie dnes **NEEXISTUJE** (jediná norma byla z r. **1881**) a **eponyma NEJSOU** součástí platné oficiální latinské nomenklatury (vyřazena **1955**).",
+    "**Hranice variační šíře**: **varieta (`V`)** je ještě funkčně plnohodnotná odchylka od normy; porucha funkce přichází až u **anomálie (`A`)** a život ohrožující vady u **malformací a monstrozit (`M`)**."
   ],
   "questions": [
     {

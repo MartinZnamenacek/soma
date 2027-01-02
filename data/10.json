@@ -4,149 +4,247 @@
   "exam_alerts": [
     {
       "topic": "Tvorba žluči v játrech vs. úloha žlučníku",
-      "detail": "Žluč se tvoří nepřetržitě v játrech (hepatocytech), nikoli ve žlučníku – ten ji pouze skladuje a zahušťuje vstřebáváním vody a elektrolytů. Žluč neobsahuje trávicí enzymy a neaktivuje pankreatickou lipázu, ale její žlučové kyseliny emulgují tuky a tvoří micely pro vstřebávání lipidů a vitaminů A, D, E a K."
+      "detail": [
+        "**Žluč** se tvoří nepřetržitě v **játrech (`hepatocytech`)**, nikoli ve žlučníku – ten ji pouze **skladuje a zahušťuje** vstřebáváním vody a elektrolytů",
+        "**Neobsahuje trávicí enzymy** a **neaktivuje pankreatickou lipázu**",
+        "Její **žlučové kyseliny** **emulgují tuky** a tvoří **micely** pro vstřebávání lipidů a vitaminů **`A, D, E` a `K`**"
+      ]
     },
     {
       "topic": "Cholesterol, žlučové kyseliny a žlučové kameny",
-      "detail": "Játra přeměňují přebytečný cholesterol na žlučové kyseliny a část jej vylučují přímo do žluči. Při nadbytku cholesterolu ve žluči se může srážet a vytvářet žlučové kameny (cholelitiázu)."
+      "detail": [
+        "Játra přeměňují přebytečný **cholesterol** na **žlučové kyseliny** a část jej vylučují přímo do žluči",
+        "Při **nadbytku cholesterolu** ve žluči se může srážet a vytvářet **žlučové kameny (cholelitiázu)**"
+      ]
     },
     {
       "topic": "Dvojí funkce slinivky břišní (pancreas)",
-      "detail": "Zevně sekreční (exokrinní) část tvoří pankreatickou šťávu (hydrogenuhličitan + amyláza, lipáza, zymogeny proteáz jako trypsinogen) odváděnou vývodem do dvanáctníku. Vnitřně sekreční (endokrinní) Langerhansovy ostrůvky uvolňují do krve inzulin (β-buňky ↓ glykémii), glukagon (α-buňky ↑ glykémii) a somatostatin (δ-buňky tlumí oba)."
+      "detail": [
+        "**Zevně sekreční (exokrinní) část**: tvoří **pankreatickou šťávu** (hydrogenuhličitan + amyláza, lipáza, zymogeny proteáz jako trypsinogen) odváděnou vývodem do **dvanáctníku**",
+        "**Vnitřně sekreční (endokrinní) Langerhansovy ostrůvky** (do krve):",
+        "\t**`β`-buňky**: **inzulin** (↓ glykémii)",
+        "\t**`α`-buňky**: **glukagon** (↑ glykémii)",
+        "\t**`δ`-buňky**: **somatostatin** (tlumí oba)"
+      ]
     },
     {
       "topic": "Tři oddíly tenkého střeva a Vaterská papila",
-      "detail": "Tenké střevo se ve směru průchodu dělí na dvanáctník (duodenum), lačník (jejunum) a kyčelník (ileum) a je hlavním místem trávení a vstřebávání živin díky klkům a mikroklkům. Do duodena ústí na Vaterské (dvanáctníkové) papile s Oddiho svěračem žlučovod i hlavní vývod slinivky."
+      "detail": [
+        "**Pořadí ve směru průchodu**: **dvanáctník (`duodenum`)** → **lačník (`jejunum`)** → **kyčelník (`ileum`)**",
+        "Hlavní místo **trávení a vstřebávání živin** díky **klkům a mikroklkům**",
+        "Do `duodena` ústí na **Vaterské (dvanáctníkové) papile** s **Oddiho svěračem** žlučovod i hlavní vývod slinivky"
+      ]
     },
     {
       "topic": "Hlavní metabolické funkce jater",
-      "detail": "Základní funkcí jater je udržení homeostázy: regulují glykémii (glykogen i glukoneogeneze), tvoří i rozkládají většinu plazmatických bílkovin a koagulačních faktorů, mění toxický amoniak z aminokyselin na močovinu a detoxikují alkohol i léčiva."
+      "detail": [
+        "Základní funkcí jater je **udržení homeostázy**:",
+        "\tRegulují **glykémii** (glykogen i glukoneogeneze)",
+        "\tTvoří i rozkládají většinu **plazmatických bílkovin** a **koagulačních faktorů**",
+        "\tMění toxický **amoniak** z aminokyselin na **močovinu**",
+        "\t**Detoxikují** alkohol i léčiva"
+      ]
     }
   ],
   "core_facts": [
     {
       "concept": "Čtyři vrstvy stěny GIT a přechody svaloviny",
-      "what_to_know": "Stěnu trávicí trubice tvoří zevnitř ven: 1. sliznice (mucosa), 2. podslizniční vazivo (submucosa), 3. svalovina (muscularis externa – vnitřní cirkulární, zevní podélná) a 4. seróza/adventicie. Jícen má v horní třetině příčně pruhovanou, ve střední smíšenou a v dolní hladkou svalovinu; konečník má vnitřní svěrač hladký (mimovolní) a zevní příčně pruhovaný (volní).",
-      "cs_hook_or_mnemonic": "Jako síťový stack se 4 vrstvami (M-S-M-S) – ruční user-space ovládání máš jen na vstupu (horní jícen) a výstupu (zevní řitní svěrač), zbytek jede v autonomním kernelu."
+      "what_to_know": [
+        "**4 vrstvy stěny `GIT` (zevnitř ven)**:",
+        "\t1. **Sliznice (`mucosa`)** → 2. **Podslizniční vazivo (`submucosa`)** → 3. **Svalovina (`muscularis externa`** – vnitřní cirkulární, zevní podélná) → 4. **Seróza/adventicie**",
+        "**Přechody svaloviny**:",
+        "\t**Jícen**: horní třetina **příčně pruhovaná**, střední **smíšená**, dolní **hladká**",
+        "\t**Konečník**: vnitřní svěrač **hladký (mimovolní)**, zevní **příčně pruhovaný (volní)**"
+      ],
+      "cs_hook_or_mnemonic": "Jako síťový stack se 4 vrstvami (`M-S-M-S`) – ruční user-space ovládání máš jen na vstupu (horní jícen) a výstupu (zevní řitní svěrač), zbytek jede v autonomním kernelu."
     },
     {
       "concept": "Enzymatická kaskáda a aktivace zymogenů",
-      "what_to_know": "Slinná α-amyláza (ve slinách z ~99 % tvořených vodou) zahajuje štěpení škrobu v ústech. V žaludku HCl aktivuje pepsinogen na pepsin (štěpí bílkoviny na peptidy). V duodenu hydrogenuhličitan z pankreatu neutralizuje chymus, enteropeptidáza aktivuje trypsinogen na trypsin (jenž aktivuje další proteázy), lipáza pracuje s kolipázou a enzymy kartáčového lemu enterocytů dokončují štěpení na monomery.",
-      "cs_hook_or_mnemonic": "Zymogeny (pepsinogen, trypsinogen) jsou jako zamčené binárky – rozbalí se až v cílovém sandboxu (lumen žaludku/střeva), aby nesežraly samotnou žlázu."
+      "what_to_know": [
+        "**Ústa**: slinná **`α`-amyláza** (ve slinách z **~99 %** tvořených vodou) zahajuje štěpení **škrobu**",
+        "**Žaludek**: **`HCl`** aktivuje **pepsinogen** na **pepsin** (štěpí bílkoviny na peptidy)",
+        "**Duodenum**: **hydrogenuhličitan** z pankreatu neutralizuje chymus → **enteropeptidáza** aktivuje **trypsinogen** na **trypsin** (ten aktivuje další proteázy); **lipáza** pracuje s **kolipázou**",
+        "**Kartáčový lem enterocytů**: jeho enzymy dokončují štěpení na **monomery**"
+      ],
+      "cs_hook_or_mnemonic": "**Zymogeny** (pepsinogen, trypsinogen) jsou jako zamčené binárky – rozbalí se až v cílovém sandboxu (lumen žaludku/střeva), aby nesežraly samotnou žlázu."
     },
     {
       "concept": "Žaludek: oddíly, šťáva, vnitřní faktor a 3 fáze řízení",
-      "what_to_know": "Oddíly žaludku jsou kardie (česlo), tělo (corpus) s klenbou (fornix) a pylorus (vrátník se svěračem). Žaludeční šťáva obsahuje HCl, pepsinogen, lipázu, ochranný hlen s hydrogenuhličitanem a vnitřní faktor nutný pro vstřebání vitaminu B₁₂ v terminálním ileu. Řízení má fázi cefalickou (smysly, vagus), žaludeční (roztažení, peptidy, gastrin) a střevní (duodenum sekreci následně tlumí).",
-      "cs_hook_or_mnemonic": "Řízení sekrece = feed-forward (cefalická fáze předehřeje cache) + pozitivní akcelerace (gastrin) + negative feedback throttling ze střeva."
+      "what_to_know": [
+        "**Oddíly**: **kardie (česlo)**, **tělo (`corpus`)** s **klenbou (`fornix`)** a **pylorus (vrátník se svěračem)**",
+        "**Žaludeční šťáva**: `HCl`, pepsinogen, lipáza, ochranný hlen s hydrogenuhličitanem a **vnitřní faktor** (nutný pro vstřebání **vitaminu `B₁₂`** v **terminálním ileu**)",
+        "**3 fáze řízení**:",
+        "\t**Cefalická**: smysly, `vagus`",
+        "\t**Žaludeční**: roztažení, peptidy, **gastrin**",
+        "\t**Střevní**: `duodenum` sekreci následně **tlumí**"
+      ],
+      "cs_hook_or_mnemonic": "**Řízení sekrece**: feed-forward (cefalická fáze předehřeje cache) + pozitivní akcelerace (gastrin) + negative feedback throttling ze střeva."
     },
     {
       "concept": "Dvojí cesta vstřebávání (resorpce) ve střevním klku",
-      "what_to_know": "Přes enterocyty klků (s mikroklky tvořícími kartáčový lem) vstupují monosacharidy, aminokyseliny, minerály, ve vodě rozpustné vitaminy i krátké/středně dlouhé mastné kyseliny do krevních kapilár a portální krví do jater. Dlouhořetězcové mastné kyseliny se v enterocytech balí do chylomikronů a odcházejí centrální mízní kapilárou klku.",
-      "cs_hook_or_mnemonic": "Malé hydrofilní pakety jdou přímo přes inspekční firewall jater (portální žíla), objemné tukové payloady (chylomikrony) jedou boční mízní sběrnicí."
+      "what_to_know": [
+        "Přes **enterocyty klků** (s mikroklky tvořícími **kartáčový lem**):",
+        "**Krevní cesta (portální krví do jater)**: monosacharidy, aminokyseliny, minerály, ve vodě rozpustné vitaminy i krátké/středně dlouhé mastné kyseliny",
+        "**Mízní cesta (centrální mízní kapilárou klku)**: **dlouhořetězcové mastné kyseliny** se v enterocytech balí do **chylomikronů**"
+      ],
+      "cs_hook_or_mnemonic": "Malé hydrofilní pakety jdou přímo přes inspekční firewall jater (**portální žíla**), objemné tukové payloady (**chylomikrony**) jedou boční **mízní sběrnicí**."
     },
     {
       "concept": "Portální oběh a protisměrný tok v jaterním lalůčku",
-      "what_to_know": "Do jaterní brány (porty) vstupuje vrátnicová žíla (vena portae – krev bohatá na živiny z nepárových orgánů břicha) a jaterní tepna (O₂); vystupují žlučovody. V jaterním lalůčku krev proudí sinusoidami z okraje (portální pole) ke středu (centrální žíla → dolní dutá žíla), zatímco žluč teče z hepatocytů opačně – k okraji do drobných žlučovodů.",
-      "cs_hook_or_mnemonic": "Krev teče do středu (Centrální žíla = „Central sink“), žluč utíká ven na okraj jako v protiproudém výměníku."
+      "what_to_know": [
+        "**Jaterní brána (`porta`)**: vstupuje **vrátnicová žíla (`vena portae`** – krev bohatá na živiny z nepárových orgánů břicha) a **jaterní tepna** (`O₂`); vystupují **žlučovody**",
+        "**Protisměrný tok v jaterním lalůčku**:",
+        "\t**Krev**: proudí sinusoidami **z okraje (portální pole) ke středu** (**centrální žíla** → dolní dutá žíla)",
+        "\t**Žluč**: teče z hepatocytů **opačně – k okraji** do drobných žlučovodů"
+      ],
+      "cs_hook_or_mnemonic": "**Krev** teče **do středu** (Centrální žíla = „Central sink“), **žluč** utíká **ven na okraj** jako v protiproudém výměníku."
     },
     {
       "concept": "Žlučové cesty, cholecystokinin (CCK) a bilirubin",
-      "what_to_know": "Pravý a levý jaterní žlučovod tvoří společný jaterní vývod, po připojení žlučníkového vývodu (ductus cysticus) vzniká žlučovod (ductus choledochus) ústící do duodena. Tuky a AMK v duodenu uvolní CCK → kontrakce žlučníku a relaxace Oddiho svěrače. Bilirubin (produkt rozpadu hemu) se konjuguje v hepatocytech, odchází žlučí a ve střevě ovlivňuje barvu stolice a moči; při cholestáze vzniká steatorea a deficit vitaminů A, D, E, K.",
-      "cs_hook_or_mnemonic": "Hepaticus (z jater) + Cysticus (z měchýře/cysty) = Choledochus (finální roura do duodena)."
+      "what_to_know": [
+        "**Žlučové cesty**: pravý + levý jaterní žlučovod → **společný jaterní vývod** + žlučníkový vývod (`ductus cysticus`) → **žlučovod (`ductus choledochus`)** do `duodena`",
+        "**Cholecystokinin (`CCK`)**: tuky a `AMK` v `duodenu` uvolní `CCK` → **kontrakce žlučníku** a **relaxace Oddiho svěrače**",
+        "**Bilirubin** (produkt rozpadu hemu): konjuguje se v hepatocytech, odchází žlučí a ve střevě ovlivňuje barvu stolice a moči",
+        "\tPři **cholestáze** vzniká **steatorea** a deficit vitaminů **`A, D, E, K`**"
+      ],
+      "cs_hook_or_mnemonic": "`Hepaticus` (z jater) + `Cysticus` (z měchýře/cysty) = **`Choledochus`** (finální roura do `duodena`)."
     },
     {
       "concept": "Hltan a koordinovaná ochrana dýchacích cest při polykání",
-      "what_to_know": "Hltan má 3 části: nosohltan (choany, Eustachovy trubice, nosní mandle), ústní část (patrové mandle) a hrtanovou část (společný úsek dýchací a polykací cesty). Polykání má ústní (volní), hltanovou (reflexní) a jícnovou (mimovolní peristaltickou) fázi. Ochranu dýchacích cest zajišťuje souhra zvednutí a posunu hrtanu dopředu, uzavření hlasivek i sklopení příklopky.",
+      "what_to_know": [
+        "**3 části hltanu**: **nosohltan** (choany, Eustachovy trubice, nosní mandle), **ústní část** (patrové mandle), **hrtanová část** (společný úsek dýchací a polykací cesty)",
+        "**3 fáze polykání**: **ústní** (volní) → **hltanová** (reflexní) → **jícnová** (mimovolní peristaltická)",
+        "**Ochrana dýchacích cest**: souhra **zvednutí a posunu hrtanu dopředu**, **uzavření hlasivek** i **sklopení příklopky**"
+      ],
       "cs_hook_or_mnemonic": "Hltanová fáze používá redundantní hardwarový zámek (elevace hrtanu + uzávěr hlasivek + příklopka), nikoli jediný spínač."
     },
     {
       "concept": "Tlusté střevo, mikrobiota a ochranná úloha omenta",
-      "what_to_know": "Oddíly tlustého střeva: slepé střevo (caecum s apendixem bohatým na mízní tkáň – odstup odpovídá McBurneyovu bodu), tračník (vzestupný, příčný, sestupný, esovitý) a konečník (rectum). Vstřebává zbývající vodu a elektrolyty; mikrobiota fermentuje vlákninu na krátkořetězcové MK (hlavně butyrát = zdroj energie pro kolonocyty). V břiše velká předstěra (velké omentum) opouzdřuje ložiska zánětu a brání šíření infekce.",
-      "cs_hook_or_mnemonic": "Tlusté střevo = výstupní kompresor, kde mikrobiota vyrábí lokální palivo (butyrát); velké omentum funguje jako břišní karanténní firewall."
+      "what_to_know": [
+        "**Oddíly tlustého střeva**: **slepé střevo (`caecum`)** s apendixem bohatým na mízní tkáň (odstup odpovídá **McBurneyovu bodu**), **tračník** (vzestupný, příčný, sestupný, esovitý) a **konečník (`rectum`)**",
+        "**Funkce**: vstřebává zbývající vodu a elektrolyty; **mikrobiota** fermentuje vlákninu na krátkořetězcové `MK` (hlavně **butyrát** = zdroj energie pro kolonocyty)",
+        "**Velká předstěra (velké omentum)**: v břiše opouzdřuje ložiska zánětu a brání šíření infekce"
+      ],
+      "cs_hook_or_mnemonic": "**Tlusté střevo** = výstupní kompresor, kde mikrobiota vyrábí lokální palivo (**butyrát**)\n**Velké omentum** funguje jako břišní karanténní firewall."
     }
   ],
   "vs_pairs": [
     {
       "left_term": "Anabolismus",
-      "left_desc": "Vytváření složitých látek z jednoduchých (např. syntéza bílkovin, škrobů/glykogenu); energii spotřebovává.",
+      "left_desc": [
+        "**Vytváření složitých látek z jednoduchých** (např. syntéza bílkovin, škrobů/glykogenu)",
+        "**Energii spotřebovává**"
+      ],
       "right_term": "Katabolismus",
-      "right_desc": "Štěpení složitých látek na jednoduché (např. bílkoviny → aminokyseliny); energii uvolňuje pro obnovné děje a teplo.",
-      "key_difference": "Spotřeba energie a stavba molekul vs. uvolnění energie a štěpení (oba děje probíhají v těle současně)."
+      "right_desc": [
+        "**Štěpení složitých látek na jednoduché** (např. bílkoviny → aminokyseliny)",
+        "**Energii uvolňuje** pro obnovné děje a teplo"
+      ],
+      "key_difference": "Spotřeba energie a stavba molekul vs. uvolnění energie a štěpení (**oba děje probíhají v těle současně**)."
     },
     {
       "left_term": "Tenké střevo (stavba stěny)",
-      "left_desc": "Sliznice má kruhové řasy, střevní klky (villi) a mikroklky (kartáčový lem); podélná svalovina je souvislá.",
+      "left_desc": [
+        "Sliznice má **kruhové řasy**, **střevní klky (`villi`)** a **mikroklky** (kartáčový lem)",
+        "Podélná svalovina je **souvislá**"
+      ],
       "right_term": "Tlusté střevo (stavba stěny)",
-      "right_desc": "Sliznice nemá klky, má hluboké krypty a mnoho pohárkových buněk (hlen); podélná svalovina je ve 3 pruzích (taeniae coli) tvořících haustra.",
-      "key_difference": "Přítomnost klků vs. jejich absence a přítomnost pruhů taeniae coli s výdutěmi haustra v tračníku."
+      "right_desc": [
+        "Sliznice **nemá klky**, má **hluboké krypty** a mnoho **pohárkových buněk** (hlen)",
+        "Podélná svalovina ve **3 pruzích (`taeniae coli`)** tvořících **`haustra`**"
+      ],
+      "key_difference": "Přítomnost **klků** vs. jejich absence a přítomnost pruhů **`taeniae coli`** s výdutěmi **`haustra`** v tračníku."
     },
     {
       "left_term": "Dočasný (mléčný) chrup",
-      "left_desc": "20 zubů (8 řezáků, 4 špičáky, 8 stoliček); prořezává cca od 6. měsíce do 2 let; značí se malými písmeny (i, c, m).",
+      "left_desc": [
+        "**20 zubů** (8 řezáků, 4 špičáky, 8 stoliček)",
+        "Prořezává cca od **6. měsíce do 2 let**; značí se malými písmeny (`i, c, m`)"
+      ],
       "right_term": "Definitivní (stálý) chrup",
-      "right_desc": "32 zubů (8 řezáků, 4 špičáky, 8 třenových, 12 stoliček); prořezává mezi 6.–18. rokem (3. stoličky později); značí se velkými písmeny (I, C, P, M).",
-      "key_difference": "V mléčném chrupu zcela chybí třenové zuby (premoláry) a třetí stoličky."
+      "right_desc": [
+        "**32 zubů** (8 řezáků, 4 špičáky, 8 třenových, 12 stoliček)",
+        "Prořezává mezi **6.–18. rokem** (3. stoličky později); značí se velkými písmeny (`I, C, P, M`)"
+      ],
+      "key_difference": "V mléčném chrupu zcela **chybí třenové zuby (premoláry)** a **třetí stoličky**."
     },
     {
       "left_term": "Intraperitoneální orgány",
-      "left_desc": "Téměř celé kryté pobřišnicí (často na závěsu/mesenteriu): žaludek, játra, slezina, jejunum, ileum, příčný a esovitý tračník.",
+      "left_desc": [
+        "Téměř celé kryté **pobřišnicí** (často na závěsu/`mesenteriu`)",
+        "**Žaludek, játra, slezina, `jejunum`, `ileum`, příčný a esovitý tračník**"
+      ],
       "right_term": "Retroperitoneální orgány",
-      "right_desc": "Leží za pobřišnicí: primárně ledviny, nadledviny, močovody a velké cévy; sekundárně většina duodena, pankreas (kromě ocasu), vzestupný a sestupný tračník.",
-      "key_difference": "V GIT jsou duodenum, pankreas (mimo ocas) a svislé úseky tračníku sekundárně retroperitoneální, nikoli intraperitoneální."
+      "right_desc": [
+        "Leží **za pobřišnicí**:",
+        "\t**Primárně**: ledviny, nadledviny, močovody, velké cévy",
+        "\t**Sekundárně**: většina `duodena`, `pankreas` (kromě ocasu), vzestupný a sestupný tračník"
+      ],
+      "key_difference": "V `GIT` jsou `duodenum`, `pankreas` (mimo ocas) a svislé úseky tračníku **sekundárně retroperitoneální**, nikoli intraperitoneální."
     },
     {
       "left_term": "Štěpení jaterního glykogenu",
-      "left_desc": "První odpověď jater při poklesu glykémie – rychlé uvolnění glukózy z uložených zásob glykogenu.",
+      "left_desc": [
+        "**První odpověď** jater při poklesu glykémie",
+        "Rychlé uvolnění glukózy z uložených **zásob glykogenu**"
+      ],
       "right_term": "Glukoneogeneze",
-      "right_desc": "Novotvorba glukózy v játrech po vyčerpání glykogenu z necukerných látek: laktátu (ze svalů/erytrocytů), glycerolu (z tuků) a některých AMK.",
-      "key_difference": "Čerpání hotové sacharidové zásoby vs. syntéza nové glukózy z laktátu, glycerolu a aminokyselin."
+      "right_desc": [
+        "**Novotvorba glukózy** v játrech po vyčerpání glykogenu z **necukerných látek**:",
+        "\t**Laktát** (ze svalů/erytrocytů), **glycerol** (z tuků) a některé **`AMK`**"
+      ],
+      "key_difference": "Čerpání hotové **sacharidové zásoby** vs. syntéza nové glukózy z **laktátu, glycerolu a aminokyselin**."
     },
     {
       "left_term": "Segmentační pohyby",
-      "left_desc": "Místní zaškrcování střevní stěny, které tráveninu důkladně promíchává s trávicími šťávami.",
+      "left_desc": [
+        "Místní zaškrcování střevní stěny → tráveninu důkladně **promíchává** s trávicími šťávami"
+      ],
       "right_term": "Peristaltické vlny",
-      "right_desc": "Postupné stahy hladké svaloviny aktivně posouvající obsah kupředu (při zvracení se obracejí).",
-      "key_difference": "Promíchávání obsahu na místě vs. jednosměrný posun (zrychlení vede k průjmu, zástava k ileu)."
+      "right_desc": [
+        "Postupné stahy hladké svaloviny aktivně **posouvající obsah kupředu** (při zvracení se obracejí)"
+      ],
+      "key_difference": "**Promíchávání** obsahu na místě vs. **jednosměrný posun** (zrychlení vede k **průjmu**, zástava k **ileu**)."
     }
   ],
   "must_know_numbers": [
     {
       "metric": "Délky hlavních úseků GIT",
       "value": "jícen ~25 cm; tenké střevo 3–5 m; tlusté střevo ~1,5 m",
-      "context": "Tenké střevo je nejdelším oddílem trubice kvůli ploše pro trávení a vstřebávání."
+      "context": "**Tenké střevo** je nejdelším oddílem trubice kvůli ploše pro trávení a vstřebávání."
     },
     {
       "metric": "Počet zubů ve dvou generacích",
       "value": "20 (mléčný) / 32 (definitivní)",
-      "context": "Mléčný chrup nemá 8 premolárů a 4 zuby moudrosti."
+      "context": "Mléčný chrup nemá **8 premolárů** a **4 zuby moudrosti**."
     },
     {
       "metric": "Denní tvorba hlavních trávicích sekretů",
       "value": "žluč 0,5–1 l; pankreatická šťáva 1–1,5 l; žaludeční šťáva 1,5–2 l",
-      "context": "Snadný žebříček za 24 hodin (kapacita žaludku dospělého je rovněž 1–2 l)."
+      "context": "Snadný žebříček za 24 hodin (kapacita žaludku dospělého je rovněž **1–2 l**)."
     },
     {
       "metric": "Doba setrvání a vstřebávání živin",
       "value": "v žaludku: cukry 3–4 hod., tuky 5–7 hod.; tuky vstřebány až za 12 hod.",
-      "context": "Tuky nejvíce tlumí žaludeční stahy; tekutiny protékají a alkohol se vstřebává okamžitě."
+      "context": "**Tuky** nejvíce tlumí žaludeční stahy; tekutiny protékají a alkohol se vstřebává okamžitě."
     },
     {
       "metric": "Játra: hmotnost a průtok krve",
       "value": "1300–1700 g; průtok 1,5 l krve/min",
-      "context": "Největší žláza v těle; při vstřebávání protéká cévami tenkého střeva až 2 l krve/min."
+      "context": "**Největší žláza v těle**; při vstřebávání protéká cévami tenkého střeva až **2 l krve/min**."
     },
     {
       "metric": "Slinivka břišní: rozměry a společné ústí",
       "value": "12–15 cm; 60–100 g; společné ústí se žlučovodem u ~77 % lidí",
-      "context": "Hlavní vývod (ductus pancreaticus) ústí na Vaterské papile v duodenu."
+      "context": "Hlavní vývod (`ductus pancreaticus`) ústí na **Vaterské papile** v `duodenu`."
     }
   ],
   "traps": [
-    "Žluč nevzniká ve žlučníku a neobsahuje trávicí enzymy ani neaktivuje pankreatickou lipázu – vzniká v hepatocytech jater a emulguje tuky.",
-    "Prohození α- a β-buněk pankreatu: β-buňky tvoří inzulin (glykémii snižuje), α-buňky glukagon (glykémii zvyšuje) a δ-buňky somatostatin (tlumí oba).",
-    "Opačný směr toků v jaterním lalůčku: krev proudí z okraje ke středu (centrální žíla), kdežto žluč proudí od hepatocytů směrem k okraji (do žlučovodů).",
-    "Dlouhořetězcové mastné kyseliny nejdou do portální krve, ale v chylomikronech do mízy; vitamin B₁₂ potřebuje žaludeční vnitřní faktor, ale vstřebává se až v terminálním ileu.",
-    "Sliznice tlustého střeva nemá klky (má jen krypty a pohárkové buňky) a dětský mléčný chrup nemá žádné třenové zuby (premoláry)."
+    "**Žluč**: nevzniká ve žlučníku, **neobsahuje trávicí enzymy** ani **neaktivuje pankreatickou lipázu** – vzniká v hepatocytech jater a **emulguje tuky**.",
+    "**Prohození buněk pankreatu**: **`β`-buňky** tvoří **inzulin** (glykémii snižuje), **`α`-buňky** **glukagon** (glykémii zvyšuje) a **`δ`-buňky** **somatostatin** (tlumí oba).",
+    "**Opačný směr toků v jaterním lalůčku**: **krev** proudí z okraje **ke středu** (centrální žíla), kdežto **žluč** proudí od hepatocytů směrem **k okraji** (do žlučovodů).",
+    "**Specifické cesty vstřebávání**:\n\t**Dlouhořetězcové mastné kyseliny** nejdou do portální krve, ale v **chylomikronech do mízy**\n\t**Vitamin `B₁₂`** potřebuje žaludeční **vnitřní faktor**, ale vstřebává se až v **terminálním ileu**",
+    "**Absence struktur**: sliznice **tlustého střeva nemá klky** (má jen krypty a pohárkové buňky) a dětský **mléčný chrup nemá žádné třenové zuby (premoláry)**."
   ],
   "questions": [
     {
